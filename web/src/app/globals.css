@@ -82,3 +82,10 @@ body {
     scroll-behavior: auto !important;
   }
 }
+
+/* Our search fields carry their own icon, so hide the browser's built-in clear button */
+input[type="search"]::-webkit-search-cancel-button,
+input[type="search"]::-webkit-search-decoration {
+  -webkit-appearance: none;
+  appearance: none;
+}
