@@ -76,6 +76,94 @@
     ],
     "blur": "data:image/webp;base64,UklGRtAAAABXRUJQVlA4IMQAAAAwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JaACdAYwIoM7bGejzf31XbQQA/q+7dMJj8XaO7tp5+b1++G/iqqyYlYSJ93uaQwSpF4dIKc0DIaEExVEHp3Euc/JcHVSQYBASucWVrYFZq23s6tY6X8gXEenskF9DBs3uWiSP2UD21aqMnzdBl9GA3ewn9J/z+vKgLLuaW0oQRWPmsJJPT0Q1u+lFdVWznUDeUQcNRkSXniLT0qmQQLINrd2MfkT5H9XNLwAA"
   },
+  "gal-dish-in-hand": {
+    "width": 1600,
+    "height": 1219,
+    "widths": [
+      400,
+      640,
+      960,
+      1280
+    ],
+    "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAABwAgCdASoQAAwAA4BaJZACdAYwTqpNj0lZU1sgAP6Cw88PPrW3XD3WfTGUeOXOme50CeZpYcvUVyNN/jwGTiBjNLvdrFebGCRw+c9ltP2ALIVFYxqvGbkfeGtf40oqUtoAAA=="
+  },
+  "gal-glassware": {
+    "width": 1600,
+    "height": 1067,
+    "widths": [
+      400,
+      640,
+      960,
+      1280
+    ],
+    "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAAAQAgCdASoQAAsAA4BaJZwCdAEfQEFKsMnAAP7Q20mAE6oBAx//DobEGx4f/xBip75KckajHk3BNqkAQFH7/Sq9tQ3QdrOxI1MYygAA"
+  },
+  "gal-gloved-rack": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      400,
+      640,
+      960,
+      1280
+    ],
+    "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQAgCdASoQAAwAA4BaJbACw7DjYuP9cX4AAM4dixQdlumq+fq4Pp38R9fa2ZSh6a2ecWAqSWse8buHt/3ZpJiX/+V3GIRFx5YshbKAhbQCxKL4l2h0KAAA"
+  },
+  "gal-lab-benches": {
+    "width": 1600,
+    "height": 1067,
+    "widths": [
+      400,
+      640,
+      960,
+      1280
+    ],
+    "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADQAQCdASoQAAsAA4BaJZQAAuaxZZy2eAD+7YEE48KGl2tI71VxKqndC8rpen2Eeu+YAOyPPb/R3oFayXNN38DCgYSq/GU5rk+rWKGjJMosbHvFwAA="
+  },
+  "gal-microscope-lens": {
+    "width": 1600,
+    "height": 1067,
+    "widths": [
+      400,
+      640,
+      960,
+      1280
+    ],
+    "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAAAQAgCdASoQAAsAA4BaJZwAD5CRdh478IboAP7f95yaG9PtcaBvtZRqm361KHvDw2K9Lx+kWoMwT1WKennPzT65+Rma80awjyNfPlbEgAExPi1+nnZjxh6nLF220WMbY7LShAAA"
+  },
+  "gal-microscope-stage": {
+    "width": 1600,
+    "height": 2400,
+    "widths": [
+      400,
+      640,
+      960,
+      1280
+    ],
+    "blur": "data:image/webp;base64,UklGRtwAAABXRUJQVlA4INAAAABwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JYwDKAYvWxtUvdAR6O8Wp7GOrkAD+4Vbiu4fNjjPPK/2S9Y0Wg6A/Cizpm/mYiD/ZPlslTDqL3hosUBMR6yUibfmBy4D3RR0qv77OQsYhv/jS+Y8hKrkCDra990DxYbcYZ+Et6ZXVriOqnvSPgZHkqH6C9/9dRhTftH9hxouvS8guwu+qNyDuO1HdPzS2jq9v/s3Grey7kha3MslxBvIED60aPGVXDR2juDMuNRb/L5N/Fbh1lwAA"
+  },
+  "gal-pipette-tip": {
+    "width": 1600,
+    "height": 900,
+    "widths": [
+      400,
+      640,
+      960,
+      1280
+    ],
+    "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAACwAQCdASoQAAkAA4BaJQBdgBCZaYwAAP5kdqbr5BQFiFlkpnaNsADWd8GjMfYMgXx9Ki5wgNuOVOsv0e1LIVwt1T+hPVAmwAA="
+  },
+  "gal-well-plate": {
+    "width": 1600,
+    "height": 1067,
+    "widths": [
+      400,
+      640,
+      960,
+      1280
+    ],
+    "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQAgCdASoQAAsAA4BaJYwC7AEeg9ZIBCoAAM3s0+O5LqdkBX60/J1Os7GALScH34i28QwhFr2jvtbkrUf1re+kD7OKTrRzxUI2XUD/WSR82xbtP9fgzFQssLrMYAAA"
+  },
   "hero-embryologist-dish": {
     "width": 2400,
     "height": 1564,
