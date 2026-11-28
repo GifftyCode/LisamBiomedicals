@@ -76,5 +76,49 @@
       1920
     ],
     "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAQCdASoQAAoAA4BaJagCdADhTTkkoAD+5dvLpF0M8DMpuMgaryXx7MYZM8Nejd3R1cFMvDxXvKFWs5nTySqVkv70w6W2uvsfndDsbZWpnAAA"
+  },
+  "prod-culture-media-kit": {
+    "width": 1400,
+    "height": 933,
+    "widths": [
+      400,
+      640,
+      960,
+      1280
+    ],
+    "blur": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAABwAgCdASoQAAsAA4BaJZQAD4otqTq/myKta6cAAP7zUOPKkd6S7KlxpXVan151lqdPGmVG3oHg1chr4RvEHZzLNYxvVPpL99AWuZmqJeHtfvGWSn+otzTKNfrUV9z3YgGRXQY3uDIix+T4AAA="
+  },
+  "prod-icsi-pipettes": {
+    "width": 1400,
+    "height": 2100,
+    "widths": [
+      400,
+      640,
+      960,
+      1280
+    ],
+    "blur": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAADQAwCdASoQABgAPu1iqU2ppaOiMAgBMB2JYwAAW+8zdqFPofoIFgAA/olW5bjvXKj0eusweaouooWI2JlXLXGtWjP1lm0l47EeV78JP9ix8JGsnYZFPyykfLK2Jg7fsaAiPCJheE2/AAAA"
+  },
+  "prod-stereo-microscope": {
+    "width": 1400,
+    "height": 933,
+    "widths": [
+      400,
+      640,
+      960,
+      1280
+    ],
+    "blur": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAABQAgCdASoQAAsAA4BaJYgC7AYt9VblwTQNDyAAzKMoeo9LdLrbmpbiRN6Y7n7/zKPXTvaLm3umYoYN2G/x1DtY8zyhy9Kh0LOafCX4OUqWNjfRwfmDTrJu2vGYj7bK/b6E9GMuRunNQPlwAAA="
+  },
+  "prod-vitrification-kit": {
+    "width": 1400,
+    "height": 933,
+    "widths": [
+      400,
+      640,
+      960,
+      1280
+    ],
+    "blur": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAAAQAgCdASoQAAsAA4BaJZQAD4rsAWkmM8bAAP7w1NgC61U+j1zcdv/pZQlUByhH1hX/9FQ9Ak8Jclqh+xu5RXoiWRrq3Y0dSpmOkx++dGp9kzTrbIOe2Rvt8ZDUO1gbolIWP1+si2IAAA=="
   }
 }
