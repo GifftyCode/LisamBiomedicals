@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { categories } from "@/config/categories";
+import { services } from "@/config/services";
 import { siteConfig } from "@/config/site";
 import { products } from "@/content/products";
 
@@ -9,6 +10,8 @@ export const dynamic = "force-static";
 const routes = [
   "",
   "/shop",
+  "/services",
+  ...services.map((s) => `/services/${s.slug}`),
   ...categories.map((c) => `/shop/${c.slug}`),
   ...products.map((p) => `/shop/product/${p.slug}`),
 ];
