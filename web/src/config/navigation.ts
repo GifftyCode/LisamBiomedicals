@@ -24,13 +24,13 @@ export function isActive(pathname: string, href: string) {
   return pathname === href || pathname.startsWith(href);
 }
 
-export const footerCompanyNav: NavItem[] = [
-  { label: "About us", href: "/about/" },
-  { label: "Our services", href: "/services/" },
-  { label: "Embryologist training", href: "/training/" },
-  { label: "Partnerships", href: "/partnerships/" },
-  { label: "Book a consultation", href: "/book/" },
-  { label: "Contact", href: "/contact/" },
+export const footerInfoNav: NavItem[] = [
+  { label: "Home", href: "/" },
+  { label: "About Us", href: "/about/" },
+  { label: "Services", href: "/services/" },
+  { label: "Training", href: "/training/" },
+  { label: "FAQ", href: "/faq/" },
+  { label: "Contact Us", href: "/contact/" },
 ];
 
 export const legalNav: NavItem[] = [
