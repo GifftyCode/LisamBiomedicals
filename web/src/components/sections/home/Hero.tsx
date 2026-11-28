@@ -99,7 +99,7 @@ export function Hero() {
             <ul className="mt-16 grid animate-rise gap-px overflow-hidden rounded-2xl border border-white/15 bg-white/10 backdrop-blur-md [animation-delay:520ms] lg:grid-cols-3">
               {promises.map(({ Icon, title, text, iconClass }) => (
                 <li key={title} className="flex items-start gap-4 bg-navy-900/30 px-6 py-5 lg:px-7 lg:py-6">
-                  <span className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-white/10 text-white">
+                  <span className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-brand text-white shadow-[0_6px_18px_-6px_rgba(200,43,33,0.7)]">
                     <Icon className={iconClass} />
                   </span>
                   <span>
