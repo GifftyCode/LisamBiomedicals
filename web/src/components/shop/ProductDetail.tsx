@@ -6,9 +6,12 @@ import { Picture } from "@/components/ui/Picture";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { categories } from "@/config/categories";
 import { siteConfig } from "@/config/site";
+import { getGallery } from "@/content/galleries";
 import { productPolicies } from "@/content/policies";
 import { formatPrice, products, type Product } from "@/content/products";
+import { responsiveImage } from "@/lib/images";
 import { ProductCard } from "./ProductCard";
+import { ProductGallery } from "./ProductGallery";
 import { ProductPurchase } from "./ProductPurchase";
 
 const badges = [
@@ -65,20 +68,11 @@ export function ProductDetail({ product }: { product: Product }) {
           />
 
           <div className="mt-8 grid gap-10 lg:mt-10 lg:grid-cols-[minmax(0,527fr)_minmax(0,683fr)] lg:gap-[30px]">
-            <div className="relative">
-              <Picture
-                name={product.image}
-                alt={product.imageAlt}
-                sizes="(min-width: 1024px) 560px, 100vw"
-                priority
-                className="aspect-[527/500] w-full rounded-[20px]"
-              />
-              {product.isNew && (
-                <span className="absolute left-4 top-4 rounded-full bg-white/95 px-3.5 py-1.5 text-[11px] font-bold uppercase tracking-[0.14em] text-navy-800 shadow-sm">
-                  New
-                </span>
-              )}
-            </div>
+            <ProductGallery
+              name={product.name}
+              isNew={product.isNew}
+              images={getGallery(product).map((g) => responsiveImage(g.name, g.alt))}
+            />
 
             <div className="relative lg:pl-6">
               {/* Quality seal, in the spot of the Figma premium badge */}
