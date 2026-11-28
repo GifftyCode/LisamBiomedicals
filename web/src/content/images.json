@@ -88,6 +88,39 @@
     ],
     "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAQCdASoQAAoAA4BaJagCdADhTTkkoAD+5dvLpF0M8DMpuMgaryXx7MYZM8Nejd3R1cFMvDxXvKFWs5nTySqVkv70w6W2uvsfndDsbZWpnAAA"
   },
+  "prod-collection-containers": {
+    "width": 1400,
+    "height": 933,
+    "widths": [
+      400,
+      640,
+      960,
+      1280
+    ],
+    "blur": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAAAwAgCdASoQAAsAA4BaJbACdLoAArmbIqEEQADN8+GiAWA/EOfFDwthl87tBK67oDf5IvIvrWJ9KJLT6DtHXU6xadrSQTgKv/J4XOnQcy10HyNZdL+D3pM5/zITUoz/sGgDo08diYtOur5t3bx/gAAA"
+  },
+  "prod-cryo-devices": {
+    "width": 1400,
+    "height": 933,
+    "widths": [
+      400,
+      640,
+      960,
+      1280
+    ],
+    "blur": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAAAQAgCdASoQAAsAA4BaJZAC7AYtVCdlSOogAP6KWOM7ZiUfs+6wqMaLdKplAnhqIxvcMrwcL4ao9HRRCYUfJ9cEayFYX8Zbmpj9F3oMe9AxiR6taKVCRf0+SGBSXG/5Q+UC2ttOfkBbcXKe5UYfe7ZGAAA="
+  },
+  "prod-culture-dish": {
+    "width": 1400,
+    "height": 931,
+    "widths": [
+      400,
+      640,
+      960,
+      1280
+    ],
+    "blur": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADwAQCdASoQAAsAA4BaJQBOgCF57NjLGgAA/u/LFT0vZD0dTz6caQ9UIuB8uIhshUy1u6w6w4xzQAAA"
+  },
   "prod-culture-media-kit": {
     "width": 1400,
     "height": 933,
@@ -98,6 +131,50 @@
       1280
     ],
     "blur": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAABwAgCdASoQAAsAA4BaJZQAD4otqTq/myKta6cAAP7zUOPKkd6S7KlxpXVan151lqdPGmVG3oHg1chr4RvEHZzLNYxvVPpL99AWuZmqJeHtfvGWSn+otzTKNfrUV9z3YgGRXQY3uDIix+T4AAA="
+  },
+  "prod-culture-oil": {
+    "width": 1400,
+    "height": 2100,
+    "widths": [
+      400,
+      640,
+      960,
+      1280
+    ],
+    "blur": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAADQAwCdASoQABgAPu1iqU2ppaOiMAgBMB2JZQC7ABb0TyuH9liEVrgA9lCQZIGarSyCPWKOlml481gKfThPsfCA/QaI3m0u0OipJelGwCjLD0uXy9GP+OfQhiQP//eIN88V7JvbytPx9pjeTvRrcqqisAcSmbDMrqKdEPPECS9allRE5AAAAA=="
+  },
+  "prod-handling-medium": {
+    "width": 1400,
+    "height": 933,
+    "widths": [
+      400,
+      640,
+      960,
+      1280
+    ],
+    "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADwAQCdASoQAAsAA4BaJYwCdAEXe7pzHWAA9r3owp7Hf4xFFZoFPu0KujcskMWLavLlhICFa6jOPqGiMpQwurU/YXy8o5knpNoAk67RvY3vvwAA"
+  },
+  "prod-holding-pipettes": {
+    "width": 1400,
+    "height": 933,
+    "widths": [
+      400,
+      640,
+      960,
+      1280
+    ],
+    "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAABwAgCdASoQAAsAA4BaJYgCdAYt929a/11O44AAAP5Otx1YCsCCvCmzddkyiBCeOcYkUUMTFd5S5w9VEd3giFwGs8nrO7pKqqZxatFlYDf61JSl+JDOfncF5aETi2JqlN3gAA=="
+  },
+  "prod-icsi-microscope": {
+    "width": 1400,
+    "height": 933,
+    "widths": [
+      400,
+      640,
+      960,
+      1280
+    ],
+    "blur": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAAAwAgCdASoQAAsAA4BaJQBOgMWHlEftDjFIAAD70GYWGKyEut/L9sXyBJsx11epZ2B+K1sAfFGeu3qAhg9f89gVx9bjwmpC13Kn7aezWsqM1IPGx4Xlr4oBgmGR0QTGcfLOxgHmh7mgKMIAAAA="
   },
   "prod-icsi-pipettes": {
     "width": 1400,
@@ -110,6 +187,28 @@
     ],
     "blur": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAADQAwCdASoQABgAPu1iqU2ppaOiMAgBMB2JYwAAW+8zdqFPofoIFgAA/olW5bjvXKj0eusweaouooWI2JlXLXGtWjP1lm0l47EeV78JP9ix8JGsnYZFPyykfLK2Jg7fsaAiPCJheE2/AAAA"
   },
+  "prod-opu-needles": {
+    "width": 1400,
+    "height": 1938,
+    "widths": [
+      400,
+      640,
+      960,
+      1280
+    ],
+    "blur": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAAAwBACdASoQABYAPu1iqU2ppaOiMAgBMB2JZgCsAB9quAWSxp0U1c9OhAAA/t2JpPWJiZ+eTaxn2ZJXE4oJx3MG+GZApphLvPwprTsnHjiVun6gG9qNGqbd8K51Kinfw0guMHoI6j8tfTr6SL2gAWtB93gxyI4mcoEnEHwdn0nBs+TWKUPT+/AiJHLmW8AA"
+  },
+  "prod-sperm-gradient": {
+    "width": 1400,
+    "height": 933,
+    "widths": [
+      400,
+      640,
+      960,
+      1280
+    ],
+    "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADQAQCdASoQAAsAA4BaJbAAAuMnZLggmAD94Oer4dTBmPgs3qGmaDh59gd09RYFTs/Nl135iJy3ciX9FzNMfi5MAhTelEAcMvOAAA=="
+  },
   "prod-stereo-microscope": {
     "width": 1400,
     "height": 933,
@@ -121,6 +220,17 @@
     ],
     "blur": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAABQAgCdASoQAAsAA4BaJYgC7AYt9VblwTQNDyAAzKMoeo9LdLrbmpbiRN6Y7n7/zKPXTvaLm3umYoYN2G/x1DtY8zyhy9Kh0LOafCX4OUqWNjfRwfmDTrJu2vGYj7bK/b6E9GMuRunNQPlwAAA="
   },
+  "prod-transfer-catheter": {
+    "width": 1400,
+    "height": 2100,
+    "widths": [
+      400,
+      640,
+      960,
+      1280
+    ],
+    "blur": "data:image/webp;base64,UklGRrYAAABXRUJQVlA4IKoAAAAwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JZQAD5IHLrl+bIe1BoIECaxAA/tIW1X7RhpM5ytxglKgIm8u8ay0za/izNiEacVyPQjFPyOSvhVHzo8WVvmQAb44nu/EvKdgo+y2koNAdXiiyvWE2v+5hXtYVzVvCHKAfz1Fun2in0rDxLrlRez6S1iUV4MsiL+ybb63m7q9imLeP56Jiah8p+E/pm+sA2QAAAA=="
+  },
   "prod-vitrification-kit": {
     "width": 1400,
     "height": 933,
@@ -131,6 +241,17 @@
       1280
     ],
     "blur": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAAAQAgCdASoQAAsAA4BaJZQAD4rsAWkmM8bAAP7w1NgC61U+j1zcdv/pZQlUByhH1hX/9FQ9Ak8Jclqh+xu5RXoiWRrq3Y0dSpmOkx++dGp9kzTrbIOe2Rvt8ZDUO1gbolIWP1+si2IAAA=="
+  },
+  "prod-workstation": {
+    "width": 1400,
+    "height": 2100,
+    "widths": [
+      400,
+      640,
+      960,
+      1280
+    ],
+    "blur": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAAAQBACdASoQABgAPu1iqU2ppaQiMAgBMB2JZwARQAIHQmuoSEONTrTqUAD+7qFgLjrkC/VpV5ggGKMSSr2TSuFOMippHZmM7TgQvEOH3ErRGpZ8gN6XFWldsmKviI42v4ggMacQly60Hd6bx7YRsCkTw+dzLvJN6IE3zxKFMUZz6kFbxQGSW6enBi4G8BwA"
   },
   "svc-lab-setup": {
     "width": 1800,
