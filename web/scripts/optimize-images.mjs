@@ -10,7 +10,7 @@ const srcDir = path.join(root, "images-src");
 const outDir = path.join(root, "public", "images");
 const manifestPath = path.join(root, "src", "content", "images.json");
 
-const WIDTHS = [640, 960, 1280, 1920];
+const WIDTHS = [400, 640, 960, 1280, 1920];
 const QUALITY = 78;
 
 const exists = async (p) => !!(await stat(p).catch(() => null));

@@ -1,8 +1,75 @@
 {
+  "cat-andrology": {
+    "width": 1400,
+    "height": 933,
+    "widths": [
+      400,
+      640,
+      960,
+      1280
+    ],
+    "blur": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADwAQCdASoQAAsAA4BaJZQC7AEPC21uMAAA/u1JpGOltJjv8Q3RZKNnTnJk5XgPTBgAAA=="
+  },
+  "cat-consumables": {
+    "width": 1400,
+    "height": 931,
+    "widths": [
+      400,
+      640,
+      960,
+      1280
+    ],
+    "blur": "data:image/webp;base64,UklGRi4AAABXRUJQVlA4ICIAAABQAQCdASoQAAsAA4BaJTEkgDkwAP7wrAipBCG1aLazgNwA"
+  },
+  "cat-cryopreservation": {
+    "width": 1400,
+    "height": 933,
+    "widths": [
+      400,
+      640,
+      960,
+      1280
+    ],
+    "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQAgCdASoQAAsAA4BaJYwCdADhhCI3H3SwAP7QJMxUn344hl/sCdUpH4R3wAWGDsF2QVEQphqQwfxHgMb9aEHXVGpVtMukyPFlU/lR2Habqf6uhdQS1QAA"
+  },
+  "cat-culture-media": {
+    "width": 1400,
+    "height": 2100,
+    "widths": [
+      400,
+      640,
+      960,
+      1280
+    ],
+    "blur": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAAAQBACdASoQABgAPu1kqU2ppaOiMAgBMB2JZwAARYqit5fAwSW98/GFeADKvGSGz2SMGwYCTQcgkSwGgAfKYCHdWWpbkYg5qKjtJLkVhMJXc3X+SWugt7gNfky1WrLbqKimVoA9t6N4el+Z9zWO/DqsJSB+C7xCSCzvddT5oAA="
+  },
+  "cat-equipment": {
+    "width": 1400,
+    "height": 933,
+    "widths": [
+      400,
+      640,
+      960,
+      1280
+    ],
+    "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAADwAQCdASoQAAsAA4BaJbACdAEZnlbaXQAA/viMqPSDu+s2K+vDTmrenWRhDR6QYwAtkf5TzdE1Sy5/c47FhApmDujYMSG4jMMIYOlgBBx3qVyzb9gbV1OL45kr6TIAAAA="
+  },
+  "cat-micromanipulation": {
+    "width": 1400,
+    "height": 2099,
+    "widths": [
+      400,
+      640,
+      960,
+      1280
+    ],
+    "blur": "data:image/webp;base64,UklGRs4AAABXRUJQVlA4IMIAAADwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JYgCdMoAvQTO4xR8sWXjXZEJ/1ljndYgA/shtX1FS76TFl0Yd7NnCnH836GZx4mU9tJe02E2pjXWcVOpA0sXc010PY+RXAndRXQzgTmMvgmB/79zOAwSp/g5R2CRv7O5dwKdEsvMMDUznfLwVxrVQscj3IN0n1DlevZk8sdvwDjokefc/JxlkMHJuT0/+O0mCHnnWo37zuilwthk2lmRgo70EaK4xYXAAAA=="
+  },
   "hero-embryologist-dish": {
     "width": 2400,
     "height": 1564,
     "widths": [
+      400,
       640,
       960,
       1280,
