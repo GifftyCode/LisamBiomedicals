@@ -120,5 +120,27 @@
       1280
     ],
     "blur": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAAAQAgCdASoQAAsAA4BaJZQAD4rsAWkmM8bAAP7w1NgC61U+j1zcdv/pZQlUByhH1hX/9FQ9Ak8Jclqh+xu5RXoiWRrq3Y0dSpmOkx++dGp9kzTrbIOe2Rvt8ZDUO1gbolIWP1+si2IAAA=="
+  },
+  "svc-lab-setup": {
+    "width": 1800,
+    "height": 1201,
+    "widths": [
+      400,
+      640,
+      960,
+      1280
+    ],
+    "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAABQAgCdASoQAAsAA4BaJYwCdAYulVPZTbT9NIAA/tbDIlBfYnCRFI5ZJLVtTV0a+QjRj1AoZdxOx/efW4Thbdk/x1vBui9ACHPG3zUxMCSUr80rb0ir9SMr4XN52jd4gAA="
+  },
+  "svc-training": {
+    "width": 1800,
+    "height": 2700,
+    "widths": [
+      400,
+      640,
+      960,
+      1280
+    ],
+    "blur": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAABQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JQBdgMW+Z2yiA+4TMIhLT9NdwAM4Chr3nQZyMkAwJSt7nTb4WCCn0ODnhFTZAN/WZrarIShyXFWJB+bL8yhrCZETGOzPHdCELXQOegzoOrHL53quh1KZw/w21AgstvZYi7PNEvZ2Qtj99KOcAHjVrpHnW9gIGJ15dzUyWr3ot/OkQFGlZNGHeksEdvAtxgAA="
   }
 }
