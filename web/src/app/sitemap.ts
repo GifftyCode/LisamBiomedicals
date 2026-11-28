@@ -1,11 +1,17 @@
 import type { MetadataRoute } from "next";
 import { categories } from "@/config/categories";
 import { siteConfig } from "@/config/site";
+import { products } from "@/content/products";
 
 export const dynamic = "force-static";
 
 // Routes are added here as each page is built.
-const routes = ["", "/shop", ...categories.map((c) => `/shop/${c.slug}`)];
+const routes = [
+  "",
+  "/shop",
+  ...categories.map((c) => `/shop/${c.slug}`),
+  ...products.map((p) => `/shop/product/${p.slug}`),
+];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return routes.map((path) => ({
