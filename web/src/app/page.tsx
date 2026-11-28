@@ -2,6 +2,7 @@ import { Brands } from "@/components/sections/home/Brands";
 import { Categories } from "@/components/sections/home/Categories";
 import { FeaturedProducts } from "@/components/sections/home/FeaturedProducts";
 import { Hero } from "@/components/sections/home/Hero";
+import { Process } from "@/components/sections/home/Process";
 import { Services } from "@/components/sections/home/Services";
 
 export default function HomePage() {
@@ -11,6 +12,7 @@ export default function HomePage() {
       <Categories />
       <FeaturedProducts />
       <Services />
+      <Process />
       <Brands />
     </main>
   );
