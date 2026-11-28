@@ -1,4 +1,5 @@
 import { Categories } from "@/components/sections/home/Categories";
+import { FeaturedProducts } from "@/components/sections/home/FeaturedProducts";
 import { Hero } from "@/components/sections/home/Hero";
 
 export default function HomePage() {
@@ -6,6 +7,7 @@ export default function HomePage() {
     <main>
       <Hero />
       <Categories />
+      <FeaturedProducts />
     </main>
   );
 }
