@@ -1,3 +1,4 @@
+import { BookingBanner } from "@/components/sections/home/BookingBanner";
 import { Brands } from "@/components/sections/home/Brands";
 import { Categories } from "@/components/sections/home/Categories";
 import { FeaturedProducts } from "@/components/sections/home/FeaturedProducts";
@@ -14,6 +15,7 @@ export default function HomePage() {
       <Services />
       <Process />
       <Brands />
+      <BookingBanner />
     </main>
   );
 }

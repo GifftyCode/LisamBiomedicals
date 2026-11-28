@@ -65,6 +65,17 @@
     ],
     "blur": "data:image/webp;base64,UklGRs4AAABXRUJQVlA4IMIAAADwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JYgCdMoAvQTO4xR8sWXjXZEJ/1ljndYgA/shtX1FS76TFl0Yd7NnCnH836GZx4mU9tJe02E2pjXWcVOpA0sXc010PY+RXAndRXQzgTmMvgmB/79zOAwSp/g5R2CRv7O5dwKdEsvMMDUznfLwVxrVQscj3IN0n1DlevZk8sdvwDjokefc/JxlkMHJuT0/+O0mCHnnWo37zuilwthk2lmRgo70EaK4xYXAAAA=="
   },
+  "cta-microscope": {
+    "width": 1800,
+    "height": 2700,
+    "widths": [
+      400,
+      640,
+      960,
+      1280
+    ],
+    "blur": "data:image/webp;base64,UklGRtAAAABXRUJQVlA4IMQAAAAwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JaACdAYwIoM7bGejzf31XbQQA/q+7dMJj8XaO7tp5+b1++G/iqqyYlYSJ93uaQwSpF4dIKc0DIaEExVEHp3Euc/JcHVSQYBASucWVrYFZq23s6tY6X8gXEenskF9DBs3uWiSP2UD21aqMnzdBl9GA3ewn9J/z+vKgLLuaW0oQRWPmsJJPT0Q1u+lFdVWznUDeUQcNRkSXniLT0qmQQLINrd2MfkT5H9XNLwAA"
+  },
   "hero-embryologist-dish": {
     "width": 2400,
     "height": 1564,
