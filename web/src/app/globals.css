@@ -1,21 +1,51 @@
 @import "tailwindcss";
 
 /*
-  Design tokens. Calm neutral base with the Lisam orange used only as an accent.
-  Values are provisional and get aligned to the Figma file in the design phase.
+  Design tokens.
+  Layout and type follow the Lofty Mediquip Figma file (Lato, 1440 frame, 1240 content width).
+  The Figma blues are replaced with a calm navy and mist palette; the Lisam orange
+  takes the place of the Figma amber accent and is used sparingly.
 */
 @theme {
+  /* Brand accent (from the Lisam logo) */
   --color-brand: #e5482d;
-  --color-brand-soft: #fdeee9;
+  --color-brand-dark: #c73a22;
+  --color-brand-soft: #fcebe6;
 
-  --color-ink: #14201f;
-  --color-ink-muted: #5b6766;
-  --color-surface: #ffffff;
-  --color-surface-alt: #f6f5f2;
-  --color-line: #e6e3dd;
-  --color-sage: #dfe8e4;
+  /* Primary navy (replaces Figma #3164b7 / #18315a) */
+  --color-navy-900: #142235;
+  --color-navy-800: #1c2f47;
+  --color-navy-700: #26405f;
+  --color-navy-600: #3a5677;
 
-  --font-sans: var(--font-sans-base), ui-sans-serif, system-ui, sans-serif;
+  /* Mist surfaces (replaces Figma panel #ecf2fe) */
+  --color-mist-50: #f7f8f7;
+  --color-mist-100: #eff2f1;
+  --color-mist-200: #e2e7e6;
+
+  /* Text and lines */
+  --color-ink: #17212b;
+  --color-ink-muted: #5c6670;
+  --color-line: #e3e6e5;
+  --color-success: #2f7d5b;
+
+  --font-sans: var(--font-lato), ui-sans-serif, system-ui, sans-serif;
+
+  --container-site: 1240px;
+}
+
+@utility container-site {
+  width: 100%;
+  max-width: var(--container-site);
+  margin-inline: auto;
+  padding-inline: 1rem;
+
+  @media (width >= 48rem) {
+    padding-inline: 1.5rem;
+  }
+  @media (width >= 80rem) {
+    padding-inline: 0;
+  }
 }
 
 html {
@@ -23,7 +53,7 @@ html {
 }
 
 body {
-  background: var(--color-surface);
+  background: #ffffff;
   color: var(--color-ink);
   font-family: var(--font-sans);
 }
