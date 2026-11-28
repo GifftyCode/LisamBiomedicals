@@ -1,3 +1,5 @@
+import * as Icons from "@/components/icons";
+
 // Temporary design token preview. Replaced by the real home page in the next phase.
 const swatches = [
   { name: "Brand orange", token: "bg-brand", hex: "#C82B21", note: "Accent only" },
@@ -54,6 +56,29 @@ export default function Home() {
             <span className="border-b-2 border-brand pb-1">Home</span>
             <span className="text-white/80">Shop</span>
             <span className="text-white/80">Services</span>
+          </div>
+        </div>
+
+        <div className="mt-12 rounded-2xl border border-line bg-white p-8">
+          <p className="text-sm uppercase tracking-[0.2em] text-navy-600">Figma icons</p>
+          <div className="mt-6 grid grid-cols-3 gap-6 sm:grid-cols-6 lg:grid-cols-10">
+            {Object.entries(Icons)
+              .filter(([name]) => name.startsWith("Icon"))
+              .map(([name, Icon], i) => {
+                const Cmp = Icon as (p: { className?: string }) => React.ReactElement;
+                return (
+                  <div key={name} className="flex flex-col items-center gap-2 text-center">
+                    <Cmp className={`h-10 w-auto ${i % 7 === 3 ? "text-brand" : "text-navy-800"}`} />
+                    <span className="text-[10px] text-ink-muted">{name.replace("Icon", "")}</span>
+                  </div>
+                );
+              })}
+          </div>
+          <div className="mt-8 flex gap-4 rounded-xl bg-navy-800 p-4 text-white">
+            <Icons.IconFacebook className="h-7 w-7" />
+            <Icons.IconInstagram className="h-7 w-7" />
+            <Icons.IconTwitter className="h-7 w-7" />
+            <Icons.IconLinkedin className="h-7 w-7" />
           </div>
         </div>
       </div>
