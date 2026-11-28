@@ -8,12 +8,12 @@ import { PageHero } from "@/components/ui/PageHero";
 import { Picture } from "@/components/ui/Picture";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { siteConfig } from "@/config/site";
-import { getService, services } from "@/config/services";
+import { getService, serviceHref, services, templatedServices } from "@/config/services";
 
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return services.map((s) => ({ slug: s.slug }));
+  return templatedServices.map((s) => ({ slug: s.slug }));
 }
 
 export async function generateMetadata({ params }: PageProps<"/services/[slug]">): Promise<Metadata> {
@@ -184,7 +184,7 @@ export default async function ServicePage({ params }: PageProps<"/services/[slug
           <ul className="mt-10 grid gap-6 md:grid-cols-3">
             {others.map((s) => (
               <li key={s.slug}>
-                <Link href={`/services/${s.slug}/`} className="group block">
+                <Link href={serviceHref(s)} className="group block">
                   <div className="relative overflow-hidden rounded-[20px]">
                     <Picture
                       name={s.image}

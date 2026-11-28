@@ -248,6 +248,20 @@ export const services: Service[] = [
   },
 ];
 
+// Training and partnerships have their own dedicated pages.
+const dedicatedPages: Record<string, string> = {
+  training: "/training/",
+  partnerships: "/partnerships/",
+};
+
+/** Where a service lives on the site */
+export function serviceHref(s: Service) {
+  return dedicatedPages[s.slug] ?? `/services/${s.slug}/`;
+}
+
+/** Services rendered by the /services/[slug] template */
+export const templatedServices = services.filter((s) => !dedicatedPages[s.slug]);
+
 export function getService(slug: string) {
   return services.find((s) => s.slug === slug);
 }

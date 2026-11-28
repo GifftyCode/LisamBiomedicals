@@ -6,7 +6,7 @@ import { ServiceIcon } from "@/components/services/ServiceIcon";
 import { PillLink, TextLink } from "@/components/ui/ArrowLink";
 import { PageHero } from "@/components/ui/PageHero";
 import { Picture } from "@/components/ui/Picture";
-import { services } from "@/config/services";
+import { serviceHref, services } from "@/config/services";
 
 export const metadata: Metadata = {
   title: "IVF Lab Services: Setup, Training, Maintenance and More",
@@ -56,7 +56,7 @@ export default function ServicesPage() {
             const flip = i % 2 === 1;
             return (
               <article id={s.slug} key={s.slug} className="grid scroll-mt-28 items-center gap-10 lg:grid-cols-2 lg:gap-16">
-                <Link href={`/services/${s.slug}/`} className={`group relative block overflow-hidden rounded-[22px] ${flip ? "lg:order-2" : ""}`}>
+                <Link href={serviceHref(s)} className={`group relative block overflow-hidden rounded-[22px] ${flip ? "lg:order-2" : ""}`}>
                   <Picture
                     name={s.image}
                     alt={s.imageAlt}
@@ -84,7 +84,7 @@ export default function ServicesPage() {
                     ))}
                   </ul>
                   <div className="mt-9">
-                    <TextLink href={`/services/${s.slug}/`}>Explore {s.title.toLowerCase()}</TextLink>
+                    <TextLink href={serviceHref(s)}>Explore {s.title.toLowerCase()}</TextLink>
                   </div>
                 </div>
               </article>

@@ -11,7 +11,7 @@ import {
 import { Picture } from "@/components/ui/Picture";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { bookingCta } from "@/config/navigation";
-import { services, type Service, type ServiceIcon } from "@/config/services";
+import { serviceHref, services, type Service, type ServiceIcon } from "@/config/services";
 
 // Job icons from the Figma careers page, mapped to Lisam's services.
 const icons: Record<ServiceIcon, (p: IconProps) => React.ReactElement> = {
@@ -35,7 +35,7 @@ function ImageTile({ service, index, className = "" }: { service: Service; index
   const Icon = icons[service.icon];
   return (
     <Link
-      href={`/services/${service.slug}/`}
+      href={serviceHref(service)}
       className={`group relative isolate flex min-h-[380px] flex-col justify-end overflow-hidden rounded-[20px] p-7 text-white lg:p-9 ${className}`}
     >
       {service.image && (
@@ -69,7 +69,7 @@ function TextTile({ service, index }: { service: Service; index: number }) {
   const Icon = icons[service.icon];
   return (
     <Link
-      href={`/services/${service.slug}/`}
+      href={serviceHref(service)}
       className="group flex h-full flex-col rounded-[20px] bg-mist-50 p-7 ring-1 ring-line transition-all duration-500 hover:-translate-y-1 hover:bg-white hover:shadow-[0_24px_50px_-24px_rgba(20,34,53,0.3)] lg:p-8"
     >
       <div className="flex items-start justify-between">
