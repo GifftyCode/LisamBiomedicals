@@ -1,6 +1,6 @@
 // Temporary design token preview. Replaced by the real home page in the next phase.
 const swatches = [
-  { name: "Brand orange", token: "bg-brand", hex: "#E5482D", note: "Accent only" },
+  { name: "Brand orange", token: "bg-brand", hex: "#C82B21", note: "Accent only" },
   { name: "Navy 900", token: "bg-navy-900", hex: "#142235", note: "Footer, deep panels" },
   { name: "Navy 800", token: "bg-navy-800", hex: "#1C2F47", note: "Nav bar, headings" },
   { name: "Navy 600", token: "bg-navy-600", hex: "#3A5677", note: "Secondary text on light" },

@@ -8,9 +8,9 @@
 */
 @theme {
   /* Brand accent (from the Lisam logo) */
-  --color-brand: #e5482d;
-  --color-brand-dark: #c73a22;
-  --color-brand-soft: #fcebe6;
+  --color-brand: #c82b21;
+  --color-brand-dark: #a6221a;
+  --color-brand-soft: #fbeae8;
 
   /* Primary navy (replaces Figma #3164b7 / #18315a) */
   --color-navy-900: #142235;
