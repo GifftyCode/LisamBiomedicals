@@ -23,3 +23,18 @@ export function isActive(pathname: string, href: string) {
   if (href === "/") return pathname === "/";
   return pathname === href || pathname.startsWith(href);
 }
+
+export const footerCompanyNav: NavItem[] = [
+  { label: "About us", href: "/about/" },
+  { label: "Our services", href: "/services/" },
+  { label: "Embryologist training", href: "/training/" },
+  { label: "Partnerships", href: "/partnerships/" },
+  { label: "Book a consultation", href: "/book/" },
+  { label: "Contact", href: "/contact/" },
+];
+
+export const legalNav: NavItem[] = [
+  { label: "Privacy", href: "/privacy/" },
+  { label: "Terms", href: "/terms/" },
+  { label: "Shipping and returns", href: "/shipping-returns/" },
+];
