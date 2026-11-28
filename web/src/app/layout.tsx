@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Lato } from "next/font/google";
+import { Cormorant_Garamond, Lato } from "next/font/google";
 import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
 import { siteConfig } from "@/config/site";
@@ -11,6 +11,15 @@ const lato = Lato({
   subsets: ["latin"],
   weight: ["300", "400", "700", "900"],
   style: ["normal", "italic"],
+  display: "swap",
+});
+
+// Display serif, used sparingly for accent words in large headlines.
+const display = Cormorant_Garamond({
+  variable: "--font-cormorant",
+  subsets: ["latin"],
+  weight: ["500"],
+  style: ["italic"],
   display: "swap",
 });
 
@@ -47,7 +56,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className={`${lato.variable} h-full antialiased`}>
+    <html lang="en" className={`${lato.variable} ${display.variable} h-full antialiased`}>
       <body className="min-h-full flex flex-col">
         <a
           href="#main"

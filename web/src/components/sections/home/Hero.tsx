@@ -2,92 +2,114 @@ import Link from "next/link";
 import { IconAuthentic, IconPayment, IconShipping } from "@/components/icons";
 import { Picture } from "@/components/ui/Picture";
 
-const highlights = [
-  "Culture media, oils and handling solutions from manufacturers clinics already trust",
-  "Benchtop incubators, IVF workstations and micromanipulation systems",
-  "Laboratory design, installation and commissioning from an empty room to first transfer",
-  "Hands-on embryologist training and planned equipment maintenance",
+const promises = [
+  {
+    Icon: IconShipping,
+    title: "Tracked delivery",
+    text: "Careful, tracked shipping across Nigeria and abroad",
+    iconClass: "h-6 w-auto",
+  },
+  {
+    Icon: IconAuthentic,
+    title: "Authentic products",
+    text: "Genuine products sourced from approved manufacturers",
+    iconClass: "h-7 w-auto",
+  },
+  {
+    Icon: IconPayment,
+    title: "Secure payment",
+    text: "Pay online by card or bank transfer, protected by Paystack",
+    iconClass: "h-7 w-auto",
+  },
 ];
 
-const assurances = [
-  { Icon: IconShipping, label: "Fast, tracked delivery", iconClass: "h-[34px] w-auto" },
-  { Icon: IconAuthentic, label: "100% authentic products", iconClass: "h-[38px] w-auto" },
-  { Icon: IconPayment, label: "Secure online payment", iconClass: "h-[36px] w-auto" },
-];
+function Arrow({ className = "" }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 20 20" fill="none" aria-hidden="true" className={className}>
+      <path d="M4 10h11m0 0-4.5-4.5M15 10l-4.5 4.5" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  );
+}
 
 export function Hero() {
   return (
-    <section aria-labelledby="hero-title" className="pb-12 pt-6 lg:pb-20 lg:pt-10">
+    <section aria-labelledby="hero-title" className="pb-14 pt-2 lg:pb-24 lg:pt-4">
       <div className="container-site">
-        {/* Section label and title, styled after the Figma landing page heading */}
-        <p className="text-[15px] uppercase tracking-[0.08em] text-navy-600 lg:text-[17px]">IVF laboratory solutions</p>
-        <h1
-          id="hero-title"
-          className="mt-2 max-w-[920px] text-[26px] font-normal uppercase leading-[1.2] text-ink sm:text-[30px] lg:text-[34px]"
-        >
-          Equipment, media and expertise for IVF laboratories in Nigeria and beyond
-        </h1>
+        <div className="relative isolate overflow-hidden rounded-[22px] bg-navy-900 lg:rounded-[28px]">
+          {/* Photograph */}
+          <div className="absolute inset-0 -z-10">
+            <Picture
+              name="hero-embryologist-dish"
+              alt="Embryologist holding a culture dish with fine tweezers over a microscope stage"
+              sizes="(min-width: 1280px) 1240px, 100vw"
+              priority
+              className="h-full w-full bg-navy-900"
+              imgClassName="animate-settle object-[70%_50%]"
+            />
+          </div>
+          {/* Navy wash so the type reads cleanly over the image */}
+          <div
+            aria-hidden="true"
+            className="absolute inset-0 -z-10 bg-gradient-to-b from-navy-900/80 via-navy-900/75 to-navy-900/95 lg:bg-[linear-gradient(90deg,rgb(20_34_53)_0%,rgb(20_34_53/0.88)_34%,rgb(20_34_53/0.35)_68%,rgb(20_34_53/0.05)_100%)]"
+          />
 
-        {/* Feature card, built from the Figma FEATURES component */}
-        <div className="mt-8 grid overflow-hidden rounded-[10px] bg-mist-100 lg:mt-10 lg:grid-cols-[1fr_1.05fr]">
-          <div className="order-2 flex flex-col px-6 py-8 sm:px-10 sm:py-10 lg:order-1 lg:py-12 lg:pl-12 lg:pr-10">
-            <p className="max-w-[520px] text-[17px] leading-relaxed text-ink-muted lg:text-[18px]">
-              From the first culture dish to a fully commissioned lab, we supply fertility clinics with trusted IVF
-              products and stay on hand to help them perform.
-            </p>
+          <div className="flex min-h-[600px] flex-col justify-between px-6 pb-6 pt-14 sm:px-10 lg:min-h-[680px] lg:px-16 lg:pb-8 lg:pt-24">
+            <div className="max-w-[620px]">
+              <p className="flex animate-rise items-center gap-4 text-[12px] font-bold uppercase tracking-[0.32em] text-white/70">
+                <span className="h-px w-10 bg-brand" />
+                IVF laboratory specialists
+              </p>
 
-            <ul className="mt-7 space-y-4">
-              {highlights.map((item) => (
-                <li key={item} className="flex gap-3.5 text-[16px] leading-snug text-ink lg:text-[17px]">
-                  {/* Dash and dot bullet from the Figma card */}
-                  <span aria-hidden="true" className="mt-[9px] flex shrink-0 items-center">
-                    <span className="h-[2px] w-2.5 bg-brand" />
-                    <span className="h-[9px] w-[9px] rounded-full bg-brand" />
+              <h1
+                id="hero-title"
+                className="mt-7 animate-rise text-[38px] font-light leading-[1.08] tracking-[-0.01em] text-white [animation-delay:120ms] sm:text-[54px] lg:text-[68px]"
+              >
+                Precision for the lab
+                <span className="block font-display text-[1.12em] font-medium italic tracking-normal text-white">
+                  where life begins
+                </span>
+              </h1>
+
+              <p className="mt-7 max-w-[500px] animate-rise text-[17px] font-light leading-[1.7] text-white/75 [animation-delay:240ms] lg:text-[18px]">
+                Culture media, consumables and laboratory equipment for fertility clinics, with the people to install it,
+                maintain it and train the embryologists who rely on it.
+              </p>
+
+              <div className="mt-10 flex animate-rise flex-col gap-5 [animation-delay:360ms] sm:flex-row sm:items-center sm:gap-8">
+                <Link
+                  href="/shop/"
+                  className="group inline-flex h-14 items-center justify-center gap-3 rounded-full bg-white pl-8 pr-6 text-[14px] font-bold uppercase tracking-[0.14em] text-navy-900 transition-colors duration-300 hover:bg-brand hover:text-white"
+                >
+                  Explore products
+                  <Arrow className="h-5 w-5 transition-transform duration-300 group-hover:translate-x-1" />
+                </Link>
+                <Link
+                  href="/book/"
+                  className="group inline-flex items-center justify-center gap-3 text-[14px] font-bold uppercase tracking-[0.14em] text-white"
+                >
+                  <span className="border-b border-white/30 pb-1 transition-colors duration-300 group-hover:border-brand">
+                    Book a consultation
                   </span>
-                  {item}
-                </li>
-              ))}
-            </ul>
-
-            <div className="mt-9 grid gap-3 sm:flex sm:flex-wrap">
-              <Link
-                href="/shop/"
-                className="inline-flex h-[50px] items-center justify-center rounded-lg bg-navy-800 px-7 text-[14px] font-bold uppercase tracking-[0.08em] text-white transition-colors hover:bg-brand"
-              >
-                Shop products
-              </Link>
-              <Link
-                href="/book/"
-                className="inline-flex h-[50px] items-center justify-center rounded-lg border border-navy-800 px-7 text-[14px] font-bold uppercase tracking-[0.08em] text-navy-800 transition-colors hover:border-brand hover:text-brand"
-              >
-                Book a consultation
-              </Link>
+                  <Arrow className="h-5 w-5 transition-transform duration-300 group-hover:translate-x-1" />
+                </Link>
+              </div>
             </div>
 
-            <ul className="mt-auto grid grid-cols-3 pt-10">
-              {assurances.map(({ Icon, label, iconClass }, i) => (
-                <li
-                  key={label}
-                  className={`flex flex-col items-center gap-3 px-2 text-center ${i > 0 ? "border-l border-navy-600/30" : ""}`}
-                >
-                  <span className="flex h-10 items-end text-brand">
+            {/* Glass strip with the three service promises */}
+            <ul className="mt-16 grid animate-rise gap-px overflow-hidden rounded-2xl border border-white/15 bg-white/10 backdrop-blur-md [animation-delay:520ms] lg:grid-cols-3">
+              {promises.map(({ Icon, title, text, iconClass }) => (
+                <li key={title} className="flex items-start gap-4 bg-navy-900/30 px-6 py-5 lg:px-7 lg:py-6">
+                  <span className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-white/10 text-white">
                     <Icon className={iconClass} />
                   </span>
-                  <span className="text-[12px] uppercase leading-tight tracking-[0.04em] text-brand-dark sm:text-[14px]">
-                    {label}
+                  <span>
+                    <span className="block text-[13px] font-bold uppercase tracking-[0.14em] text-white">{title}</span>
+                    <span className="mt-1.5 block text-[14px] font-light leading-snug text-white/65">{text}</span>
                   </span>
                 </li>
               ))}
             </ul>
           </div>
-
-          <Picture
-            name="hero-embryologist-dish"
-            alt="Embryologist holding a culture dish with fine tweezers over a microscope stage"
-            sizes="(min-width: 1024px) 640px, 100vw"
-            priority
-            className="order-1 aspect-[4/3] lg:order-2 lg:aspect-auto lg:min-h-[560px]"
-          />
         </div>
       </div>
     </section>
