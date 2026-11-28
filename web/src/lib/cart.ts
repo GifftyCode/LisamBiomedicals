@@ -66,6 +66,10 @@ export function setQuantity(slug: string, qty: number) {
   commit(qty <= 0 ? lines.filter((l) => l.slug !== slug) : lines.map((l) => (l.slug === slug ? { ...l, qty } : l)));
 }
 
+export function removeFromCart(slug: string) {
+  setQuantity(slug, 0);
+}
+
 export function clearCart() {
   commit(EMPTY);
 }
@@ -76,4 +80,11 @@ export function useCart() {
 
 export function useCartCount() {
   return useCart().reduce((sum, l) => sum + l.qty, 0);
+}
+
+const noop = () => () => {};
+
+/** False during the server render and hydration, true once the browser cart can be read. */
+export function useHydrated() {
+  return useSyncExternalStore(noop, () => true, () => false);
 }
