@@ -15,6 +15,8 @@ const routes = [
   "/training",
   "/partnerships",
   "/about",
+  "/book",
+  "/contact",
   ...categories.map((c) => `/shop/${c.slug}`),
   ...products.map((p) => `/shop/product/${p.slug}`),
 ];
