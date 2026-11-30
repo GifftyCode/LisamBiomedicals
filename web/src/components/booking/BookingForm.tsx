@@ -71,6 +71,7 @@ export function BookingForm({ productNames }: { productNames: Record<string, str
   const [bot, setBot] = useState("");
   const [status, setStatus] = useState<"idle" | "sending" | "sent">("idle");
   const [alert, setAlert] = useState("");
+  const [reference, setReference] = useState("");
 
   const days = useMemo(() => (hydrated ? nextWorkingDays(10) : []), [hydrated]);
   const typeInfo = types.find((t) => t.id === type);
@@ -112,8 +113,10 @@ export function BookingForm({ productNames }: { productNames: Record<string, str
       time,
       format,
       ...details,
+      website: bot,
     });
     if (res.ok) {
+      setReference(typeof res.data.reference === "string" ? res.data.reference : "");
       setStatus("sent");
       go(3);
     } else {
@@ -140,6 +143,12 @@ export function BookingForm({ productNames }: { productNames: Record<string, str
           Thank you, {details.name.split(" ")[0]}. We will confirm your {typeInfo?.title.toLowerCase()} for {longDate(date)} at {time} by
           email or phone.
         </p>
+        {reference && (
+          <p className="mt-5 inline-flex items-center gap-3 rounded-full bg-white px-5 py-2.5 text-[14px] text-navy-900 ring-1 ring-line">
+            <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-ink-muted">Your reference</span>
+            <span className="font-bold tracking-[0.06em]">{reference}</span>
+          </p>
+        )}
         <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
           <Link href="/" className="inline-flex h-12 items-center justify-center rounded-full bg-navy-800 px-7 text-[12px] font-bold uppercase tracking-[0.14em] text-white hover:bg-brand">
             Back to home

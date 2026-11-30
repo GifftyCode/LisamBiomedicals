@@ -1,7 +1,9 @@
-export type SubmitResult = { ok: true } | { ok: false; error: string; notConnected?: boolean };
+export type SubmitResult =
+  | { ok: true; data: Record<string, unknown> }
+  | { ok: false; error: string; fields?: Record<string, string>; notConnected?: boolean };
 
 /**
- * Sends a form to the PHP API on the same host (built in the backend phase).
+ * Sends a form to the PHP API (public_html/api on the live site).
  * Never pretends to succeed: if the API is not configured or fails, the caller shows an honest message.
  */
 export async function submitForm(path: string, data: Record<string, unknown>): Promise<SubmitResult> {
@@ -19,12 +21,20 @@ export async function submitForm(path: string, data: Record<string, unknown>): P
       headers: { "Content-Type": "application/json", Accept: "application/json" },
       body: JSON.stringify(data),
     });
-    if (!res.ok) throw new Error(String(res.status));
-    return { ok: true };
+    const json = (await res.json().catch(() => ({}))) as Record<string, unknown>;
+    if (res.ok && json.ok) return { ok: true, data: json };
+    return {
+      ok: false,
+      error:
+        typeof json.error === "string"
+          ? json.error
+          : "We could not send your request just now. Please try again in a moment, or contact us by phone or email.",
+      fields: (json.fields as Record<string, string>) ?? undefined,
+    };
   } catch {
     return {
       ok: false,
-      error: "We could not send your request just now. Please try again in a moment, or contact us by phone or email.",
+      error: "We could not reach our server. Please check your connection and try again, or contact us by phone or email.",
     };
   }
 }

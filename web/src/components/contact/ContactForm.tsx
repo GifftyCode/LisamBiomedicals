@@ -53,8 +53,8 @@ export function ContactForm({ productNames }: { productNames: Record<string, str
     setAlert("");
     const res = await submitForm("contact", {
       ...values,
-      subjectLabel: subjects.find((s) => s.id === values.subject)?.label,
       product,
+      website: bot,
     });
     if (res.ok) setStatus("sent");
     else {
