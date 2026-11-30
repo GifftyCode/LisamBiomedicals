@@ -1,0 +1,13 @@
+{
+  "name": "lisam/api",
+  "description": "Lisam Biomedicals API: forms, orders, Paystack payments and shipment tracking",
+  "type": "project",
+  "require": {
+    "php": ">=8.1",
+    "phpmailer/phpmailer": "^6.9"
+  },
+  "autoload": {
+    "psr-4": { "Lisam\\": "src/" }
+  },
+  "config": { "optimize-autoloader": true, "sort-packages": true }
+}
