@@ -62,6 +62,13 @@ export function MobileMenu() {
           open ? "translate-x-0" : "translate-x-full"
         }`}
         inert={!open}
+        onClick={(e) => {
+          const link = (e.target as HTMLElement).closest("a");
+          if (!link) return;
+          setOpen(false);
+          // Choosing the page you are already on should still take you to its top
+          if (link.pathname === window.location.pathname) window.scrollTo({ top: 0 });
+        }}
       >
         <div className="flex items-center justify-between border-b border-line px-5 py-4">
           <span className="text-sm font-bold uppercase tracking-[0.18em] text-navy-600">Menu</span>
@@ -95,7 +102,7 @@ export function MobileMenu() {
           <ul className="mt-2">
             {(signedIn ? (isAdmin ? [...accountNav, adminLink] : accountNav) : guestNav).map((item) => (
               <li key={item.href}>
-                <Link href={item.href} onClick={() => setOpen(false)} className="block py-2 text-[15px] text-ink hover:text-navy-800">
+                <Link href={item.href} className="block py-2 text-[15px] text-ink hover:text-navy-800">
                   {item.label}
                 </Link>
               </li>
