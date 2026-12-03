@@ -3,7 +3,7 @@
 declare(strict_types=1);
 
 // Update an order's progress and email the customer, until the admin panel exists.
-// php bin/order-status.php LB-OR-XXXXXXXX dispatched "Left our Lagos office" "Carrier name" "TRACKING123"
+// php bin/order-status.php LB-OR-XXXXXXXX dispatched "Left our Abuja office" "Carrier name" "TRACKING123"
 
 use Lisam\Db;
 use Lisam\Orders;

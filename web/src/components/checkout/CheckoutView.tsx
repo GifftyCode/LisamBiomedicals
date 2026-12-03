@@ -56,7 +56,7 @@ function CheckoutForm({ user, catalog }: { user: User; catalog: CartCatalogItem[
   }
 
   const { states, zones } = result.data;
-  const zone = values.state ? zones.find((z) => z.id === (values.state === "Lagos" ? "lagos" : "nigeria")) : undefined;
+  const zone = values.state ? zones.find((z) => z.id === (values.state === "FCT Abuja" ? "abuja" : "nigeria")) : undefined;
   const total = subtotal + (zone?.fee ?? 0);
 
   const set = (k: Key) => (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) =>

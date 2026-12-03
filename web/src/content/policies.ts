@@ -2,7 +2,7 @@
 export const productPolicies: { title: string; body: string }[] = [
   {
     title: "Shipping policy",
-    body: "Orders confirmed before 12 noon on a working day are usually packed the same day. Delivery within Lagos typically takes one to two working days and two to five working days elsewhere in Nigeria. International shipments are quoted individually. Temperature-sensitive items are packed to protect them in transit, and every order comes with a tracking reference.",
+    body: "Orders confirmed before 12 noon on a working day are usually packed the same day. Delivery within Abuja typically takes one to two working days and two to five working days elsewhere in Nigeria. International shipments are quoted individually. Temperature-sensitive items are packed to protect them in transit, and every order comes with a tracking reference.",
   },
   {
     title: "Returns and refunds",

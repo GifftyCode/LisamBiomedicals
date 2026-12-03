@@ -8,7 +8,7 @@ namespace Lisam;
 final class Shipping
 {
     public const ZONES = [
-        'lagos' => ['label' => 'Within Lagos', 'fee' => 5000, 'eta' => '1 to 2 working days'],
+        'abuja' => ['label' => 'Within Abuja (FCT)', 'fee' => 5000, 'eta' => '1 to 2 working days'],
         'nigeria' => ['label' => 'Elsewhere in Nigeria', 'fee' => 10000, 'eta' => '2 to 5 working days'],
     ];
 
@@ -22,6 +22,6 @@ final class Shipping
     /** The fee follows the delivery state, so it cannot be chosen separately */
     public static function zoneFor(string $state): string
     {
-        return $state === 'Lagos' ? 'lagos' : 'nigeria';
+        return $state === 'FCT Abuja' ? 'abuja' : 'nigeria';
     }
 }
