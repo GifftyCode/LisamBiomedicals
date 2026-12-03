@@ -221,15 +221,14 @@
     "blur": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAABwAgCdASoQAAsAA4BaJZQAD4otqTq/myKta6cAAP7zUOPKkd6S7KlxpXVan151lqdPGmVG3oHg1chr4RvEHZzLNYxvVPpL99AWuZmqJeHtfvGWSn+otzTKNfrUV9z3YgGRXQY3uDIix+T4AAA="
   },
   "prod-culture-oil": {
-    "width": 1400,
-    "height": 2100,
+    "width": 980,
+    "height": 1470,
     "widths": [
       400,
       640,
-      960,
-      1280
+      960
     ],
-    "blur": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAADQAwCdASoQABgAPu1iqU2ppaOiMAgBMB2JZQC7ABb0TyuH9liEVrgA9lCQZIGarSyCPWKOlml481gKfThPsfCA/QaI3m0u0OipJelGwCjLD0uXy9GP+OfQhiQP//eIN88V7JvbytPx9pjeTvRrcqqisAcSmbDMrqKdEPPECS9allRE5AAAAA=="
+    "blur": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAAAwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JZwDG9CKuL9oeGervslaGJnAA/rH4mpkLYD3xoeFIKylUFnM8CJ6M5YxakZFYE1T9XBlmiyG609V6kYWnJyXCuLFzNSCj3/X3zVIF8zshprV0FRkdz9iAj26U04XasIL+jcFVaxh9+8Ij6AA="
   },
   "prod-handling-medium": {
     "width": 1400,
