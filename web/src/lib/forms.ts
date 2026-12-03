@@ -18,6 +18,7 @@ export async function submitForm(path: string, data: Record<string, unknown>): P
   try {
     const res = await fetch(`${base.replace(/\/$/, "")}/${path}`, {
       method: "POST",
+      credentials: "include",
       headers: { "Content-Type": "application/json", Accept: "application/json" },
       body: JSON.stringify(data),
     });

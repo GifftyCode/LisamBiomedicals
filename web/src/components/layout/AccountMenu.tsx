@@ -3,12 +3,15 @@
 import Link from "next/link";
 import { useEffect, useId, useRef, useState } from "react";
 import { IconAccount } from "@/components/icons";
-import { accountNav } from "@/config/navigation";
+import { accountNav, guestNav } from "@/config/navigation";
+import { signOut, useAuth } from "@/lib/auth";
 
 export function AccountMenu() {
   const [open, setOpen] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
   const menuId = useId();
+  const auth = useAuth();
+  const user = auth.status === "in" ? auth.user : null;
 
   useEffect(() => {
     if (!open) return;
@@ -45,7 +48,8 @@ export function AccountMenu() {
           open ? "visible scale-100 opacity-100" : "invisible scale-95 opacity-0"
         }`}
       >
-        {accountNav.map((item) => (
+        {user && <p className="truncate border-b border-line px-3 pb-2.5 pt-1.5 text-[13px] text-ink-muted">Signed in as {user.name}</p>}
+        {(user ? accountNav : guestNav).map((item) => (
           <Link
             key={item.href}
             href={item.href}
@@ -56,6 +60,19 @@ export function AccountMenu() {
             {item.label}
           </Link>
         ))}
+        {user && (
+          <button
+            type="button"
+            role="menuitem"
+            onClick={() => {
+              setOpen(false);
+              void signOut();
+            }}
+            className="block w-full rounded-lg px-3 py-2.5 text-left text-[15px] text-brand-dark transition-colors hover:bg-brand-soft"
+          >
+            Sign out
+          </button>
+        )}
       </div>
     </div>
   );

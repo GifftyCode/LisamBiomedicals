@@ -10,8 +10,14 @@ export const mainNav: NavItem[] = [
   { label: "Contact", href: "/contact/" },
 ];
 
-export const accountNav: NavItem[] = [
+export const guestNav: NavItem[] = [
   { label: "Sign in", href: "/account/" },
+  { label: "Create an account", href: "/account/?mode=register" },
+  { label: "Track a shipment", href: "/track/" },
+];
+
+export const accountNav: NavItem[] = [
+  { label: "My account", href: "/account/" },
   { label: "My orders", href: "/account/orders/" },
   { label: "Track a shipment", href: "/track/" },
   { label: "My appointments", href: "/account/appointments/" },
