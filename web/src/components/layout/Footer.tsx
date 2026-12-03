@@ -10,7 +10,7 @@ import {
   IconTwitter,
 } from "@/components/icons";
 import { categories } from "@/config/categories";
-import { footerInfoNav } from "@/config/navigation";
+import { footerInfoNav, legalNav } from "@/config/navigation";
 import { siteConfig } from "@/config/site";
 
 // Placeholders show only on the local preview so the layout can be checked
@@ -139,9 +139,20 @@ export function Footer() {
         {/* Gradient divider from the Figma footer */}
         <div className="mt-10 h-px bg-gradient-to-r from-transparent via-white/45 to-transparent lg:mt-3" />
 
-        <p className="py-7 text-center text-[16px] text-white/90 lg:pb-[30px] lg:pt-[30px] lg:text-[20px]">
-          &copy; {new Date().getFullYear()} {siteConfig.name}. All Rights Reserved.
-        </p>
+        <div className="py-7 text-center lg:py-[30px]">
+          <p className="text-[16px] text-white/90 lg:text-[20px]">
+            &copy; {new Date().getFullYear()} {siteConfig.name}. All Rights Reserved.
+          </p>
+          <ul className="mt-3 flex flex-wrap justify-center gap-x-7 gap-y-2">
+            {legalNav.map((item) => (
+              <li key={item.href}>
+                <Link href={item.href} className="text-[14px] text-white/70 transition-colors hover:text-brand">
+                  {item.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
       </div>
     </footer>
   );

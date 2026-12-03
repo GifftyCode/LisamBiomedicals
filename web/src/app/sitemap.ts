@@ -17,6 +17,10 @@ const routes = [
   "/about",
   "/book",
   "/contact",
+  "/faq",
+  "/privacy",
+  "/terms",
+  "/shipping-returns",
   ...categories.map((c) => `/shop/${c.slug}`),
   ...products.map((p) => `/shop/product/${p.slug}`),
 ];
