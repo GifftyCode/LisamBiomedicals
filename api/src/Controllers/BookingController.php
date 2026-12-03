@@ -14,7 +14,7 @@ use Lisam\Validate;
 
 final class BookingController
 {
-    private const TYPES = [
+    public const TYPES = [
         'lab-setup' => 'Lab setup consultation',
         'demo' => 'Equipment demonstration',
         'quote' => 'Equipment quotation',
@@ -22,7 +22,7 @@ final class BookingController
         'maintenance' => 'Service and maintenance visit',
     ];
 
-    private const FORMATS = [
+    public const FORMATS = [
         'clinic' => 'At the customer\'s clinic',
         'office' => 'At the Lisam office',
         'video' => 'Video call',

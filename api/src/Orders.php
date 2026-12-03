@@ -26,6 +26,33 @@ final class Orders
         return Db::run('SELECT slug, sku, name, unit, price, qty FROM order_items WHERE order_id = ? ORDER BY id', [$orderId])->fetchAll();
     }
 
+    /**
+     * Move an order along and email the customer. Used by the admin panel and the status script.
+     * Returns an error message, or null when the update was saved.
+     */
+    public static function updateStatus(array $order, string $status, ?string $note, ?string $carrier, ?string $tracking): ?string
+    {
+        if ($status === 'pending_payment' || !isset(self::STATUSES[$status])) {
+            return 'Please choose a valid status.';
+        }
+        if ($status !== 'cancelled' && $order['payment_status'] !== 'paid') {
+            return 'This order has not been paid, so it can only be cancelled.';
+        }
+        Db::run(
+            'UPDATE orders SET status = ?, carrier = COALESCE(?, carrier), tracking_number = COALESCE(?, tracking_number) WHERE id = ?',
+            [$status, $carrier ?: null, $tracking ?: null, $order['id']],
+        );
+        self::addEvent((int) $order['id'], $status, $note ?: null);
+
+        $label = self::STATUSES[$status];
+        Mailer::send($order['email'], "Order {$order['reference']}: $label", Email::layout(
+            Email::e($label),
+            Email::details(['Order' => $order['reference'], 'Update' => $note, 'Carrier' => $carrier, 'Tracking number' => $tracking])
+            . Email::button('Track your order', rtrim((string) Config::get('site_url'), '/') . '/account/orders/view/?ref=' . $order['reference']),
+        ));
+        return null;
+    }
+
     public static function addEvent(int $orderId, string $status, ?string $note = null): void
     {
         Db::insert('order_events', ['order_id' => $orderId, 'status' => $status, 'note' => $note, 'created_at' => Db::now()]);

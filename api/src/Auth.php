@@ -22,7 +22,7 @@ final class Auth
             return self::$user = null;
         }
         $row = Db::run(
-            'SELECT u.id, u.name, u.email, u.phone, u.organisation FROM sessions s JOIN users u ON u.id = s.user_id WHERE s.token_hash = ? AND s.expires_at > ?',
+            'SELECT u.id, u.name, u.email, u.phone, u.organisation, u.is_admin FROM sessions s JOIN users u ON u.id = s.user_id WHERE s.token_hash = ? AND s.expires_at > ?',
             [hash('sha256', $token), Db::now()],
         )->fetch();
         return self::$user = $row ?: null;
@@ -31,6 +31,13 @@ final class Auth
     public static function require(): array
     {
         return self::user() ?? Http::error('Please sign in to continue.', 401);
+    }
+
+    /** Staff only. The flag is granted from the server with bin/make-admin.php. */
+    public static function requireAdmin(): array
+    {
+        $user = self::require();
+        return (int) $user['is_admin'] === 1 ? $user : Http::error('This area is for Lisam staff.', 403);
     }
 
     public static function start(int $userId): void

@@ -65,3 +65,12 @@ Customers sign in with an HttpOnly cookie session. Checkout, orders, tracking an
 * Update an order and email the customer: `php bin/order-status.php LB-OR-XXXXXXXX dispatched "note" "carrier" "tracking number"`
 
 Production folders also needed in `~/lisam-api/`: `bin/` and `data/`.
+
+## Admin panel
+
+The staff panel is at `/admin/` on the website. It manages orders, bookings and messages.
+
+1. The staff member registers on the website like any customer.
+2. Give access from the server: `php bin/make-admin.php person@example.com` (add `--remove` to take it away).
+
+Confirm the account belongs to that person first. Cancelling a paid order does not refund it: refund in the Paystack dashboard. Run `php database/migrate.php` once after this update.

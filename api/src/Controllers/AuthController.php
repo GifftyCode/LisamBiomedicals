@@ -142,6 +142,7 @@ final class AuthController
             'email' => $user['email'],
             'phone' => $user['phone'] ?? '',
             'organisation' => $user['organisation'] ?? '',
+            'isAdmin' => (int) ($user['is_admin'] ?? 0) === 1,
         ] : null;
     }
 

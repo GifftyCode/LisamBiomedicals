@@ -5,6 +5,7 @@ declare(strict_types=1);
 // Front controller. In production this file sits in public_html/api/ and the rest of the API
 // lives outside the web root in ~/lisam-api/. Locally it runs from api/public/.
 
+use Lisam\Controllers\AdminController;
 use Lisam\Controllers\AuthController;
 use Lisam\Controllers\BookingController;
 use Lisam\Controllers\OrderController;
@@ -40,6 +41,14 @@ $routes = [
     'GET /order' => [OrderController::class, 'show'],
     'POST /orders/pay' => [OrderController::class, 'pay'],
     'POST /payments/verify' => [PaymentController::class, 'verify'],
+    'GET /admin/summary' => [AdminController::class, 'summary'],
+    'GET /admin/orders' => [AdminController::class, 'orders'],
+    'GET /admin/order' => [AdminController::class, 'order'],
+    'POST /admin/orders/status' => [AdminController::class, 'orderStatus'],
+    'GET /admin/bookings' => [AdminController::class, 'bookings'],
+    'POST /admin/bookings/status' => [AdminController::class, 'bookingStatus'],
+    'GET /admin/messages' => [AdminController::class, 'messages'],
+    'POST /admin/messages/handled' => [AdminController::class, 'messageHandled'],
     'POST /paystack/webhook' => [PaymentController::class, 'webhook'],
 ];
 

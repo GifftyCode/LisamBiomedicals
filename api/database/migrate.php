@@ -116,10 +116,17 @@ foreach ($tables as $name => $columns) {
     echo "Table ready: $name\n";
 }
 // Columns added after the first release
-try {
-    Db::pdo()->query('SELECT user_id FROM bookings LIMIT 1');
-} catch (PDOException) {
-    Db::pdo()->exec('ALTER TABLE bookings ADD COLUMN user_id INT NULL');
-    echo "Column added: bookings.user_id\n";
+$columns = [
+    ['bookings', 'user_id', 'INT NULL'],
+    ['users', 'is_admin', 'INT NOT NULL DEFAULT 0'],
+    ['messages', 'handled_at', 'DATETIME NULL'],
+];
+foreach ($columns as [$table, $column, $type]) {
+    try {
+        Db::pdo()->query("SELECT $column FROM $table LIMIT 1");
+    } catch (PDOException) {
+        Db::pdo()->exec("ALTER TABLE $table ADD COLUMN $column $type");
+        echo "Column added: $table.$column\n";
+    }
 }
 echo "Done.\n";
