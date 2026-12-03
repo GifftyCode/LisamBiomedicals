@@ -8,7 +8,7 @@ import { PageHero } from "@/components/ui/PageHero";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 
 export const metadata: Metadata = {
-  title: "Partnerships with IVF Manufacturers, Clinics and Distributors",
+  title: "Partnerships for IVF Companies and Clinics",
   description:
     "Lisam Biomedicals partners with IVF manufacturers, clinics, hospital groups and investors in Nigeria and abroad on distribution, lab projects and training.",
   alternates: { canonical: "/partnerships/" },

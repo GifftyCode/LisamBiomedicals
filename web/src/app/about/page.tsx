@@ -22,7 +22,7 @@ import { siteConfig } from "@/config/site";
 export const metadata: Metadata = {
   title: "About Us",
   description:
-    "Lisam Biomedicals is an IVF laboratory specialist supplying culture media, consumables and equipment, and designing, maintaining and training for fertility labs in Nigeria and abroad.",
+    "Lisam Biomedicals supplies IVF culture media, consumables and equipment, and sets up, maintains and trains fertility labs in Nigeria and abroad.",
   alternates: { canonical: "/about/" },
 };
 

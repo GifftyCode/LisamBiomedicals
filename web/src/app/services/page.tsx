@@ -9,7 +9,7 @@ import { Picture } from "@/components/ui/Picture";
 import { serviceHref, services } from "@/config/services";
 
 export const metadata: Metadata = {
-  title: "IVF Lab Services: Setup, Training, Maintenance and More",
+  title: "IVF Lab Setup, Training and Maintenance",
   description:
     "IVF lab design and setup, embryologist training, consultation, equipment installation and maintenance, partnerships, and import and export services for fertility clinics.",
   alternates: { canonical: "/services/" },

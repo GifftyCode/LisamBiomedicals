@@ -9,7 +9,7 @@ import { Picture } from "@/components/ui/Picture";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 
 export const metadata: Metadata = {
-  title: "Embryologist Training: ICSI, Vitrification and IVF Lab Courses",
+  title: "Embryologist Training in ICSI and Vitrification",
   description:
     "Hands-on embryologist training in ICSI, vitrification, embryo culture and grading, andrology and lab quality management. Courses at our training lab or at your clinic.",
   alternates: { canonical: "/training/" },

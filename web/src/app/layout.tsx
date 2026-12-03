@@ -36,15 +36,8 @@ export const metadata: Metadata = {
     type: "website",
     siteName: siteConfig.name,
     locale: siteConfig.locale,
-    url: "/",
-    title: siteConfig.name,
-    description: siteConfig.description,
   },
-  twitter: {
-    card: "summary_large_image",
-    title: siteConfig.name,
-    description: siteConfig.description,
-  },
+  twitter: { card: "summary_large_image" },
   robots: { index: true, follow: true },
 };
 
@@ -52,6 +45,25 @@ export const viewport: Viewport = {
   themeColor: "#142235",
   width: "device-width",
   initialScale: 1,
+};
+
+// Tells search engines who the business is and how to reach it
+const organisationJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  name: siteConfig.name,
+  url: siteConfig.url,
+  logo: `${siteConfig.url}/brand/lisam.png`,
+  description: siteConfig.description,
+  email: siteConfig.contact.email,
+  telephone: siteConfig.contact.phone,
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: "Plot 117, Hillside Extension, Dawaki",
+    addressLocality: "Abuja",
+    addressCountry: "NG",
+  },
+  sameAs: Object.values(siteConfig.social).filter(Boolean),
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -64,6 +76,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         >
           Skip to content
         </a>
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organisationJsonLd) }} />
         <Header />
         <div id="main" className="flex flex-1 flex-col">
           {children}
