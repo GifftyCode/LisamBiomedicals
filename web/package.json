@@ -8,7 +8,9 @@
     "start": "next start",
     "lint": "eslint",
     "images": "node scripts/optimize-images.mjs",
-    "icons": "node scripts/build-icons.mjs"
+    "icons": "node scripts/build-icons.mjs",
+    "catalog": "node --experimental-strip-types --no-warnings scripts/export-catalog.mjs",
+    "prebuild": "npm run catalog"
   },
   "dependencies": {
     "next": "16.4.6",

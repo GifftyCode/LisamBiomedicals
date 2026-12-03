@@ -247,7 +247,7 @@ export function CartView({ catalog, suggestions }: { catalog: CartCatalogItem[];
           </div>
           {hasOnOrder && (
             <p className="mt-3 text-[13px] leading-relaxed text-brand-dark">
-              Some items are on order. We will confirm delivery dates before taking payment for them.
+              Items on order cannot be paid for online yet. Remove them to check out, or request a proforma invoice.
             </p>
           )}
 

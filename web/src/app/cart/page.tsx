@@ -1,28 +1,15 @@
 import type { Metadata } from "next";
 import { ProductCard } from "@/components/shop/ProductCard";
-import { CartView, type CartCatalogItem } from "@/components/shop/CartView";
+import { CartView } from "@/components/shop/CartView";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { categories } from "@/config/categories";
-import { featuredProducts, products } from "@/content/products";
-import { responsiveImage } from "@/lib/images";
+import { featuredProducts } from "@/content/products";
+import { cartCatalog } from "@/lib/catalog";
 
 export const metadata: Metadata = {
   title: "Your Cart",
   robots: { index: false, follow: true },
 };
-
-// Only the fields the cart needs are sent to the browser.
-const catalog: CartCatalogItem[] = products.map((p) => ({
-  slug: p.slug,
-  name: p.name,
-  unit: p.unit,
-  sku: p.sku,
-  price: p.price,
-  inStock: p.inStock,
-  category: categories.find((c) => c.slug === p.category)?.name ?? "",
-  image: responsiveImage(p.image, p.imageAlt),
-}));
 
 export default function CartPage() {
   const suggestions = (
@@ -52,7 +39,7 @@ export default function CartPage() {
           </h1>
         </div>
         <div className="mt-10 lg:mt-12">
-          <CartView catalog={catalog} suggestions={suggestions} />
+          <CartView catalog={cartCatalog} suggestions={suggestions} />
         </div>
       </div>
     </main>
