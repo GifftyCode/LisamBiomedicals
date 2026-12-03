@@ -5,6 +5,7 @@ import { FeaturedProducts } from "@/components/sections/home/FeaturedProducts";
 import { Hero } from "@/components/sections/home/Hero";
 import { Process } from "@/components/sections/home/Process";
 import { Services } from "@/components/sections/home/Services";
+import { Testimonials } from "@/components/sections/home/Testimonials";
 
 export default function HomePage() {
   return (
@@ -15,6 +16,7 @@ export default function HomePage() {
       <Services />
       <Process />
       <Brands />
+      <Testimonials />
       <BookingBanner />
     </main>
   );
