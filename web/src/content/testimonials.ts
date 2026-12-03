@@ -20,6 +20,19 @@ export const testimonials: Testimonial[] = [
 
 const published = testimonials.filter((t) => t.approved && t.quote.trim());
 
-/** The local preview shows every slot. The live site waits for at least three approved quotes. */
-export const visibleTestimonials =
-  process.env.NODE_ENV === "development" ? testimonials : published.length >= 3 ? published : [];
+// Layout samples only. They name no real person or hospital and never appear on the live site.
+const samples: Testimonial[] = [
+  "Our order arrived well packed and on the agreed date, and the team kept us informed from payment to delivery.",
+  "The training was practical from the first day. Our embryologists left with more confidence at the microscope.",
+  "They listened to how our laboratory works before recommending anything, which made planning far easier for us.",
+].map((quote, i) => ({
+  organisation: `Sample hospital ${i + 1}`,
+  name: "Sample name",
+  role: "Chief Executive Officer",
+  quote,
+  approved: false,
+}));
+
+/** The live site waits for at least three approved quotes. Until then the local preview shows the samples. */
+export const showingSamples = published.length < 3 && process.env.NODE_ENV === "development";
+export const visibleTestimonials = published.length >= 3 ? published : showingSamples ? samples : [];
