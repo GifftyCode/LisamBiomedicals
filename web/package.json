@@ -10,7 +10,8 @@
     "images": "node scripts/optimize-images.mjs",
     "icons": "node scripts/build-icons.mjs",
     "catalog": "node --experimental-strip-types --no-warnings scripts/export-catalog.mjs",
-    "prebuild": "npm run catalog"
+    "prebuild": "npm run catalog",
+    "build:live": "npm run catalog && NEXT_PUBLIC_SITE_URL=https://lisambiomedicals.com NEXT_PUBLIC_API_URL=https://lisambiomedicals.com/api next build"
   },
   "dependencies": {
     "next": "16.4.6",
