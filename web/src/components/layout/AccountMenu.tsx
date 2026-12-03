@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useEffect, useId, useRef, useState } from "react";
 import { IconAccount } from "@/components/icons";
-import { accountNav, guestNav } from "@/config/navigation";
+import { accountNav, adminLink, guestNav } from "@/config/navigation";
 import { signOut, useAuth } from "@/lib/auth";
 
 export function AccountMenu() {
@@ -49,7 +49,7 @@ export function AccountMenu() {
         }`}
       >
         {user && <p className="truncate border-b border-line px-3 pb-2.5 pt-1.5 text-[13px] text-ink-muted">Signed in as {user.name}</p>}
-        {(user ? accountNav : guestNav).map((item) => (
+        {(user ? (user.isAdmin ? [...accountNav, adminLink] : accountNav) : guestNav).map((item) => (
           <Link
             key={item.href}
             href={item.href}

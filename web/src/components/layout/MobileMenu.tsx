@@ -4,14 +4,16 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { IconChevronRight } from "@/components/icons";
-import { accountNav, bookingCta, guestNav, isActive, mainNav } from "@/config/navigation";
+import { accountNav, adminLink, bookingCta, guestNav, isActive, mainNav } from "@/config/navigation";
 import { signOut, useAuth } from "@/lib/auth";
 import { SearchForm } from "./SearchForm";
 
 export function MobileMenu() {
   const [open, setOpen] = useState(false);
   const pathname = usePathname();
-  const signedIn = useAuth().status === "in";
+  const auth = useAuth();
+  const signedIn = auth.status === "in";
+  const isAdmin = auth.status === "in" && auth.user.isAdmin;
 
   // Close the drawer when the route changes.
   const [lastPath, setLastPath] = useState(pathname);
@@ -91,7 +93,7 @@ export function MobileMenu() {
 
           <p className="mt-8 text-xs font-bold uppercase tracking-[0.18em] text-ink-muted">Your account</p>
           <ul className="mt-2">
-            {(signedIn ? accountNav : guestNav).map((item) => (
+            {(signedIn ? (isAdmin ? [...accountNav, adminLink] : accountNav) : guestNav).map((item) => (
               <li key={item.href}>
                 <Link href={item.href} onClick={() => setOpen(false)} className="block py-2 text-[15px] text-ink hover:text-navy-800">
                   {item.label}

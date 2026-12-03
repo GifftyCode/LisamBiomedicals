@@ -23,6 +23,8 @@ export const accountNav: NavItem[] = [
   { label: "My appointments", href: "/account/appointments/" },
 ];
 
+export const adminLink: NavItem = { label: "Admin panel", href: "/admin/" };
+
 export const bookingCta: NavItem = { label: "Book a consultation", href: "/book/" };
 
 export function isActive(pathname: string, href: string) {

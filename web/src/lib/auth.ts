@@ -3,7 +3,7 @@
 import { useSyncExternalStore } from "react";
 import { api } from "./api";
 
-export type User = { name: string; email: string; phone: string; organisation: string };
+export type User = { name: string; email: string; phone: string; organisation: string; isAdmin: boolean };
 export type AuthState = { status: "loading" } | { status: "out" } | { status: "offline"; error: string } | { status: "in"; user: User };
 
 const LOADING: AuthState = { status: "loading" };
