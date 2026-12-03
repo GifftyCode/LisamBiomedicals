@@ -19,7 +19,7 @@ const display = Cormorant_Garamond({
   variable: "--font-cormorant",
   subsets: ["latin"],
   weight: ["500"],
-  style: ["italic"],
+  style: ["normal", "italic"],
   display: "swap",
 });
 

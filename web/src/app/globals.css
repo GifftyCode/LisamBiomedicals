@@ -44,6 +44,18 @@
     to { transform: scale(1); }
   }
 
+  --animate-drift: drift 9s cubic-bezier(0.22, 1, 0.36, 1) both;
+  --animate-progress: progress 7s linear forwards;
+
+  @keyframes drift {
+    from { transform: scale(1.09); }
+    to { transform: scale(1); }
+  }
+  @keyframes progress {
+    from { transform: scaleX(0); }
+    to { transform: scaleX(1); }
+  }
+
   --container-site: 1240px;
 }
 
