@@ -8,7 +8,7 @@ function Logo({ brand }: { brand: Brand }) {
   ) : (
     <span className="whitespace-nowrap text-[19px] font-bold tracking-tight text-navy-900">{brand.name}</span>
   );
-  const className = "flex h-16 items-center opacity-60 grayscale transition duration-300 hover:opacity-100 hover:grayscale-0";
+  const className = "flex h-16 items-center transition-transform duration-300 hover:-translate-y-0.5";
   return brand.url ? (
     <a href={brand.url} target="_blank" rel="noopener noreferrer" className={className}>
       {mark}
@@ -38,7 +38,7 @@ function Row({ copy = false }: { copy?: boolean }) {
 export function Brands() {
   if (!visibleBrands.length) return null;
   return (
-    <section aria-labelledby="brands-title" className="border-y border-line bg-white py-14 lg:py-20">
+    <section aria-labelledby="brands-title" className="my-16 border-y border-line bg-white py-14 lg:my-24 lg:py-20">
       <h2 id="brands-title" className="flex items-center justify-center gap-4 text-[12px] font-bold uppercase tracking-[0.32em] text-navy-600">
         <span aria-hidden="true" className="h-px w-10 bg-brand" />
         Brands we supply
