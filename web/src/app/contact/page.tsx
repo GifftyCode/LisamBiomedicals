@@ -60,7 +60,7 @@ export default function ContactPage() {
           </p>
         </div>
 
-        <div className="mt-12 grid items-start gap-10 lg:grid-cols-[380px_1fr] lg:gap-14">
+        <div className="mt-12 grid items-start gap-10 grid-cols-1 lg:grid-cols-[380px_minmax(0,1fr)] lg:gap-14">
           {/* Contact details */}
           <div className="space-y-4">
             {shown.map(({ label, value, placeholder, href, Icon, iconClass }) => (
@@ -72,7 +72,7 @@ export default function ContactPage() {
                   <p className="text-[12px] font-bold uppercase tracking-[0.2em] text-navy-600">{label}</p>
                   {value ? (
                     href ? (
-                      <a href={href} className="mt-1 block break-words text-[17px] text-navy-900 hover:text-brand">
+                      <a href={href} className="mt-1 block break-words text-[15px] text-navy-900 hover:text-brand sm:text-[17px]">
                         {value}
                       </a>
                     ) : (

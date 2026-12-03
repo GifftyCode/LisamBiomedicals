@@ -55,7 +55,7 @@ function Stepper({ qty, onChange, label }: { qty: number; onChange: (q: number) 
 
 function Skeleton() {
   return (
-    <div className="grid gap-8 lg:grid-cols-[1fr_380px]" aria-hidden="true">
+    <div className="grid gap-8 grid-cols-1 min-[960px]:grid-cols-[minmax(0,1fr)_380px]" aria-hidden="true">
       <div className="space-y-4">
         {[0, 1, 2].map((i) => (
           <div key={i} className="h-[132px] animate-pulse rounded-[18px] bg-mist-100" />
@@ -142,7 +142,7 @@ export function CartView({ catalog, suggestions }: { catalog: CartCatalogItem[];
   }
 
   return (
-    <div className="grid items-start gap-8 lg:grid-cols-[1fr_380px] lg:gap-10">
+    <div className="grid items-start gap-8 grid-cols-1 min-[960px]:grid-cols-[minmax(0,1fr)_380px] lg:gap-10">
       {/* Items */}
       <div>
         {undo}

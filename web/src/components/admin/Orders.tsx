@@ -132,7 +132,7 @@ function AdminOrderDetail({ reference }: { reference: string }) {
   if (!result.ok) return <LoadError message={result.error} onRetry={reload} />;
   const { order, items, events, payments } = result.data;
   return (
-    <div className="grid items-start gap-6 lg:grid-cols-[1fr_440px]">
+    <div className="grid items-start gap-6 grid-cols-1 lg:grid-cols-[minmax(0,1fr)_440px]">
       <div className="space-y-6">
         <section className="rounded-[20px] bg-mist-100 p-6 sm:p-8">
           <div className="flex flex-wrap items-center justify-between gap-3">

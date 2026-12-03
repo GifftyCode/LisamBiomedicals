@@ -99,7 +99,7 @@ function CheckoutForm({ user, catalog }: { user: User; catalog: CartCatalogItem[
   };
 
   return (
-    <form onSubmit={submit} noValidate className="grid items-start gap-8 lg:grid-cols-[1fr_400px] lg:gap-10">
+    <form onSubmit={submit} noValidate className="grid items-start gap-8 grid-cols-1 min-[960px]:grid-cols-[minmax(0,1fr)_400px] lg:gap-10">
       <div className="space-y-6">
         <div className="flex flex-wrap items-center justify-between gap-3 rounded-[18px] bg-mist-100 px-6 py-4 text-[14px]">
           <span className="text-ink">Signed in as <span className="font-bold text-navy-900">{user.email}</span></span>

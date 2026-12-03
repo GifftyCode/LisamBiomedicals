@@ -41,7 +41,7 @@ export default function BookPage() {
           </p>
         </div>
 
-        <div className="mt-12 grid items-start gap-10 lg:grid-cols-[1fr_340px] lg:gap-14">
+        <div className="mt-12 grid items-start gap-10 grid-cols-1 lg:grid-cols-[minmax(0,1fr)_340px] lg:gap-14">
           <Suspense fallback={<div className="h-[520px] animate-pulse rounded-[24px] bg-mist-100" />}>
             <BookingForm productNames={productNames} />
           </Suspense>

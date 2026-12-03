@@ -141,7 +141,7 @@ function OrderDetail({ reference }: { reference: string }) {
   };
 
   return (
-    <div className="grid items-start gap-8 lg:grid-cols-[1fr_400px]">
+    <div className="grid items-start gap-8 grid-cols-1 lg:grid-cols-[minmax(0,1fr)_400px]">
       <div className="space-y-6">
         <section className="rounded-[20px] bg-white p-6 ring-1 ring-line sm:p-8">
           <div className="flex flex-wrap items-center justify-between gap-3">

@@ -46,7 +46,7 @@ export function ProductCard({ product }: { product: Product }) {
           </p>
         </div>
 
-        <div className="mt-4">
+        <div className="relative mt-4">
           {product.price !== null ? (
             <AddToCartButton slug={product.slug} name={product.name} className="w-full" />
           ) : (

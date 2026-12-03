@@ -8,7 +8,7 @@ type Props = { label: string; title: string; accent: string; href: string; secti
 export function LegalPage({ label, title, accent, href, sections }: Props) {
   return (
     <PageShell crumbs={[{ label }]} eyebrow="Policies" title={title} accent={accent}>
-      <div className="grid items-start gap-10 lg:grid-cols-[280px_1fr] lg:gap-16">
+      <div className="grid items-start gap-10 grid-cols-1 lg:grid-cols-[280px_minmax(0,1fr)] lg:gap-16">
         <aside className="rounded-[20px] bg-mist-100 p-6 lg:sticky lg:top-[90px]">
           <p className="text-[12px] font-bold uppercase tracking-[0.2em] text-navy-600">On this page</p>
           <ul className="mt-3">

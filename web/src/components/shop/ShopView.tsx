@@ -97,7 +97,7 @@ export function ShopView({ category }: { category?: string }) {
   };
 
   return (
-    <div className="grid gap-8 lg:grid-cols-[280px_1fr] lg:gap-10">
+    <div className="grid gap-8 grid-cols-1 lg:grid-cols-[280px_minmax(0,1fr)] lg:gap-10">
       {/* Sidebar on desktop */}
       <aside className="hidden lg:block">
         <div className="sticky top-[90px]">
