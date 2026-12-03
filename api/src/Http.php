@@ -29,6 +29,7 @@ final class Http
         $allowed = (array) Config::get('allowed_origins', []);
         if ($origin !== '' && in_array($origin, $allowed, true)) {
             header('Access-Control-Allow-Origin: ' . $origin);
+            header('Access-Control-Allow-Credentials: true');
             header('Vary: Origin');
             header('Access-Control-Allow-Methods: GET, POST, OPTIONS');
             header('Access-Control-Allow-Headers: Content-Type, Accept');
@@ -40,10 +41,27 @@ final class Http
         }
     }
 
+    /** Block cross-site form posts: state-changing calls must be JSON from an allowed origin */
+    public static function guardWrite(): void
+    {
+        $origin = $_SERVER['HTTP_ORIGIN'] ?? '';
+        if ($origin !== '' && !in_array($origin, (array) Config::get('allowed_origins', []), true)) {
+            self::error('This request is not allowed.', 403);
+        }
+        if (!str_starts_with(strtolower((string) ($_SERVER['CONTENT_TYPE'] ?? '')), 'application/json')) {
+            self::error('This request is not allowed.', 415);
+        }
+    }
+
+    public static function raw(): string
+    {
+        return file_get_contents('php://input', false, null, 0, 65536) ?: '';
+    }
+
     /** Decoded JSON request body (max 64 KB) */
     public static function body(): array
     {
-        $raw = file_get_contents('php://input', false, null, 0, 65536) ?: '';
+        $raw = self::raw();
         if ($raw === '') {
             return [];
         }

@@ -1,0 +1,107 @@
+{
+  "sequential-embryo-culture-media-kit": {
+    "sku": "LB-CM-101",
+    "name": "Sequential Embryo Culture Media Kit",
+    "unit": "Kit, 3 x 30 mL",
+    "price": 185000,
+    "inStock": true
+  },
+  "gamete-handling-medium": {
+    "sku": "LB-CM-102",
+    "name": "Gamete Handling Medium with HEPES",
+    "unit": "Bottle, 100 mL",
+    "price": 54000,
+    "inStock": true
+  },
+  "embryo-culture-oil": {
+    "sku": "LB-CM-103",
+    "name": "Embryo Culture Oil",
+    "unit": "Bottle, 100 mL",
+    "price": 38500,
+    "inStock": true
+  },
+  "center-well-culture-dish": {
+    "sku": "LB-CS-201",
+    "name": "Center-Well IVF Culture Dish",
+    "unit": "Pack of 20",
+    "price": 27000,
+    "inStock": true
+  },
+  "oocyte-retrieval-needles": {
+    "sku": "LB-CS-202",
+    "name": "Oocyte Retrieval Needles",
+    "unit": "Box of 10",
+    "price": 96000,
+    "inStock": true
+  },
+  "embryo-transfer-catheter": {
+    "sku": "LB-CS-203",
+    "name": "Embryo Transfer Catheter",
+    "unit": "Box of 10",
+    "price": 74000,
+    "inStock": false
+  },
+  "stereo-microscope-heated-stage": {
+    "sku": "LB-EQ-301",
+    "name": "Stereo Microscope with Heated Stage",
+    "unit": "Complete unit",
+    "price": null,
+    "inStock": true
+  },
+  "ivf-laminar-flow-workstation": {
+    "sku": "LB-EQ-302",
+    "name": "IVF Laminar Flow Workstation",
+    "unit": "Complete unit",
+    "price": null,
+    "inStock": true
+  },
+  "icsi-injection-micropipettes": {
+    "sku": "LB-MM-401",
+    "name": "ICSI Injection Micropipettes",
+    "unit": "Box of 10",
+    "price": 68000,
+    "inStock": true
+  },
+  "holding-micropipettes": {
+    "sku": "LB-MM-402",
+    "name": "Holding Micropipettes",
+    "unit": "Box of 10",
+    "price": 62000,
+    "inStock": true
+  },
+  "inverted-icsi-microscope-system": {
+    "sku": "LB-MM-403",
+    "name": "Inverted ICSI Microscope System",
+    "unit": "Complete system",
+    "price": null,
+    "inStock": false
+  },
+  "vitrification-kit": {
+    "sku": "LB-CR-501",
+    "name": "Oocyte and Embryo Vitrification Kit",
+    "unit": "Kit, 4 vials",
+    "price": 142000,
+    "inStock": true
+  },
+  "cryo-storage-devices": {
+    "sku": "LB-CR-502",
+    "name": "Cryo Storage Devices",
+    "unit": "Pack of 50",
+    "price": 88000,
+    "inStock": true
+  },
+  "sperm-density-gradient-kit": {
+    "sku": "LB-AN-601",
+    "name": "Sperm Density Gradient Kit",
+    "unit": "Kit, 2 x 100 mL",
+    "price": 71000,
+    "inStock": true
+  },
+  "semen-collection-containers": {
+    "sku": "LB-AN-602",
+    "name": "Sterile Semen Collection Containers",
+    "unit": "Pack of 100",
+    "price": 32000,
+    "inStock": true
+  }
+}

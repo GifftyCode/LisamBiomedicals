@@ -45,6 +45,66 @@ $tables = [
         status VARCHAR(20) NOT NULL DEFAULT 'requested',
         ip VARCHAR(45) NULL,
         created_at DATETIME NOT NULL",
+    'users' => "
+        id $id,
+        name VARCHAR(120) NOT NULL,
+        email VARCHAR(190) NOT NULL UNIQUE,
+        phone VARCHAR(40) NULL,
+        organisation VARCHAR(160) NULL,
+        password_hash VARCHAR(255) NOT NULL,
+        created_at DATETIME NOT NULL",
+    'sessions' => "
+        token_hash CHAR(64) NOT NULL PRIMARY KEY,
+        user_id INT NOT NULL,
+        expires_at DATETIME NOT NULL,
+        created_at DATETIME NOT NULL",
+    'password_resets' => "
+        token_hash CHAR(64) NOT NULL PRIMARY KEY,
+        user_id INT NOT NULL,
+        expires_at DATETIME NOT NULL",
+    'orders' => "
+        id $id,
+        reference VARCHAR(20) NOT NULL UNIQUE,
+        user_id INT NOT NULL,
+        status VARCHAR(20) NOT NULL,
+        payment_status VARCHAR(20) NOT NULL DEFAULT 'unpaid',
+        subtotal INT NOT NULL,
+        shipping_fee INT NOT NULL,
+        total INT NOT NULL,
+        zone VARCHAR(30) NOT NULL,
+        name VARCHAR(120) NOT NULL,
+        email VARCHAR(190) NOT NULL,
+        phone VARCHAR(40) NOT NULL,
+        organisation VARCHAR(160) NULL,
+        address VARCHAR(255) NOT NULL,
+        city VARCHAR(120) NOT NULL,
+        state VARCHAR(80) NOT NULL,
+        notes TEXT NULL,
+        carrier VARCHAR(120) NULL,
+        tracking_number VARCHAR(120) NULL,
+        paid_at DATETIME NULL,
+        created_at DATETIME NOT NULL",
+    'order_items' => "
+        id $id,
+        order_id INT NOT NULL,
+        slug VARCHAR(160) NOT NULL,
+        sku VARCHAR(40) NOT NULL,
+        name VARCHAR(200) NOT NULL,
+        unit VARCHAR(120) NOT NULL,
+        price INT NOT NULL,
+        qty INT NOT NULL",
+    'order_events' => "
+        id $id,
+        order_id INT NOT NULL,
+        status VARCHAR(20) NOT NULL,
+        note VARCHAR(500) NULL,
+        created_at DATETIME NOT NULL",
+    'payments' => "
+        reference VARCHAR(40) NOT NULL PRIMARY KEY,
+        order_id INT NOT NULL,
+        amount INT NOT NULL,
+        status VARCHAR(20) NOT NULL DEFAULT 'started',
+        created_at DATETIME NOT NULL",
     'rate_limits' => "
         rl_key VARCHAR(120) NOT NULL PRIMARY KEY,
         window_start DATETIME NOT NULL,
@@ -54,5 +114,12 @@ $tables = [
 foreach ($tables as $name => $columns) {
     Db::pdo()->exec("CREATE TABLE IF NOT EXISTS $name ($columns)$suffix");
     echo "Table ready: $name\n";
+}
+// Columns added after the first release
+try {
+    Db::pdo()->query('SELECT user_id FROM bookings LIMIT 1');
+} catch (PDOException) {
+    Db::pdo()->exec('ALTER TABLE bookings ADD COLUMN user_id INT NULL');
+    echo "Column added: bookings.user_id\n";
 }
 echo "Done.\n";

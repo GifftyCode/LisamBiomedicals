@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Lisam\Controllers;
 
+use Lisam\Auth;
 use Lisam\Db;
 use Lisam\Email;
 use Lisam\Http;
@@ -61,6 +62,7 @@ final class BookingController
             'reference' => $reference,
             'status' => 'requested',
             'ip' => Http::ip(),
+            'user_id' => Auth::user()['id'] ?? null,
             'created_at' => Db::now(),
         ]);
 
@@ -109,5 +111,20 @@ final class BookingController
             return '';
         }
         return $value;
+    }
+
+    /** Appointments requested while signed in */
+    public static function mine(): never
+    {
+        $user = Auth::require();
+        $rows = Db::run(
+            'SELECT reference, type, course, product, preferred_date, preferred_time, format, status, created_at FROM bookings WHERE user_id = ? ORDER BY id DESC LIMIT 100',
+            [$user['id']],
+        )->fetchAll();
+        foreach ($rows as &$row) {
+            $row['type_label'] = self::TYPES[$row['type']] ?? $row['type'];
+            $row['format_label'] = self::FORMATS[$row['format']] ?? $row['format'];
+        }
+        Http::json(['ok' => true, 'appointments' => $rows]);
     }
 }

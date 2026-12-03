@@ -39,3 +39,29 @@ With `mail.driver` set to `log`, every email is saved as an HTML file in `storag
 ```
 
 `public/index.php` finds the rest of the API in `~/lisam-api` automatically. A full deployment guide comes in the deployment phase.
+
+## Accounts, checkout and orders
+
+Customers sign in with an HttpOnly cookie session. Checkout, orders, tracking and appointments need an account.
+
+| Method | Path | Purpose |
+|---|---|---|
+| POST | /auth/register, /auth/login, /auth/logout | Account sessions |
+| GET | /auth/me | Current customer |
+| POST | /auth/forgot, /auth/reset | Password reset by email |
+| GET | /shipping | Delivery fees and states |
+| POST | /checkout | Create an order and start a Paystack payment |
+| GET | /orders, /order?reference= | The customer's orders |
+| POST | /orders/pay | Retry payment on an unpaid order |
+| POST | /payments/verify | Confirm a payment after returning from Paystack |
+| POST | /paystack/webhook | Signed notification from Paystack |
+| GET | /appointments | Bookings made while signed in |
+
+* Prices come from `data/catalog.json`. After changing the website catalogue run `npm run catalog` in `web/` (a build does this automatically) and upload the file with the API.
+* Delivery fees are placeholders in `src/Shipping.php`.
+* On the live site set the Paystack webhook URL to `https://lisambiomedicals.com/api/paystack/webhook`, and set `env` to `production` and `site_url` to the live address in the config.
+* Run `php database/migrate.php` after updating the API.
+* Local test account: `php database/seed.php` (sign-in details are in that file).
+* Update an order and email the customer: `php bin/order-status.php LB-OR-XXXXXXXX dispatched "note" "carrier" "tracking number"`
+
+Production folders also needed in `~/lisam-api/`: `bin/` and `data/`.

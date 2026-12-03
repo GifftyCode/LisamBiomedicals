@@ -5,7 +5,10 @@ declare(strict_types=1);
 // Front controller. In production this file sits in public_html/api/ and the rest of the API
 // lives outside the web root in ~/lisam-api/. Locally it runs from api/public/.
 
+use Lisam\Controllers\AuthController;
 use Lisam\Controllers\BookingController;
+use Lisam\Controllers\OrderController;
+use Lisam\Controllers\PaymentController;
 use Lisam\Controllers\ContactController;
 use Lisam\Http;
 
@@ -24,10 +27,28 @@ $routes = [
     'GET /health' => fn () => Http::json(['ok' => true, 'time' => date(DATE_ATOM)]),
     'POST /contact' => [ContactController::class, 'store'],
     'POST /bookings' => [BookingController::class, 'store'],
+    'GET /appointments' => [BookingController::class, 'mine'],
+    'POST /auth/register' => [AuthController::class, 'register'],
+    'POST /auth/login' => [AuthController::class, 'login'],
+    'POST /auth/logout' => [AuthController::class, 'logout'],
+    'GET /auth/me' => [AuthController::class, 'me'],
+    'POST /auth/forgot' => [AuthController::class, 'forgot'],
+    'POST /auth/reset' => [AuthController::class, 'reset'],
+    'GET /shipping' => [OrderController::class, 'shipping'],
+    'POST /checkout' => [OrderController::class, 'checkout'],
+    'GET /orders' => [OrderController::class, 'index'],
+    'GET /order' => [OrderController::class, 'show'],
+    'POST /orders/pay' => [OrderController::class, 'pay'],
+    'POST /payments/verify' => [PaymentController::class, 'verify'],
+    'POST /paystack/webhook' => [PaymentController::class, 'webhook'],
 ];
 
 $handler = $routes["$method $path"] ?? null;
 if ($handler === null) {
     Http::error('Not found.', 404);
+}
+// Paystack signs its webhook, so it is checked by signature instead of origin
+if ($method === 'POST' && $path !== '/paystack/webhook') {
+    Http::guardWrite();
 }
 $handler();
