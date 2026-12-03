@@ -75,14 +75,14 @@ export function HeroSlider({ slides }: { slides: Slide[] }) {
           className={`absolute inset-0 -z-10 transition-opacity duration-[1200ms] ease-out ${i === active ? "opacity-100" : "opacity-0"}`}
         >
           {(i === 0 || loaded) && (
-            <div className={`absolute inset-y-0 right-0 overflow-hidden ${s.framed ? "left-0 lg:left-[30%]" : "left-0"}`}>
+            <div className={`absolute inset-y-0 right-0 overflow-hidden ${s.framed ? "left-0 lg:left-[18%]" : "left-0"}`}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 // Remounting on activation restarts the slow zoom
                 key={i === active ? "on" : "off"}
                 src={s.image.src}
                 srcSet={s.image.srcSet}
-                sizes={s.framed ? "(min-width: 1024px) 70vw, 100vw" : "100vw"}
+                sizes={s.framed ? "(min-width: 1024px) 82vw, 100vw" : "100vw"}
                 alt={s.image.alt}
                 width={s.image.width}
                 height={s.image.height}
@@ -91,7 +91,7 @@ export function HeroSlider({ slides }: { slides: Slide[] }) {
                 style={{ backgroundImage: `url(${s.image.blur})`, backgroundSize: "cover" }}
                 className={`h-full w-full object-cover ${s.position} ${i === active ? "animate-drift" : ""}`}
               />
-              {s.framed && <div aria-hidden="true" className="absolute inset-y-0 left-0 hidden w-[45%] bg-gradient-to-r from-navy-900 to-transparent lg:block" />}
+              {s.framed && <div aria-hidden="true" className="absolute inset-y-0 left-0 hidden w-[55%] bg-gradient-to-r from-navy-900 to-transparent lg:block" />}
             </div>
           )}
         </div>
@@ -100,7 +100,7 @@ export function HeroSlider({ slides }: { slides: Slide[] }) {
       {/* Shade only where the words sit, so the photograph stays bright */}
       <div
         aria-hidden="true"
-        className="absolute inset-0 -z-10 bg-gradient-to-b from-navy-900/75 via-navy-900/65 to-navy-900/90 lg:bg-[linear-gradient(90deg,rgb(20_34_53/0.94)_0%,rgb(20_34_53/0.78)_32%,rgb(20_34_53/0.18)_62%,rgb(20_34_53/0)_100%),linear-gradient(0deg,rgb(20_34_53/0.75)_0%,rgb(20_34_53/0)_32%)]"
+        className="absolute inset-0 -z-10 bg-gradient-to-b from-navy-900/60 via-navy-900/50 to-navy-900/85 lg:bg-[linear-gradient(90deg,rgb(20_34_53/0.76)_0%,rgb(20_34_53/0.58)_34%,rgb(20_34_53/0.24)_66%,rgb(20_34_53/0.08)_100%),linear-gradient(0deg,rgb(20_34_53/0.7)_0%,rgb(20_34_53/0)_30%)]"
       />
 
       {/* Words: all slides share one grid cell, so the height never jumps */}
