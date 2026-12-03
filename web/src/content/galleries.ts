@@ -15,7 +15,7 @@ const pools: Record<string, GalleryImage[]> = {
   ],
   consumables: [
     { name: "gal-gloved-rack", alt: "Gloved hands preparing tubes in a rack" },
-    { name: "gal-dish-in-hand", alt: "Hands holding a multi-section culture dish" },
+    { name: "gal-dish-in-hand", alt: "Gloved hands holding a culture dish" },
     { name: "gal-pipette-tip", alt: "Pipette tip drawing liquid in a sterile workspace" },
   ],
   equipment: [
@@ -26,7 +26,7 @@ const pools: Record<string, GalleryImage[]> = {
   micromanipulation: [
     { name: "gal-microscope-lens", alt: "Close view of microscope objective lenses" },
     { name: "gal-microscope-stage", alt: "Microscope objectives above the stage" },
-    { name: "gal-dish-in-hand", alt: "Hands holding a multi-section culture dish" },
+    { name: "gal-dish-in-hand", alt: "Gloved hands holding a culture dish" },
   ],
   cryopreservation: [
     { name: "prod-cryo-devices", alt: "Gloved hands sorting colour-coded vials in a cold container" },

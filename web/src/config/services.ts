@@ -30,7 +30,7 @@ export const services: Service[] = [
       "We plan the layout, airflow and workflow, supply every instrument, install it and validate the lab before your first case.",
     icon: "technician",
     image: "svc-lab-setup",
-    imageAlt: "Scientist working at a modern laboratory bench fitted with instruments",
+    imageAlt: "Scientist in blue scrubs working at a microscope in a laboratory",
     intro:
       "A good IVF lab is designed around the embryo. We plan every room, bench and airflow path so your team can work calmly and your culture conditions stay stable, then we supply, install and test everything before you see your first patient.",
     includes: [
@@ -70,7 +70,7 @@ export const services: Service[] = [
       "Hands-on courses in ICSI, vitrification and embryo culture, taught at the bench by experienced embryologists.",
     icon: "workers",
     image: "svc-training",
-    imageAlt: "Embryologist in blue scrubs working at a stereo microscope",
+    imageAlt: "Embryologist in a white coat working at a microscope",
     intro:
       "Skills in the IVF lab are built with practice, not slides. Our courses keep groups small and put trainees at the microscope for most of the day, working through each technique step by step with an experienced embryologist beside them.",
     includes: [
@@ -147,7 +147,7 @@ export const services: Service[] = [
     summary: "Installation, calibration and scheduled servicing that keep incubators, workstations and microscopes in top shape.",
     icon: "engineer",
     image: "svc-maintenance",
-    imageAlt: "Technician wearing a magnifier visor working on an electronic circuit board",
+    imageAlt: "Engineer assembling an electronic instrument at a workbench",
     intro:
       "Equipment that drifts out of calibration quietly affects results. Our engineers install new instruments properly, keep them calibrated and service them on a schedule, so problems are found early instead of in the middle of a cycle.",
     includes: [
@@ -185,7 +185,7 @@ export const services: Service[] = [
     summary: "We work alongside IVF companies in Nigeria and abroad on supply, distribution and joint projects.",
     icon: "sales",
     image: "svc-partnerships",
-    imageAlt: "Two business partners shaking hands across a table",
+    imageAlt: "Two business partners shaking hands in an office",
     intro:
       "We believe fertility care grows faster when good companies work together. We partner with manufacturers, clinics and distributors in Nigeria and abroad to bring proven products to more labs and to deliver larger projects as one team.",
     includes: [

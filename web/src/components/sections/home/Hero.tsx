@@ -11,8 +11,9 @@ const slides: Slide[] = [
     text: "Media, consumables and laboratory equipment chosen for the demands of fertility work.",
     primary: { label: "Explore products", href: "/shop/" },
     secondary: { label: "Book a consultation", href: "/book/" },
-    image: responsiveImage("hero-embryologist-dish", "Embryologist holding a culture dish with fine tweezers over a microscope stage"),
-    position: "object-[68%_50%] lg:object-center",
+    image: responsiveImage("hero-scientist-microscope", "Scientist in blue scrubs examining a sample through a microscope"),
+    position: "object-[52%_20%] lg:object-[50%_18%]",
+    framed: "lg:left-[34%]",
   },
   {
     tab: "Training",
@@ -22,10 +23,10 @@ const slides: Slide[] = [
     text: "Hands-on courses in ICSI, vitrification and embryo culture for new and practising embryologists.",
     primary: { label: "View training", href: "/training/" },
     secondary: { label: "Ask about a course", href: "/contact/?subject=training" },
-    image: responsiveImage("svc-training", "Embryologist in a blue gown working at a stereo microscope"),
-    position: "object-[40%_30%]",
+    image: responsiveImage("svc-training", "Embryologist in a white coat working at a microscope"),
+    position: "object-[40%_20%] lg:object-[50%_28%]",
     // Framed photographs sit on the right and fade into the navy, so they stay sharp and the words stay clear
-    framed: true,
+    framed: "lg:left-[26%]",
   },
   {
     tab: "Lab setup",
@@ -37,7 +38,7 @@ const slides: Slide[] = [
     secondary: { label: "Book a consultation", href: "/book/" },
     image: responsiveImage("gal-lab-benches", "Bright laboratory bench with microscopes and instruments"),
     position: "object-[75%_50%]",
-    framed: true,
+    framed: "lg:left-[18%]",
   },
 ];
 

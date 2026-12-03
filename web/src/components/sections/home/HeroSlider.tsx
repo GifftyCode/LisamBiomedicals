@@ -14,7 +14,8 @@ export type Slide = {
   secondary: { label: string; href: string };
   image: ResponsiveImage;
   position: string;
-  framed?: boolean;
+  /** Where a framed photograph starts on large screens, e.g. "lg:left-[30%]" */
+  framed?: string;
 };
 
 const MOTION = "(prefers-reduced-motion: reduce)";
@@ -59,7 +60,7 @@ export function HeroSlider({ slides }: { slides: Slide[] }) {
   return (
     <div
       aria-roledescription="carousel"
-      className="relative isolate flex min-h-[620px] flex-col overflow-hidden bg-navy-900 lg:min-h-[clamp(580px,calc(100svh-245px),760px)]"
+      className="relative isolate flex min-h-[730px] flex-col overflow-hidden bg-navy-900 lg:min-h-[clamp(580px,calc(100svh-245px),760px)]"
       onTouchStart={(e) => (touchX.current = e.touches[0].clientX)}
       onTouchEnd={(e) => {
         if (touchX.current === null) return;
@@ -75,7 +76,7 @@ export function HeroSlider({ slides }: { slides: Slide[] }) {
           className={`absolute inset-0 -z-10 transition-opacity duration-[1200ms] ease-out ${i === active ? "opacity-100" : "opacity-0"}`}
         >
           {(i === 0 || loaded) && (
-            <div className={`absolute inset-y-0 right-0 overflow-hidden ${s.framed ? "left-0 lg:left-[18%]" : "left-0"}`}>
+            <div className={`absolute left-0 right-0 top-0 h-[60%] overflow-hidden lg:h-full ${s.framed ?? ""}`}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 // Remounting on activation restarts the slow zoom
@@ -91,6 +92,8 @@ export function HeroSlider({ slides }: { slides: Slide[] }) {
                 style={{ backgroundImage: `url(${s.image.blur})`, backgroundSize: "cover" }}
                 className={`h-full w-full object-cover ${s.position} ${i === active ? "animate-drift" : ""}`}
               />
+              {/* On phones the words sit below the photograph, which fades into the navy behind them */}
+              <div aria-hidden="true" className="absolute inset-x-0 bottom-0 h-3/5 bg-gradient-to-t from-navy-900 to-transparent lg:hidden" />
               {s.framed && <div aria-hidden="true" className="absolute inset-y-0 left-0 hidden w-[55%] bg-gradient-to-r from-navy-900 to-transparent lg:block" />}
             </div>
           )}
@@ -100,22 +103,22 @@ export function HeroSlider({ slides }: { slides: Slide[] }) {
       {/* Shade only where the words sit, so the photograph stays bright */}
       <div
         aria-hidden="true"
-        className="absolute inset-0 -z-10 bg-gradient-to-b from-navy-900/60 via-navy-900/50 to-navy-900/85 lg:bg-[linear-gradient(90deg,rgb(20_34_53/0.76)_0%,rgb(20_34_53/0.58)_34%,rgb(20_34_53/0.24)_66%,rgb(20_34_53/0.08)_100%),linear-gradient(0deg,rgb(20_34_53/0.7)_0%,rgb(20_34_53/0)_30%)]"
+        className="absolute inset-0 -z-10 bg-gradient-to-b from-transparent from-25% via-navy-900/45 via-50% to-navy-900/70 lg:bg-[linear-gradient(90deg,rgb(20_34_53/0.76)_0%,rgb(20_34_53/0.58)_34%,rgb(20_34_53/0.24)_66%,rgb(20_34_53/0.08)_100%),linear-gradient(0deg,rgb(20_34_53/0.7)_0%,rgb(20_34_53/0)_30%)]"
       />
 
       {/* Words: all slides share one grid cell, so the height never jumps */}
-      <div className="container-site grid w-full flex-1 items-center py-14 lg:py-10">
+      <div className="container-site grid w-full flex-1 items-end pb-8 pt-56 lg:items-center lg:py-10">
         {slides.map((s, i) => {
           const Title = i === 0 ? "h1" : "h2";
           const on = i === active;
           return (
             <div key={s.tab} inert={!on} className={`col-start-1 row-start-1 max-w-[780px] ${on ? "visible" : "invisible"}`}>
               <div key={on ? "on" : "off"}>
-                <p className="flex animate-rise items-center gap-4 text-[12px] font-bold uppercase tracking-[0.32em] text-white/80">
-                  <span className="h-px w-12 bg-brand" />
+                <p className="flex animate-rise items-center gap-3 text-[11px] font-bold uppercase tracking-[0.2em] text-white/80 sm:gap-4 sm:text-[12px] sm:tracking-[0.32em]">
+                  <span className="h-px w-8 shrink-0 bg-brand sm:w-12" />
                   {s.eyebrow}
                 </p>
-                <Title className="mt-6 animate-rise font-display text-[44px] font-medium leading-[1.04] text-white [animation-delay:120ms] sm:text-[60px] lg:text-[74px]">
+                <Title className="mt-6 animate-rise font-display text-[38px] font-medium leading-[1.04] text-white [animation-delay:120ms] sm:text-[60px] lg:text-[74px]">
                   {s.title}
                   <span className="block italic">{s.accent}</span>
                 </Title>

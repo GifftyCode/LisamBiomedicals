@@ -120,7 +120,7 @@ export default function TrainingPage() {
         accent="at the bench"
         intro="Confidence in the IVF lab comes from practice. Our courses keep groups small and put trainees at the microscope for most of the day, guided step by step by an experienced embryologist."
         image="svc-training"
-        imageAlt="Embryologist in blue scrubs working at a stereo microscope"
+        imageAlt="Embryologist in a white coat working at a microscope"
       >
         <div className="flex flex-col gap-5 sm:flex-row sm:items-center sm:gap-8">
           <PillLink href="/book/?type=training">Enquire about a course</PillLink>

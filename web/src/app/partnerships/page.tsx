@@ -70,7 +70,7 @@ export default function PartnershipsPage() {
         accent="built together"
         intro="We work with manufacturers, clinics, hospital groups and investors in Nigeria and abroad. Together we bring proven products to more labs and deliver larger projects as one team."
         image="svc-partnerships"
-        imageAlt="Two business partners shaking hands across a table"
+        imageAlt="Two business partners shaking hands in an office"
       >
         <div className="flex flex-col gap-5 sm:flex-row sm:items-center sm:gap-8">
           <PillLink href="/contact/?subject=partnership">Start a conversation</PillLink>
