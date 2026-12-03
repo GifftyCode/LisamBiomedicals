@@ -1,19 +1,25 @@
 export type Brand = {
   name: string;
-  /** Path to the logo in public/brands, e.g. "/brands/acme.svg". Empty shows a placeholder tile. */
+  /** Path to the logo in public/brands, e.g. "/brands/acme.svg". Empty shows the name as a grey wordmark. */
   logo: string;
+  /** Display width in pixels, tuned so the logos look balanced beside each other */
+  width: number;
   url?: string;
+  /** Set to true only once Lisam confirms they supply this brand. Unconfirmed brands never appear on the live site. */
+  confirmed: boolean;
 };
 
-// PLACEHOLDERS: replace with the manufacturers and partners Lisam actually supplies or works with.
-// SVG or transparent PNG logos go in web/public/brands/.
+// PROPOSED LIST: well known makers of IVF and laboratory products, shown for the client to confirm.
+// Logos are the property of their owners. Sources: each maker's website, and Wikimedia Commons for Nikon and Thermo Fisher.
 export const brands: Brand[] = [
-  { name: "Partner brand 1", logo: "" },
-  { name: "Partner brand 2", logo: "" },
-  { name: "Partner brand 3", logo: "" },
-  { name: "Partner brand 4", logo: "" },
-  { name: "Partner brand 5", logo: "" },
-  { name: "Partner brand 6", logo: "" },
-  { name: "Partner brand 7", logo: "" },
-  { name: "Partner brand 8", logo: "" },
+  { name: "Vitrolife", logo: "/brands/vitrolife.svg", width: 158, confirmed: false },
+  { name: "Kitazato", logo: "/brands/kitazato.svg", width: 160, confirmed: false },
+  { name: "FUJIFILM Biosciences", logo: "/brands/fujifilm-biosciences.png", width: 150, confirmed: false },
+  { name: "Esco Medical", logo: "/brands/esco-medical.svg", width: 100, confirmed: false },
+  { name: "Eppendorf", logo: "/brands/eppendorf.svg", width: 140, confirmed: false },
+  { name: "Nikon", logo: "/brands/nikon.svg", width: 50, confirmed: false },
+  { name: "Thermo Fisher Scientific", logo: "/brands/thermo-fisher.svg", width: 150, confirmed: false },
 ];
+
+/** The local preview shows every proposed brand. The live site shows confirmed ones only. */
+export const visibleBrands = brands.filter((b) => b.confirmed || process.env.NODE_ENV === "development");

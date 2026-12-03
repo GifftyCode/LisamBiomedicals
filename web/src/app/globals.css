@@ -46,6 +46,11 @@
 
   --animate-drift: drift 9s cubic-bezier(0.22, 1, 0.36, 1) both;
   --animate-progress: progress 7s linear forwards;
+  --animate-marquee: marquee 40s linear infinite;
+
+  @keyframes marquee {
+    to { transform: translateX(-50%); }
+  }
 
   @keyframes drift {
     from { transform: scale(1.09); }
