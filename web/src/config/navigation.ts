@@ -32,13 +32,20 @@ export function isActive(pathname: string, href: string) {
   return pathname === href || pathname.startsWith(href);
 }
 
-export const footerInfoNav: NavItem[] = [
-  { label: "Home", href: "/" },
-  { label: "About Us", href: "/about/" },
+export const footerCompanyNav: NavItem[] = [
+  { label: "About us", href: "/about/" },
   { label: "Services", href: "/services/" },
   { label: "Training", href: "/training/" },
+  { label: "Partnerships", href: "/partnerships/" },
+  { label: "Contact us", href: "/contact/" },
+];
+
+export const footerSupportNav: NavItem[] = [
+  { label: "Book a consultation", href: "/book/" },
+  { label: "Track a shipment", href: "/track/" },
+  { label: "My account", href: "/account/" },
+  { label: "Proforma invoice", href: "/contact/?subject=proforma-invoice" },
   { label: "FAQ", href: "/faq/" },
-  { label: "Contact Us", href: "/contact/" },
 ];
 
 export const legalNav: NavItem[] = [

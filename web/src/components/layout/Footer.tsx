@@ -10,12 +10,8 @@ import {
   IconTwitter,
 } from "@/components/icons";
 import { categories } from "@/config/categories";
-import { footerInfoNav, legalNav } from "@/config/navigation";
+import { footerCompanyNav, footerSupportNav, legalNav, type NavItem } from "@/config/navigation";
 import { siteConfig } from "@/config/site";
-
-// Placeholders show only on the local preview so the layout can be checked
-// before the client sends real details. Production hides empty values.
-const isDev = process.env.NODE_ENV === "development";
 
 const socials = [
   { key: "facebook", label: "Facebook", Icon: IconFacebook },
@@ -24,129 +20,109 @@ const socials = [
   { key: "linkedin", label: "LinkedIn", Icon: IconLinkedin },
 ] as const;
 
-const headingClass = "text-[22px] uppercase leading-[1.2] text-white lg:text-[26px]";
-const linkClass = "text-[17px] leading-[34px] text-white/90 transition-colors hover:text-brand lg:text-[20px]";
+const productNav: NavItem[] = categories.map((c) => ({ label: c.name, href: `/shop/${c.slug}/` }));
+
+function Column({ title, items }: { title: string; items: NavItem[] }) {
+  const id = `footer-${title.toLowerCase()}`;
+  return (
+    <nav aria-labelledby={id}>
+      <h2 id={id} className="font-display text-[24px] font-medium leading-none text-white">
+        {title}
+      </h2>
+      <span aria-hidden="true" className="mt-4 block h-px w-8 bg-brand" />
+      <ul className="mt-5 space-y-3">
+        {items.map((item) => (
+          <li key={item.href}>
+            <Link href={item.href} className="text-[15px] font-light text-white/70 transition-colors hover:text-white">
+              {item.label}
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </nav>
+  );
+}
 
 export function Footer() {
   const { contact, social } = siteConfig;
-  const shownSocials = socials.filter((s) => social[s.key] || isDev);
 
   const contactRows = [
-    { key: "address", Icon: IconLocation, value: contact.address, href: undefined, iconClass: "h-5 w-5" },
-    { key: "phone", Icon: IconPhone, value: contact.phone, href: `tel:${contact.phone.replace(/\s+/g, "")}`, iconClass: "h-5 w-5" },
-    { key: "email", Icon: IconMail, value: contact.email, href: `mailto:${contact.email}`, iconClass: "h-[18px] w-[26px]" },
-  ].filter((r) => r.value || isDev);
+    { label: "Call us", Icon: IconPhone, value: contact.phone, href: `tel:${contact.phone.replace(/\s+/g, "")}`, iconClass: "h-5 w-5" },
+    { label: "Email us", Icon: IconMail, value: contact.email, href: `mailto:${contact.email}`, iconClass: "h-4 w-6" },
+    {
+      label: "Visit us",
+      Icon: IconLocation,
+      value: contact.address,
+      href: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(contact.address)}`,
+      iconClass: "h-5 w-5",
+    },
+  ].filter((r) => r.value);
 
   return (
-    <footer className="mt-auto bg-navy-800 text-white">
-      <div className="container-site pt-12 lg:pt-[50px]">
-        <div className="grid grid-cols-2 gap-x-6 gap-y-10 lg:grid-cols-[379px_283px_256px_1fr] lg:gap-0">
-          {/* Logo and social icons */}
-          <div className="col-span-2 lg:col-span-1 lg:pt-1">
+    <footer className="mt-auto bg-navy-900 text-white">
+      <div className="container-site pt-14 lg:pt-20">
+        <div className="grid grid-cols-2 gap-x-6 gap-y-12 lg:grid-cols-[1.5fr_1fr_1fr_1fr] lg:gap-x-10">
+          {/* Brand */}
+          <div className="col-span-2 lg:col-span-1">
             <Link href="/" aria-label={`${siteConfig.name} home`} className="inline-block">
-              <Image
-                src="/brand/lisam.png"
-                alt={siteConfig.name}
-                width={220}
-                height={60}
-                className="h-[60px] w-auto brightness-0 invert lg:h-[64px]"
-              />
+              <Image src="/brand/lisam.png" alt={siteConfig.name} width={220} height={60} className="h-[52px] w-auto brightness-0 invert" />
             </Link>
-
-            {shownSocials.length > 0 && (
-              <ul className="mt-8 flex gap-5 lg:mt-[62px]">
-                {shownSocials.map(({ key, label, Icon }) => (
+            <p className="mt-6 max-w-[320px] text-[15px] font-light leading-[1.8] text-white/70">{siteConfig.tagline}</p>
+            <ul className="mt-7 flex gap-3">
+              {socials
+                .filter((s) => social[s.key])
+                .map(({ key, label, Icon }) => (
                   <li key={key}>
-                    {social[key] ? (
-                      <a
-                        href={social[key]}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        aria-label={label}
-                        className="block text-white transition-colors hover:text-brand"
-                      >
-                        <Icon className="h-[30px] w-[30px]" />
-                      </a>
-                    ) : (
-                      <span title={`${label} link not set yet`} className="block text-white/60">
-                        <Icon className="h-[30px] w-[30px]" />
-                      </span>
-                    )}
+                    <a
+                      href={social[key]}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`${siteConfig.name} on ${label}`}
+                      className="grid h-11 w-11 place-items-center rounded-full bg-white/[0.07] text-white ring-1 ring-white/10 transition-colors hover:bg-brand hover:ring-brand"
+                    >
+                      <Icon className="h-5 w-5" />
+                    </a>
                   </li>
                 ))}
-              </ul>
-            )}
-          </div>
-
-          {/* Information */}
-          <nav aria-labelledby="footer-info">
-            <h2 id="footer-info" className={headingClass}>
-              Information
-            </h2>
-            <ul className="mt-5 lg:mt-[30px]">
-              {footerInfoNav.map((item) => (
-                <li key={item.href}>
-                  <Link href={item.href} className={linkClass}>
-                    {item.label}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </nav>
-
-          {/* Categories */}
-          <nav aria-labelledby="footer-categories">
-            <h2 id="footer-categories" className={headingClass}>
-              Categories
-            </h2>
-            <ul className="mt-5 lg:mt-[30px]">
-              {categories.map((c) => (
-                <li key={c.slug}>
-                  <Link href={`/shop/${c.slug}/`} className={linkClass}>
-                    {c.name}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </nav>
-
-          {/* Contact */}
-          <div className="col-span-2 lg:col-span-1">
-            <h2 className={headingClass}>Contact</h2>
-            <ul className="mt-5 space-y-2 lg:mt-[30px]">
-              {contactRows.map(({ key, Icon, value, href, iconClass }) => (
-                <li key={key} className="flex items-start gap-[14px]">
-                  <span className="flex h-[34px] w-[26px] shrink-0 items-center justify-center">
-                    <Icon className={`${iconClass} text-white`} />
-                  </span>
-                  {value ? (
-                    href ? (
-                      <a href={href} className={`${linkClass} break-words`}>
-                        {value}
-                      </a>
-                    ) : (
-                      <span className="pt-[5px] text-[17px] leading-[24px] text-white/90 lg:text-[20px]">{value}</span>
-                    )
-                  ) : (
-                    <span className="text-[17px] leading-[34px] italic text-white/40 lg:text-[20px]">Add client {key}</span>
-                  )}
-                </li>
-              ))}
             </ul>
           </div>
+
+          <Column title="Products" items={productNav} />
+          <Column title="Company" items={footerCompanyNav} />
+          <Column title="Support" items={footerSupportNav} />
         </div>
 
-        {/* Gradient divider from the Figma footer */}
-        <div className="mt-10 h-px bg-gradient-to-r from-transparent via-white/45 to-transparent lg:mt-3" />
+        {/* Contact row */}
+        <ul className="mt-14 grid gap-6 border-y border-white/10 py-8 md:grid-cols-[auto_auto_auto] md:justify-between">
+          {contactRows.map(({ label, Icon, value, href, iconClass }) => (
+            <li key={label}>
+              <a
+                href={href}
+                {...(href.startsWith("http") && { target: "_blank", rel: "noopener noreferrer" })}
+                className="group flex items-center gap-4"
+              >
+                <span className="grid h-12 w-12 shrink-0 place-items-center rounded-full bg-brand text-white">
+                  <Icon className={iconClass} />
+                </span>
+                <span className="min-w-0">
+                  <span className="block text-[11px] font-bold uppercase tracking-[0.22em] text-white/50">{label}</span>
+                  <span className="mt-1 block break-words text-[15px] text-white/90 transition-colors group-hover:text-white group-hover:underline group-hover:underline-offset-4">
+                    {value}
+                  </span>
+                </span>
+              </a>
+            </li>
+          ))}
+        </ul>
 
-        <div className="py-7 text-center lg:py-[30px]">
-          <p className="text-[16px] text-white/90 lg:text-[20px]">
-            &copy; {new Date().getFullYear()} {siteConfig.name}. All Rights Reserved.
+        <div className="flex flex-col items-center gap-4 py-7 text-center md:flex-row md:justify-between md:text-left">
+          <p className="text-[13px] text-white/55">
+            &copy; {new Date().getFullYear()} {siteConfig.name}. All rights reserved.
           </p>
-          <ul className="mt-3 flex flex-wrap justify-center gap-x-7 gap-y-2">
+          <ul className="flex flex-wrap justify-center gap-x-7 gap-y-2">
             {legalNav.map((item) => (
               <li key={item.href}>
-                <Link href={item.href} className="text-[14px] text-white/70 transition-colors hover:text-brand">
+                <Link href={item.href} className="text-[13px] text-white/55 transition-colors hover:text-white">
                   {item.label}
                 </Link>
               </li>

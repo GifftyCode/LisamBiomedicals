@@ -30,7 +30,7 @@ return [
         'from_email' => 'orders@lisambiomedicals.com',
         'from_name' => 'Lisam Biomedicals',
         // Where new bookings, messages and orders are sent
-        'notify_email' => 'info@lisambiomedicals.com',
+        'notify_email' => 'support@lisambiomedicals.com',
     ],
 
     'paystack' => [

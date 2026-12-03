@@ -7,17 +7,18 @@ export const siteConfig = {
   tagline:
     "Equipment, media and hands-on expertise for fertility laboratories that cannot afford to get it wrong.",
   locale: "en_NG",
-  // Fill these in once the client confirms them. Empty values are hidden on the site.
+  // Empty values are hidden on the live site.
   contact: {
-    address: "",
-    phone: "",
-    email: "",
+    address: "Plot 117, Hillside Extension, Dawaki, Abuja",
+    phone: "+234 818 397 1129",
+    email: "support@lisambiomedicals.com",
     hours: "Monday to Friday, 8:30am to 5:30pm",
   },
+  // Built from the @lisambiomedicals handle. Open each one to confirm it before launch.
   social: {
-    facebook: "",
-    instagram: "",
-    twitter: "",
-    linkedin: "",
+    facebook: "https://www.facebook.com/lisambiomedicals",
+    instagram: "https://www.instagram.com/lisambiomedicals",
+    twitter: "https://x.com/lisambiomedicals",
+    linkedin: "https://www.linkedin.com/company/lisambiomedicals",
   },
 };
