@@ -1,3 +1,4 @@
+import { Ornament } from "@/components/ui/Ornament";
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import { IconMail, IconPhone } from "@/components/icons";
@@ -30,7 +31,7 @@ export default function BookPage() {
         <Breadcrumbs items={[{ label: "Book a consultation" }]} />
         <div className="mt-6 max-w-[760px] lg:mt-8">
           <p className="flex items-center gap-4 text-[12px] font-bold uppercase tracking-[0.32em] text-navy-600">
-            <span className="h-px w-10 bg-brand" />
+            <Ornament />
             Book an appointment
           </p>
           <h1 className="mt-4 text-[34px] font-light leading-[1.1] tracking-[-0.01em] text-navy-900 sm:text-[42px] lg:text-[50px]">
@@ -49,7 +50,7 @@ export default function BookPage() {
           <aside className="space-y-5 lg:sticky lg:top-[90px]">
             <div className="rounded-[20px] bg-navy-800 p-7 text-white">
               <p className="flex items-center gap-3 text-[11px] font-bold uppercase tracking-[0.28em] text-white/60">
-                <span className="h-px w-8 bg-brand" />
+                <Ornament />
                 What happens next
               </p>
               <ol className="mt-5 space-y-5">

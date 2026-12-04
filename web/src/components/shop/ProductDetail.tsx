@@ -1,3 +1,4 @@
+import { Ornament } from "@/components/ui/Ornament";
 import Link from "next/link";
 import { IconAuthentic, IconPayment, IconShipping } from "@/components/icons";
 import { Brands } from "@/components/sections/home/Brands";
@@ -143,7 +144,7 @@ export function ProductDetail({ product }: { product: Product }) {
           <div className="grid overflow-hidden rounded-[20px] bg-mist-100 lg:grid-cols-[1fr_1.1fr]">
             <div className="px-6 py-10 sm:px-10 lg:px-12 lg:py-14">
               <p className="flex items-center gap-4 text-[12px] font-bold uppercase tracking-[0.32em] text-navy-600">
-                <span className="h-px w-10 bg-brand" />
+                <Ornament />
                 Product details
               </p>
               <h2 id="features-title" className="mt-4 text-[30px] font-light text-navy-900 lg:text-[36px]">

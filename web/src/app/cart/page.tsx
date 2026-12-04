@@ -1,3 +1,4 @@
+import { Ornament } from "@/components/ui/Ornament";
 import type { Metadata } from "next";
 import { ProductCard } from "@/components/shop/ProductCard";
 import { CartView } from "@/components/shop/CartView";
@@ -31,7 +32,7 @@ export default function CartPage() {
         <Breadcrumbs items={[{ label: "Shop", href: "/shop/" }, { label: "Cart" }]} />
         <div className="mt-6 lg:mt-8">
           <p className="flex items-center gap-4 text-[12px] font-bold uppercase tracking-[0.32em] text-navy-600">
-            <span className="h-px w-10 bg-brand" />
+            <Ornament />
             Your cart
           </p>
           <h1 className="mt-4 text-[34px] font-light leading-[1.1] tracking-[-0.01em] text-navy-900 sm:text-[42px] lg:text-[50px]">

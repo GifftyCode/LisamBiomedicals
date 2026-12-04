@@ -1,3 +1,4 @@
+import { Ornament } from "@/components/ui/Ornament";
 import type { Metadata } from "next";
 import Image from "next/image";
 import {
@@ -106,9 +107,9 @@ export default function AboutPage() {
           <Breadcrumbs items={[{ label: "About us" }]} />
           <div className="mx-auto mt-10 max-w-[860px] text-center lg:mt-14">
             <p className="flex animate-rise items-center justify-center gap-4 text-[12px] font-bold uppercase tracking-[0.32em] text-navy-600">
-              <span className="h-px w-10 bg-brand" />
+              <Ornament />
               About us
-              <span className="h-px w-10 bg-brand" />
+              <Ornament />
             </p>
             <h1 className="mt-6 animate-rise text-[38px] font-light leading-[1.08] tracking-[-0.01em] text-navy-900 [animation-delay:100ms] sm:text-[50px] lg:text-[62px]">
               The people behind
@@ -178,7 +179,7 @@ export default function AboutPage() {
                 &ldquo;In an IVF lab, the details are the results. We never stop caring about the details.&rdquo;
               </blockquote>
               <figcaption className="mt-5 flex items-center justify-center gap-3 text-[12px] font-bold uppercase tracking-[0.24em] text-navy-600">
-                <span className="h-px w-8 bg-brand" />
+                <Ornament />
                 {siteConfig.name}
               </figcaption>
             </figure>

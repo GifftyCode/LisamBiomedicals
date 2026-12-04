@@ -1,3 +1,4 @@
+import { Ornament } from "@/components/ui/Ornament";
 import { visibleBrands, type Brand } from "@/content/brands";
 
 function Logo({ brand }: { brand: Brand }) {
@@ -40,9 +41,9 @@ export function Brands() {
   return (
     <section aria-labelledby="brands-title" className="my-16 border-y border-line bg-white py-14 lg:my-24 lg:py-20">
       <h2 id="brands-title" className="flex items-center justify-center gap-4 text-[12px] font-bold uppercase tracking-[0.32em] text-navy-600">
-        <span aria-hidden="true" className="h-px w-10 bg-brand" />
+        <Ornament />
         Brands we supply
-        <span aria-hidden="true" className="h-px w-10 bg-brand" />
+        <Ornament />
       </h2>
       <div className="mt-10 overflow-x-auto px-6 [scrollbar-width:none] motion-safe:lg:overflow-hidden motion-safe:lg:px-0 motion-safe:lg:[mask-image:linear-gradient(90deg,transparent,#000_12%,#000_88%,transparent)] [&::-webkit-scrollbar]:hidden">
         <div className="flex w-max motion-safe:lg:animate-marquee motion-safe:lg:focus-within:[animation-play-state:paused] motion-safe:lg:hover:[animation-play-state:paused]">

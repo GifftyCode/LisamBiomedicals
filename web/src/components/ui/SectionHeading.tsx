@@ -1,3 +1,5 @@
+import { Ornament } from "@/components/ui/Ornament";
+
 type SectionHeadingProps = {
   eyebrow: string;
   title: string;
@@ -8,7 +10,7 @@ type SectionHeadingProps = {
   tone?: "light" | "dark";
 };
 
-// Shared section heading: orange rule, spaced eyebrow, light headline with optional serif accent.
+// Shared section heading: jewel mark, spaced eyebrow, light headline with optional serif accent.
 export function SectionHeading({ eyebrow, title, accent, id, align = "left", tone = "light" }: SectionHeadingProps) {
   const dark = tone === "dark";
   return (
@@ -18,7 +20,7 @@ export function SectionHeading({ eyebrow, title, accent, id, align = "left", ton
           align === "center" ? "justify-center" : ""
         } ${dark ? "text-white/70" : "text-navy-600"}`}
       >
-        <span className="h-px w-10 bg-brand" />
+        <Ornament />
         {eyebrow}
       </p>
       <h2

@@ -1,3 +1,4 @@
+import { Ornament } from "@/components/ui/Ornament";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -86,7 +87,7 @@ export default async function ServicePage({ params }: PageProps<"/services/[slug
         <div className="container-site grid gap-6 lg:grid-cols-[1.25fr_1fr]">
           <div className="rounded-[22px] bg-mist-100 p-7 sm:p-10 lg:p-12">
             <p className="flex items-center gap-4 text-[12px] font-bold uppercase tracking-[0.32em] text-navy-600">
-              <span className="h-px w-10 bg-brand" />
+              <Ornament />
               The service
             </p>
             <h2 id="included-title" className="mt-4 text-[28px] font-light text-navy-900 lg:text-[34px]">

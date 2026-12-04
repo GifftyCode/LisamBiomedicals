@@ -1,3 +1,4 @@
+import { Ornament } from "@/components/ui/Ornament";
 import { Breadcrumbs, type Crumb } from "@/components/ui/Breadcrumbs";
 import { Picture } from "@/components/ui/Picture";
 import type { ImageName } from "@/lib/images";
@@ -22,7 +23,7 @@ export function PageHero({ crumbs, eyebrow, title, accent, intro, image, imageAl
         <div className="mt-8 grid items-center gap-10 lg:mt-10 lg:grid-cols-[1fr_1fr] lg:gap-16">
           <div>
             <p className="flex animate-rise items-center gap-4 text-[12px] font-bold uppercase tracking-[0.32em] text-navy-600">
-              <span className="h-px w-10 bg-brand" />
+              <Ornament />
               {eyebrow}
             </p>
             <h1 className="mt-5 animate-rise text-[36px] font-light leading-[1.08] tracking-[-0.01em] text-navy-900 [animation-delay:100ms] sm:text-[46px] lg:text-[56px]">

@@ -1,5 +1,6 @@
 "use client";
 
+import { Ornament } from "@/components/ui/Ornament";
 import Link from "next/link";
 import { useRef, useState, useSyncExternalStore } from "react";
 import type { ResponsiveImage } from "@/lib/images";
@@ -115,7 +116,7 @@ export function HeroSlider({ slides }: { slides: Slide[] }) {
             <div key={s.tab} inert={!on} className={`col-start-1 row-start-1 max-w-[780px] ${on ? "visible" : "invisible"}`}>
               <div key={on ? "on" : "off"}>
                 <p className="flex animate-rise items-center gap-3 text-[11px] font-bold uppercase tracking-[0.2em] text-white/80 sm:gap-4 sm:text-[12px] sm:tracking-[0.32em]">
-                  <span className="h-px w-8 shrink-0 bg-brand sm:w-12" />
+                  <Ornament />
                   {s.eyebrow}
                 </p>
                 <Title className="mt-6 animate-rise font-display text-[38px] font-medium leading-[1.04] text-white [animation-delay:120ms] sm:text-[60px] lg:text-[74px]">

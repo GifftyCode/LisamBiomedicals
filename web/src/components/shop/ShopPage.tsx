@@ -1,3 +1,4 @@
+import { Ornament } from "@/components/ui/Ornament";
 import { Suspense } from "react";
 import { Brands } from "@/components/sections/home/Brands";
 import { Breadcrumbs, type Crumb } from "@/components/ui/Breadcrumbs";
@@ -32,7 +33,7 @@ export function ShopPage({ category }: { category?: Category }) {
           <div className="mt-6 flex flex-col gap-4 lg:mt-8 lg:flex-row lg:items-end lg:justify-between">
             <div>
               <p className="flex items-center gap-4 text-[12px] font-bold uppercase tracking-[0.32em] text-navy-600">
-                <span className="h-px w-10 bg-brand" />
+                <Ornament />
                 {category ? "Shop by category" : "Shop"}
               </p>
               <h1 className="mt-4 text-[34px] font-light leading-[1.1] tracking-[-0.01em] text-navy-900 sm:text-[42px] lg:text-[50px]">

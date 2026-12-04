@@ -1,5 +1,6 @@
 "use client";
 
+import { Ornament } from "@/components/ui/Ornament";
 import Link from "next/link";
 import { Loading } from "@/components/account/RequireAuth";
 import { useApi } from "@/components/account/useApi";
@@ -24,7 +25,7 @@ export function Overview() {
       {cards.map((c) => (
         <li key={c.label}>
           <Link href={c.href} className="block h-full rounded-[20px] bg-white p-7 ring-1 ring-line transition-shadow hover:shadow-[0_18px_40px_-18px_rgba(20,34,53,0.3)]">
-            <span className="block h-px w-10 bg-brand" />
+            <Ornament />
             <span className="mt-5 block text-[34px] font-bold leading-none text-navy-900">{c.value}</span>
             <span className="mt-3 block text-[14px] text-ink-muted">{c.label}</span>
           </Link>

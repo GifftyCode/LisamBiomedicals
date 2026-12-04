@@ -1,3 +1,4 @@
+import { Ornament } from "@/components/ui/Ornament";
 import Link from "next/link";
 import {
   IconJobEngineer,
@@ -117,7 +118,7 @@ export function Services() {
             <div aria-hidden="true" className="pointer-events-none absolute -bottom-24 -right-24 h-64 w-64 rounded-full bg-brand/20 blur-3xl" />
             <div className="relative">
               <p className="flex items-center gap-3 text-[11px] font-bold uppercase tracking-[0.28em] text-white/60">
-                <span className="h-px w-8 bg-brand" />
+                <Ornament />
                 Start here
               </p>
               <h3 className="mt-5 text-[26px] font-light leading-tight">

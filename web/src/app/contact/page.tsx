@@ -1,3 +1,4 @@
+import { Ornament } from "@/components/ui/Ornament";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
@@ -48,7 +49,7 @@ export default function ContactPage() {
         <Breadcrumbs items={[{ label: "Contact" }]} />
         <div className="mt-6 max-w-[760px] lg:mt-8">
           <p className="flex items-center gap-4 text-[12px] font-bold uppercase tracking-[0.32em] text-navy-600">
-            <span className="h-px w-10 bg-brand" />
+            <Ornament />
             Contact us
           </p>
           <h1 className="mt-4 text-[34px] font-light leading-[1.1] tracking-[-0.01em] text-navy-900 sm:text-[42px] lg:text-[50px]">

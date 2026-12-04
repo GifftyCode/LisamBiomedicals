@@ -1,3 +1,4 @@
+import { Ornament } from "@/components/ui/Ornament";
 import { Breadcrumbs, type Crumb } from "@/components/ui/Breadcrumbs";
 
 type Props = { crumbs: Crumb[]; eyebrow: string; title: string; accent: string; children: React.ReactNode };
@@ -8,7 +9,7 @@ export function PageShell({ crumbs, eyebrow, title, accent, children }: Props) {
       <div className="container-site">
         <Breadcrumbs items={crumbs} />
         <p className="mt-6 flex items-center gap-4 text-[12px] font-bold uppercase tracking-[0.32em] text-navy-600 lg:mt-8">
-          <span className="h-px w-10 bg-brand" />
+          <Ornament />
           {eyebrow}
         </p>
         <h1 className="mt-4 text-[34px] font-light leading-[1.1] tracking-[-0.01em] text-navy-900 sm:text-[42px] lg:text-[50px]">

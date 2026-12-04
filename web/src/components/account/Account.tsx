@@ -1,5 +1,6 @@
 "use client";
 
+import { Ornament } from "@/components/ui/Ornament";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useState } from "react";
@@ -35,7 +36,7 @@ export function AccountHome() {
             {tiles.map((t) => (
               <li key={t.href}>
                 <Link href={t.href} className="block h-full rounded-[20px] bg-white p-7 ring-1 ring-line transition-shadow hover:shadow-[0_18px_40px_-18px_rgba(20,34,53,0.3)]">
-                  <span className="block h-px w-10 bg-brand" />
+                  <Ornament />
                   <span className="mt-5 block text-[21px] text-navy-900">{t.title}</span>
                   <span className="mt-2 block text-[15px] font-light leading-relaxed text-ink-muted">{t.text}</span>
                 </Link>
