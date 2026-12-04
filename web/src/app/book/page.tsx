@@ -5,7 +5,6 @@ import { IconMail, IconPhone } from "@/components/icons";
 import { BookingForm } from "@/components/booking/BookingForm";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { siteConfig } from "@/config/site";
-import { products } from "@/content/products";
 
 export const metadata: Metadata = {
   title: "Book a Consultation",
@@ -14,7 +13,6 @@ export const metadata: Metadata = {
   alternates: { canonical: "/book/" },
 };
 
-const productNames = Object.fromEntries(products.map((p) => [p.slug, p.name]));
 
 const nextSteps = [
   "We confirm your appointment by email or phone.",
@@ -44,7 +42,7 @@ export default function BookPage() {
 
         <div className="mt-12 grid items-start gap-10 grid-cols-1 lg:grid-cols-[minmax(0,1fr)_340px] lg:gap-14">
           <Suspense fallback={<div className="h-[520px] animate-pulse rounded-[24px] bg-mist-100" />}>
-            <BookingForm productNames={productNames} />
+            <BookingForm />
           </Suspense>
 
           <aside className="space-y-5 lg:sticky lg:top-[90px]">

@@ -7,10 +7,8 @@ import { Picture } from "@/components/ui/Picture";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { categories } from "@/config/categories";
 import { siteConfig } from "@/config/site";
-import { getGallery } from "@/content/galleries";
 import { productPolicies } from "@/content/policies";
-import { formatPrice, products, type Product } from "@/content/products";
-import { responsiveImage } from "@/lib/images";
+import { formatPrice, productHref, type Product } from "@/content/products";
 import { ProductCard } from "./ProductCard";
 import { ProductGallery } from "./ProductGallery";
 import { ProductPurchase } from "./ProductPurchase";
@@ -22,7 +20,8 @@ const badges = [
 ];
 
 function productJsonLd(p: Product, categoryName: string) {
-  const url = `${siteConfig.url}/shop/product/${p.slug}/`;
+  const url = `${siteConfig.url}${productHref(p.slug)}`;
+  const photo = p.images[0].src;
   return {
     "@context": "https://schema.org",
     "@type": "Product",
@@ -30,7 +29,7 @@ function productJsonLd(p: Product, categoryName: string) {
     sku: p.sku,
     description: p.summary,
     category: categoryName,
-    image: `${siteConfig.url}/images/${p.image}-960.webp`,
+    image: photo.startsWith("http") ? photo : `${siteConfig.url}${photo}`,
     url,
     brand: { "@type": "Brand", name: siteConfig.name },
     ...(p.price !== null
@@ -48,14 +47,14 @@ function productJsonLd(p: Product, categoryName: string) {
   };
 }
 
-export function ProductDetail({ product }: { product: Product }) {
+export function ProductDetail({ product, products }: { product: Product; products: Product[] }) {
   const category = categories.find((c) => c.slug === product.category)!;
   const sameCategory = products.filter((p) => p.category === product.category && p.slug !== product.slug);
   const related = [...sameCategory, ...products.filter((p) => p.category !== product.category && p.featured)].slice(0, 4);
 
   return (
     <main>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(productJsonLd(product, category.name)) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(productJsonLd(product, category.name)).replace(/</g, "\\u003c") }} />
 
       {/* Main product area, following the Figma product page */}
       <section className="pb-14 pt-6 lg:pb-20 lg:pt-8">
@@ -70,9 +69,10 @@ export function ProductDetail({ product }: { product: Product }) {
 
           <div className="mt-8 grid gap-10 lg:mt-10 lg:grid-cols-[minmax(0,527fr)_minmax(0,683fr)] lg:gap-[30px]">
             <ProductGallery
+              key={product.images.map((i) => i.src).join()}
               name={product.name}
               isNew={product.isNew}
-              images={getGallery(product).map((g) => responsiveImage(g.name, g.alt))}
+              images={product.images}
             />
 
             <div className="relative lg:pl-6">

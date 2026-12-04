@@ -1,11 +1,9 @@
 import { Ornament } from "@/components/ui/Ornament";
 import type { Metadata } from "next";
-import { ProductCard } from "@/components/shop/ProductCard";
 import { CartView } from "@/components/shop/CartView";
+import { FeaturedList } from "@/components/shop/FeaturedList";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { featuredProducts } from "@/content/products";
-import { cartCatalog } from "@/lib/catalog";
 
 export const metadata: Metadata = {
   title: "Your Cart",
@@ -16,13 +14,7 @@ export default function CartPage() {
   const suggestions = (
     <section aria-labelledby="suggested-title">
       <SectionHeading id="suggested-title" eyebrow="Popular right now" title="You might" accent="be looking for" />
-      <ul className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-        {featuredProducts.map((p) => (
-          <li key={p.slug}>
-            <ProductCard product={p} />
-          </li>
-        ))}
-      </ul>
+      <FeaturedList className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4" />
     </section>
   );
 
@@ -40,7 +32,7 @@ export default function CartPage() {
           </h1>
         </div>
         <div className="mt-10 lg:mt-12">
-          <CartView catalog={cartCatalog} suggestions={suggestions} />
+          <CartView suggestions={suggestions} />
         </div>
       </div>
     </main>

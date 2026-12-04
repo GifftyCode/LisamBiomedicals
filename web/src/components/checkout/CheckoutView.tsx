@@ -6,6 +6,7 @@ import { Loading, RequireAuth } from "@/components/account/RequireAuth";
 import { useApi } from "@/components/account/useApi";
 import { IconPayment } from "@/components/icons";
 import type { CartCatalogItem } from "@/components/shop/CartView";
+import { useCartCatalog } from "@/lib/catalog";
 import { primaryButton, secondaryButton } from "@/components/ui/button";
 import { Field, FormAlert, inputClass, selectClass, textareaClass } from "@/components/ui/form";
 import { api } from "@/lib/api";
@@ -175,9 +176,10 @@ function CheckoutForm({ user, catalog }: { user: User; catalog: CartCatalogItem[
   );
 }
 
-export function CheckoutView({ catalog }: { catalog: CartCatalogItem[] }) {
+export function CheckoutView() {
   const hydrated = useHydrated();
-  if (!hydrated) return <Loading />;
+  const { catalog, ready } = useCartCatalog();
+  if (!hydrated || !ready) return <Loading />;
   return (
     <RequireAuth intro="Sign in or create an account to check out. Your cart will be waiting.">
       {(user) => <CheckoutForm user={user} catalog={catalog} />}

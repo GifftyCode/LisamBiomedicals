@@ -1,18 +1,18 @@
 import Link from "next/link";
-import { Picture } from "@/components/ui/Picture";
+import { Photo } from "@/components/ui/Photo";
 import { categories } from "@/config/categories";
-import { formatPrice, type Product } from "@/content/products";
+import { formatPrice, productHref, type Product } from "@/content/products";
 import { AddToCartButton } from "./AddToCartButton";
 
 export function ProductCard({ product }: { product: Product }) {
   const category = categories.find((c) => c.slug === product.category);
-  const href = `/shop/product/${product.slug}/`;
+  const href = productHref(product.slug);
 
   return (
     <article className="group flex h-full flex-col rounded-[18px] bg-white p-3 ring-1 ring-line transition-all duration-500 hover:-translate-y-1 hover:shadow-[0_24px_50px_-24px_rgba(20,34,53,0.35)] hover:ring-navy-600/25">
       <Link href={href} className="relative block overflow-hidden rounded-[12px]" tabIndex={-1} aria-hidden="true">
-        <Picture
-          name={product.image}
+        <Photo
+          image={product.images[0]}
           alt=""
           sizes="(min-width: 1024px) 300px, (min-width: 640px) 45vw, 80vw"
           className="aspect-[4/3.4] w-full"

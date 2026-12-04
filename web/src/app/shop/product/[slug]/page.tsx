@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { ProductDetail } from "@/components/shop/ProductDetail";
+import { ProductView } from "@/components/shop/ProductView";
 import { getProduct, products } from "@/content/products";
 
 export const dynamicParams = false;
@@ -13,7 +13,7 @@ export async function generateMetadata({ params }: PageProps<"/shop/product/[slu
   const { slug } = await params;
   const p = getProduct(slug);
   if (!p) return {};
-  const image = `/images/${p.image}-960.webp`;
+  const image = p.images[0].src;
   return {
     title: p.name,
     description: `${p.summary} ${p.unit}.`,
@@ -24,7 +24,6 @@ export async function generateMetadata({ params }: PageProps<"/shop/product/[slu
 
 export default async function Page({ params }: PageProps<"/shop/product/[slug]">) {
   const { slug } = await params;
-  const product = getProduct(slug);
-  if (!product) notFound();
-  return <ProductDetail product={product} />;
+  if (!getProduct(slug)) notFound();
+  return <ProductView slug={slug} />;
 }

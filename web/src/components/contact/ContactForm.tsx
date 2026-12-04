@@ -3,6 +3,7 @@
 import { useSearchParams } from "next/navigation";
 import { useState } from "react";
 import { Field, FormAlert, Honeypot, inputClass, selectClass, textareaClass } from "@/components/ui/form";
+import { useCatalog } from "@/lib/catalogStore";
 import { isEmail, submitForm } from "@/lib/forms";
 
 const subjects = [
@@ -18,9 +19,10 @@ const subjects = [
 
 type Values = { name: string; email: string; phone: string; organisation: string; subject: string; message: string };
 
-export function ContactForm({ productNames }: { productNames: Record<string, string> }) {
+export function ContactForm() {
   const params = useSearchParams();
-  const product = productNames[params.get("product") ?? ""] ?? "";
+  const { products } = useCatalog();
+  const product = products.find((p) => p.slug === params.get("product"))?.name ?? "";
   const presetSubject = subjects.find((s) => s.id === params.get("subject"))?.id ?? (product ? "product" : "general");
 
   const [values, setValues] = useState<Values>({
@@ -31,6 +33,12 @@ export function ContactForm({ productNames }: { productNames: Record<string, str
     subject: presetSubject,
     message: product ? `I have a question about the ${product}.\n\n` : "",
   });
+  // A newly added product is only known once the latest catalogue arrives
+  const [seenProduct, setSeenProduct] = useState(product);
+  if (product !== seenProduct) {
+    setSeenProduct(product);
+    if (product && !values.message) setValues({ ...values, subject: "product", message: `I have a question about the ${product}.\n\n` });
+  }
   const [errors, setErrors] = useState<Partial<Record<keyof Values, string>>>({});
   const [bot, setBot] = useState("");
   const [status, setStatus] = useState<"idle" | "sending" | "sent">("idle");

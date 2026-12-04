@@ -3,6 +3,8 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { IconAuthentic, IconCart, IconPayment, IconShipping } from "@/components/icons";
+import { productHref } from "@/content/products";
+import { useCartCatalog } from "@/lib/catalog";
 import type { ResponsiveImage } from "@/lib/images";
 import { addToCart, clearCart, removeFromCart, setQuantity, useCart, useHydrated } from "@/lib/cart";
 
@@ -66,8 +68,9 @@ function Skeleton() {
   );
 }
 
-export function CartView({ catalog, suggestions }: { catalog: CartCatalogItem[]; suggestions: React.ReactNode }) {
+export function CartView({ suggestions }: { suggestions: React.ReactNode }) {
   const hydrated = useHydrated();
+  const { catalog, ready } = useCartCatalog();
   const lines = useCart();
   const [removed, setRemoved] = useState<{ slug: string; qty: number; name: string } | null>(null);
   const [confirmClear, setConfirmClear] = useState(false);
@@ -78,7 +81,7 @@ export function CartView({ catalog, suggestions }: { catalog: CartCatalogItem[];
     return () => clearTimeout(t);
   }, [removed]);
 
-  if (!hydrated) return <Skeleton />;
+  if (!hydrated || !ready) return <Skeleton />;
 
   const bySlug = new Map(catalog.map((c) => [c.slug, c]));
   // Only priced items can be bought online; anything else in storage is ignored.
@@ -156,12 +159,12 @@ export function CartView({ catalog, suggestions }: { catalog: CartCatalogItem[];
           {items.map((item) => (
             <li key={item.slug} className="grid grid-cols-[88px_1fr] gap-x-4 gap-y-4 py-6 md:grid-cols-[1fr_124px_120px_40px] md:items-center md:gap-6">
               <div className="col-span-2 flex gap-4 md:col-span-1">
-                <Link href={`/shop/product/${item.slug}/`} className="block h-[88px] w-[88px] shrink-0 overflow-hidden rounded-[14px] bg-mist-100 sm:h-[100px] sm:w-[100px]">
+                <Link href={productHref(item.slug)} className="block h-[88px] w-[88px] shrink-0 overflow-hidden rounded-[14px] bg-mist-100 sm:h-[100px] sm:w-[100px]">
                   <Thumb img={item.image} />
                 </Link>
                 <div className="min-w-0">
                   <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-navy-600">{item.category}</p>
-                  <Link href={`/shop/product/${item.slug}/`} className="mt-1 block text-[17px] leading-snug text-navy-900 transition-colors hover:text-brand">
+                  <Link href={productHref(item.slug)} className="mt-1 block text-[17px] leading-snug text-navy-900 transition-colors hover:text-brand">
                     {item.name}
                   </Link>
                   <p className="mt-1 text-[13px] text-ink-muted">

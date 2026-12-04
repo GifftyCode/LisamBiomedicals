@@ -1,0 +1,997 @@
+[
+ {
+  "slug": "sequential-embryo-culture-media-kit",
+  "name": "Sequential Embryo Culture Media Kit",
+  "category": "culture-media",
+  "unit": "Kit, 3 x 30 mL",
+  "summary": "Cleavage and blastocyst media with matching wash solution for day 1 to day 6 culture.",
+  "price": 185000,
+  "inStock": true,
+  "isNew": true,
+  "featured": true,
+  "sku": "LB-CM-101",
+  "features": [
+   "Separate cleavage and blastocyst formulations for day 1 to day 6",
+   "Matching wash medium included for gamete and embryo rinsing",
+   "Ready to use with no added protein preparation needed",
+   "Lot-specific quality documentation supplied with each kit"
+  ],
+  "specs": [
+   [
+    "Contents",
+    "3 x 30 mL"
+   ],
+   [
+    "Storage",
+    "2°C to 8°C, protected from light"
+   ],
+   [
+    "Use",
+    "Embryo culture under oil in a CO2 incubator"
+   ],
+   [
+    "Shelf life",
+    "Printed on each bottle"
+   ]
+  ],
+  "images": [
+   {
+    "src": "/images/prod-culture-media-kit-960.webp",
+    "srcSet": "/images/prod-culture-media-kit-400.webp 400w, /images/prod-culture-media-kit-640.webp 640w, /images/prod-culture-media-kit-960.webp 960w, /images/prod-culture-media-kit-1280.webp 1280w",
+    "width": 1400,
+    "height": 933,
+    "blur": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAABwAgCdASoQAAsAA4BaJZQAD4otqTq/myKta6cAAP7zUOPKkd6S7KlxpXVan151lqdPGmVG3oHg1chr4RvEHZzLNYxvVPpL99AWuZmqJeHtfvGWSn+otzTKNfrUV9z3YgGRXQY3uDIix+T4AAA=",
+    "alt": "Rack of sealed media vials with white caps"
+   },
+   {
+    "src": "/images/cat-culture-media-960.webp",
+    "srcSet": "/images/cat-culture-media-400.webp 400w, /images/cat-culture-media-640.webp 640w, /images/cat-culture-media-960.webp 960w, /images/cat-culture-media-1280.webp 1280w",
+    "width": 1400,
+    "height": 2100,
+    "blur": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAAAQBACdASoQABgAPu1kqU2ppaOiMAgBMB2JZwAARYqit5fAwSW98/GFeADKvGSGz2SMGwYCTQcgkSwGgAfKYCHdWWpbkYg5qKjtJLkVhMJXc3X+SWugt7gNfky1WrLbqKimVoA9t6N4el+Z9zWO/DqsJSB+C7xCSCzvddT5oAA=",
+    "alt": "Media bottle with a serological pipette in a laboratory"
+   },
+   {
+    "src": "/images/gal-glassware-960.webp",
+    "srcSet": "/images/gal-glassware-400.webp 400w, /images/gal-glassware-640.webp 640w, /images/gal-glassware-960.webp 960w, /images/gal-glassware-1280.webp 1280w",
+    "width": 1600,
+    "height": 1067,
+    "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAAAQAgCdASoQAAsAA4BaJZwCdAEfQEFKsMnAAP7Q20mAE6oBAx//DobEGx4f/xBip75KckajHk3BNqkAQFH7/Sq9tQ3QdrOxI1MYygAA",
+    "alt": "Clean laboratory glassware with a pipette"
+   },
+   {
+    "src": "/images/gal-well-plate-960.webp",
+    "srcSet": "/images/gal-well-plate-400.webp 400w, /images/gal-well-plate-640.webp 640w, /images/gal-well-plate-960.webp 960w, /images/gal-well-plate-1280.webp 1280w",
+    "width": 1600,
+    "height": 1067,
+    "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQAgCdASoQAAsAA4BaJYwC7AEeg9ZIBCoAAM3s0+O5LqdkBX60/J1Os7GALScH34i28QwhFr2jvtbkrUf1re+kD7OKTrRzxUI2XUD/WSR82xbtP9fgzFQssLrMYAAA",
+    "alt": "Pipette dispensing medium into a multi-well plate"
+   }
+  ]
+ },
+ {
+  "slug": "gamete-handling-medium",
+  "name": "Gamete Handling Medium with HEPES",
+  "category": "culture-media",
+  "unit": "Bottle, 100 mL",
+  "summary": "Buffered medium for oocyte retrieval, washing and handling outside the incubator.",
+  "price": 54000,
+  "inStock": true,
+  "isNew": false,
+  "featured": false,
+  "sku": "LB-CM-102",
+  "features": [
+   "HEPES buffered to hold pH outside the incubator",
+   "Suited to oocyte retrieval, washing and ICSI handling",
+   "Ready to use straight from the bottle"
+  ],
+  "specs": [
+   [
+    "Volume",
+    "100 mL"
+   ],
+   [
+    "Storage",
+    "2°C to 8°C"
+   ],
+   [
+    "Use",
+    "Handling in room air at 37°C"
+   ]
+  ],
+  "images": [
+   {
+    "src": "/images/prod-handling-medium-960.webp",
+    "srcSet": "/images/prod-handling-medium-400.webp 400w, /images/prod-handling-medium-640.webp 640w, /images/prod-handling-medium-960.webp 960w, /images/prod-handling-medium-1280.webp 1280w",
+    "width": 1400,
+    "height": 933,
+    "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADwAQCdASoQAAsAA4BaJYwCdAEXe7pzHWAA9r3owp7Hf4xFFZoFPu0KujcskMWLavLlhICFa6jOPqGiMpQwurU/YXy8o5knpNoAk67RvY3vvwAA",
+    "alt": "Pipette drawing clear medium from a glass bottle"
+   },
+   {
+    "src": "/images/cat-culture-media-960.webp",
+    "srcSet": "/images/cat-culture-media-400.webp 400w, /images/cat-culture-media-640.webp 640w, /images/cat-culture-media-960.webp 960w, /images/cat-culture-media-1280.webp 1280w",
+    "width": 1400,
+    "height": 2100,
+    "blur": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAAAQBACdASoQABgAPu1kqU2ppaOiMAgBMB2JZwAARYqit5fAwSW98/GFeADKvGSGz2SMGwYCTQcgkSwGgAfKYCHdWWpbkYg5qKjtJLkVhMJXc3X+SWugt7gNfky1WrLbqKimVoA9t6N4el+Z9zWO/DqsJSB+C7xCSCzvddT5oAA=",
+    "alt": "Media bottle with a serological pipette in a laboratory"
+   },
+   {
+    "src": "/images/gal-glassware-960.webp",
+    "srcSet": "/images/gal-glassware-400.webp 400w, /images/gal-glassware-640.webp 640w, /images/gal-glassware-960.webp 960w, /images/gal-glassware-1280.webp 1280w",
+    "width": 1600,
+    "height": 1067,
+    "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAAAQAgCdASoQAAsAA4BaJZwCdAEfQEFKsMnAAP7Q20mAE6oBAx//DobEGx4f/xBip75KckajHk3BNqkAQFH7/Sq9tQ3QdrOxI1MYygAA",
+    "alt": "Clean laboratory glassware with a pipette"
+   },
+   {
+    "src": "/images/gal-well-plate-960.webp",
+    "srcSet": "/images/gal-well-plate-400.webp 400w, /images/gal-well-plate-640.webp 640w, /images/gal-well-plate-960.webp 960w, /images/gal-well-plate-1280.webp 1280w",
+    "width": 1600,
+    "height": 1067,
+    "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQAgCdASoQAAsAA4BaJYwC7AEeg9ZIBCoAAM3s0+O5LqdkBX60/J1Os7GALScH34i28QwhFr2jvtbkrUf1re+kD7OKTrRzxUI2XUD/WSR82xbtP9fgzFQssLrMYAAA",
+    "alt": "Pipette dispensing medium into a multi-well plate"
+   }
+  ]
+ },
+ {
+  "slug": "embryo-culture-oil",
+  "name": "Embryo Culture Oil",
+  "category": "culture-media",
+  "unit": "Bottle, 100 mL",
+  "summary": "Washed, sterile light mineral oil for overlaying culture drops and limiting evaporation.",
+  "price": 38500,
+  "inStock": true,
+  "isNew": false,
+  "featured": false,
+  "sku": "LB-CM-103",
+  "features": [
+   "Washed light mineral oil for overlaying culture drops",
+   "Reduces evaporation and keeps pH and temperature stable",
+   "Sterile filtered and bottled for laboratory use"
+  ],
+  "specs": [
+   [
+    "Volume",
+    "100 mL"
+   ],
+   [
+    "Storage",
+    "Room temperature, away from light"
+   ],
+   [
+    "Use",
+    "Overlay for microdrop culture"
+   ]
+  ],
+  "images": [
+   {
+    "src": "/images/prod-culture-oil-960.webp",
+    "srcSet": "/images/prod-culture-oil-400.webp 400w, /images/prod-culture-oil-640.webp 640w, /images/prod-culture-oil-960.webp 960w",
+    "width": 980,
+    "height": 1470,
+    "blur": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAAAwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JZwDG9CKuL9oeGervslaGJnAA/rH4mpkLYD3xoeFIKylUFnM8CJ6M5YxakZFYE1T9XBlmiyG609V6kYWnJyXCuLFzNSCj3/X3zVIF8zshprV0FRkdz9iAj26U04XasIL+jcFVaxh9+8Ij6AA=",
+    "alt": "Glass bottle and beaker with a serological pipette"
+   },
+   {
+    "src": "/images/cat-culture-media-960.webp",
+    "srcSet": "/images/cat-culture-media-400.webp 400w, /images/cat-culture-media-640.webp 640w, /images/cat-culture-media-960.webp 960w, /images/cat-culture-media-1280.webp 1280w",
+    "width": 1400,
+    "height": 2100,
+    "blur": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAAAQBACdASoQABgAPu1kqU2ppaOiMAgBMB2JZwAARYqit5fAwSW98/GFeADKvGSGz2SMGwYCTQcgkSwGgAfKYCHdWWpbkYg5qKjtJLkVhMJXc3X+SWugt7gNfky1WrLbqKimVoA9t6N4el+Z9zWO/DqsJSB+C7xCSCzvddT5oAA=",
+    "alt": "Media bottle with a serological pipette in a laboratory"
+   },
+   {
+    "src": "/images/gal-glassware-960.webp",
+    "srcSet": "/images/gal-glassware-400.webp 400w, /images/gal-glassware-640.webp 640w, /images/gal-glassware-960.webp 960w, /images/gal-glassware-1280.webp 1280w",
+    "width": 1600,
+    "height": 1067,
+    "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAAAQAgCdASoQAAsAA4BaJZwCdAEfQEFKsMnAAP7Q20mAE6oBAx//DobEGx4f/xBip75KckajHk3BNqkAQFH7/Sq9tQ3QdrOxI1MYygAA",
+    "alt": "Clean laboratory glassware with a pipette"
+   },
+   {
+    "src": "/images/gal-well-plate-960.webp",
+    "srcSet": "/images/gal-well-plate-400.webp 400w, /images/gal-well-plate-640.webp 640w, /images/gal-well-plate-960.webp 960w, /images/gal-well-plate-1280.webp 1280w",
+    "width": 1600,
+    "height": 1067,
+    "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQAgCdASoQAAsAA4BaJYwC7AEeg9ZIBCoAAM3s0+O5LqdkBX60/J1Os7GALScH34i28QwhFr2jvtbkrUf1re+kD7OKTrRzxUI2XUD/WSR82xbtP9fgzFQssLrMYAAA",
+    "alt": "Pipette dispensing medium into a multi-well plate"
+   }
+  ]
+ },
+ {
+  "slug": "center-well-culture-dish",
+  "name": "Center-Well IVF Culture Dish",
+  "category": "consumables",
+  "unit": "Pack of 20",
+  "summary": "Sterile organ-style dishes with a central well for insemination and embryo culture.",
+  "price": 27000,
+  "inStock": true,
+  "isNew": false,
+  "featured": false,
+  "sku": "LB-CS-201",
+  "features": [
+   "Central well with outer moat for humidity and handling",
+   "Clear optics for inspection under the stereo microscope",
+   "Individually wrapped and sterile"
+  ],
+  "specs": [
+   [
+    "Pack size",
+    "20 dishes"
+   ],
+   [
+    "Material",
+    "Optically clear polystyrene"
+   ],
+   [
+    "Sterility",
+    "Sterile, single use"
+   ]
+  ],
+  "images": [
+   {
+    "src": "/images/prod-culture-dish-960.webp",
+    "srcSet": "/images/prod-culture-dish-400.webp 400w, /images/prod-culture-dish-640.webp 640w, /images/prod-culture-dish-960.webp 960w, /images/prod-culture-dish-1280.webp 1280w",
+    "width": 1400,
+    "height": 931,
+    "blur": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADwAQCdASoQAAsAA4BaJQBOgCF57NjLGgAA/u/LFT0vZD0dTz6caQ9UIuB8uIhshUy1u6w6w4xzQAAA",
+    "alt": "Clear culture dish and glass tubes on a white bench"
+   },
+   {
+    "src": "/images/cat-consumables-960.webp",
+    "srcSet": "/images/cat-consumables-400.webp 400w, /images/cat-consumables-640.webp 640w, /images/cat-consumables-960.webp 960w, /images/cat-consumables-1280.webp 1280w",
+    "width": 1400,
+    "height": 931,
+    "blur": "data:image/webp;base64,UklGRi4AAABXRUJQVlA4ICIAAABQAQCdASoQAAsAA4BaJTEkgDkwAP7wrAipBCG1aLazgNwA",
+    "alt": "Clear culture dish and glass pipettes on a white bench"
+   },
+   {
+    "src": "/images/gal-gloved-rack-960.webp",
+    "srcSet": "/images/gal-gloved-rack-400.webp 400w, /images/gal-gloved-rack-640.webp 640w, /images/gal-gloved-rack-960.webp 960w, /images/gal-gloved-rack-1280.webp 1280w",
+    "width": 1600,
+    "height": 1200,
+    "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQAgCdASoQAAwAA4BaJbACw7DjYuP9cX4AAM4dixQdlumq+fq4Pp38R9fa2ZSh6a2ecWAqSWse8buHt/3ZpJiX/+V3GIRFx5YshbKAhbQCxKL4l2h0KAAA",
+    "alt": "Gloved hands preparing tubes in a rack"
+   },
+   {
+    "src": "/images/gal-dish-in-hand-960.webp",
+    "srcSet": "/images/gal-dish-in-hand-400.webp 400w, /images/gal-dish-in-hand-640.webp 640w, /images/gal-dish-in-hand-960.webp 960w, /images/gal-dish-in-hand-1280.webp 1280w, /images/gal-dish-in-hand-1920.webp 1920w",
+    "width": 1920,
+    "height": 1280,
+    "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAAAQAgCdASoQAAsAA4BaJQBOgMXcqB6hT2zIAP7mA3Dzqy0Gc8EAOxd4E9PeHzock+J0FbZAtoRukTqJNqzwrGKiFj4NZWbTfK0qm+jYfbYunPZAmrpIP+lmojnbx4qGDyq6gAAA",
+    "alt": "Gloved hands holding a culture dish"
+   }
+  ]
+ },
+ {
+  "slug": "oocyte-retrieval-needles",
+  "name": "Oocyte Retrieval Needles",
+  "category": "consumables",
+  "unit": "Box of 10",
+  "summary": "Single and double lumen aspiration needles with an echogenic tip for clear ultrasound guidance.",
+  "price": 96000,
+  "inStock": true,
+  "isNew": false,
+  "featured": false,
+  "sku": "LB-CS-202",
+  "features": [
+   "Echogenic tip for clear placement under ultrasound",
+   "Single and double lumen options available",
+   "Smooth bevel for gentle follicle entry"
+  ],
+  "specs": [
+   [
+    "Pack size",
+    "10 needles"
+   ],
+   [
+    "Gauge",
+    "16G or 17G on request"
+   ],
+   [
+    "Sterility",
+    "Sterile, single use"
+   ]
+  ],
+  "images": [
+   {
+    "src": "/images/prod-opu-needles-960.webp",
+    "srcSet": "/images/prod-opu-needles-400.webp 400w, /images/prod-opu-needles-640.webp 640w, /images/prod-opu-needles-960.webp 960w, /images/prod-opu-needles-1280.webp 1280w",
+    "width": 1400,
+    "height": 1938,
+    "blur": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAAAwBACdASoQABYAPu1iqU2ppaOiMAgBMB2JZgCsAB9quAWSxp0U1c9OhAAA/t2JpPWJiZ+eTaxn2ZJXE4oJx3MG+GZApphLvPwprTsnHjiVun6gG9qNGqbd8K51Kinfw0guMHoI6j8tfTr6SL2gAWtB93gxyI4mcoEnEHwdn0nBs+TWKUPT+/AiJHLmW8AA",
+    "alt": "Gloved hands working with tubes in a laboratory rack"
+   },
+   {
+    "src": "/images/cat-consumables-960.webp",
+    "srcSet": "/images/cat-consumables-400.webp 400w, /images/cat-consumables-640.webp 640w, /images/cat-consumables-960.webp 960w, /images/cat-consumables-1280.webp 1280w",
+    "width": 1400,
+    "height": 931,
+    "blur": "data:image/webp;base64,UklGRi4AAABXRUJQVlA4ICIAAABQAQCdASoQAAsAA4BaJTEkgDkwAP7wrAipBCG1aLazgNwA",
+    "alt": "Clear culture dish and glass pipettes on a white bench"
+   },
+   {
+    "src": "/images/gal-gloved-rack-960.webp",
+    "srcSet": "/images/gal-gloved-rack-400.webp 400w, /images/gal-gloved-rack-640.webp 640w, /images/gal-gloved-rack-960.webp 960w, /images/gal-gloved-rack-1280.webp 1280w",
+    "width": 1600,
+    "height": 1200,
+    "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQAgCdASoQAAwAA4BaJbACw7DjYuP9cX4AAM4dixQdlumq+fq4Pp38R9fa2ZSh6a2ecWAqSWse8buHt/3ZpJiX/+V3GIRFx5YshbKAhbQCxKL4l2h0KAAA",
+    "alt": "Gloved hands preparing tubes in a rack"
+   },
+   {
+    "src": "/images/gal-dish-in-hand-960.webp",
+    "srcSet": "/images/gal-dish-in-hand-400.webp 400w, /images/gal-dish-in-hand-640.webp 640w, /images/gal-dish-in-hand-960.webp 960w, /images/gal-dish-in-hand-1280.webp 1280w, /images/gal-dish-in-hand-1920.webp 1920w",
+    "width": 1920,
+    "height": 1280,
+    "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAAAQAgCdASoQAAsAA4BaJQBOgMXcqB6hT2zIAP7mA3Dzqy0Gc8EAOxd4E9PeHzock+J0FbZAtoRukTqJNqzwrGKiFj4NZWbTfK0qm+jYfbYunPZAmrpIP+lmojnbx4qGDyq6gAAA",
+    "alt": "Gloved hands holding a culture dish"
+   }
+  ]
+ },
+ {
+  "slug": "embryo-transfer-catheter",
+  "name": "Embryo Transfer Catheter",
+  "category": "consumables",
+  "unit": "Box of 10",
+  "summary": "Soft, flexible catheters with a smooth rounded tip for gentle, accurate transfers.",
+  "price": 74000,
+  "inStock": false,
+  "isNew": false,
+  "featured": false,
+  "sku": "LB-CS-203",
+  "features": [
+   "Soft, flexible outer sheath for atraumatic placement",
+   "Rounded tip and graduated markings for accurate depth",
+   "Low dead volume for precise loading"
+  ],
+  "specs": [
+   [
+    "Pack size",
+    "10 catheters"
+   ],
+   [
+    "Length",
+    "Standard and long options"
+   ],
+   [
+    "Sterility",
+    "Sterile, single use"
+   ]
+  ],
+  "images": [
+   {
+    "src": "/images/prod-transfer-catheter-960.webp",
+    "srcSet": "/images/prod-transfer-catheter-400.webp 400w, /images/prod-transfer-catheter-640.webp 640w, /images/prod-transfer-catheter-960.webp 960w, /images/prod-transfer-catheter-1280.webp 1280w",
+    "width": 1400,
+    "height": 2100,
+    "blur": "data:image/webp;base64,UklGRrYAAABXRUJQVlA4IKoAAAAwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JZQAD5IHLrl+bIe1BoIECaxAA/tIW1X7RhpM5ytxglKgIm8u8ay0za/izNiEacVyPQjFPyOSvhVHzo8WVvmQAb44nu/EvKdgo+y2koNAdXiiyvWE2v+5hXtYVzVvCHKAfz1Fun2in0rDxLrlRez6S1iUV4MsiL+ybb63m7q9imLeP56Jiah8p+E/pm+sA2QAAAA==",
+    "alt": "Row of pipette tips above sample tubes"
+   },
+   {
+    "src": "/images/cat-consumables-960.webp",
+    "srcSet": "/images/cat-consumables-400.webp 400w, /images/cat-consumables-640.webp 640w, /images/cat-consumables-960.webp 960w, /images/cat-consumables-1280.webp 1280w",
+    "width": 1400,
+    "height": 931,
+    "blur": "data:image/webp;base64,UklGRi4AAABXRUJQVlA4ICIAAABQAQCdASoQAAsAA4BaJTEkgDkwAP7wrAipBCG1aLazgNwA",
+    "alt": "Clear culture dish and glass pipettes on a white bench"
+   },
+   {
+    "src": "/images/gal-gloved-rack-960.webp",
+    "srcSet": "/images/gal-gloved-rack-400.webp 400w, /images/gal-gloved-rack-640.webp 640w, /images/gal-gloved-rack-960.webp 960w, /images/gal-gloved-rack-1280.webp 1280w",
+    "width": 1600,
+    "height": 1200,
+    "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQAgCdASoQAAwAA4BaJbACw7DjYuP9cX4AAM4dixQdlumq+fq4Pp38R9fa2ZSh6a2ecWAqSWse8buHt/3ZpJiX/+V3GIRFx5YshbKAhbQCxKL4l2h0KAAA",
+    "alt": "Gloved hands preparing tubes in a rack"
+   },
+   {
+    "src": "/images/gal-dish-in-hand-960.webp",
+    "srcSet": "/images/gal-dish-in-hand-400.webp 400w, /images/gal-dish-in-hand-640.webp 640w, /images/gal-dish-in-hand-960.webp 960w, /images/gal-dish-in-hand-1280.webp 1280w, /images/gal-dish-in-hand-1920.webp 1920w",
+    "width": 1920,
+    "height": 1280,
+    "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAAAQAgCdASoQAAsAA4BaJQBOgMXcqB6hT2zIAP7mA3Dzqy0Gc8EAOxd4E9PeHzock+J0FbZAtoRukTqJNqzwrGKiFj4NZWbTfK0qm+jYfbYunPZAmrpIP+lmojnbx4qGDyq6gAAA",
+    "alt": "Gloved hands holding a culture dish"
+   }
+  ]
+ },
+ {
+  "slug": "stereo-microscope-heated-stage",
+  "name": "Stereo Microscope with Heated Stage",
+  "category": "equipment",
+  "unit": "Complete unit",
+  "summary": "Zoom stereo microscope with a warm stage held at 37°C for oocyte retrieval and handling.",
+  "price": null,
+  "inStock": true,
+  "isNew": true,
+  "featured": true,
+  "sku": "LB-EQ-301",
+  "features": [
+   "Smooth zoom optics for oocyte search and handling",
+   "Integrated heated stage held at 37°C",
+   "LED illumination with brightfield and darkfield options",
+   "Installation and user training included"
+  ],
+  "specs": [
+   [
+    "Configuration",
+    "Microscope with heated stage"
+   ],
+   [
+    "Stage temperature",
+    "Adjustable, held at 37°C"
+   ],
+   [
+    "Power",
+    "220 to 240 V"
+   ],
+   [
+    "Warranty",
+    "Confirmed with each quotation"
+   ]
+  ],
+  "images": [
+   {
+    "src": "/images/prod-stereo-microscope-960.webp",
+    "srcSet": "/images/prod-stereo-microscope-400.webp 400w, /images/prod-stereo-microscope-640.webp 640w, /images/prod-stereo-microscope-960.webp 960w, /images/prod-stereo-microscope-1280.webp 1280w",
+    "width": 1400,
+    "height": 933,
+    "blur": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAABQAgCdASoQAAsAA4BaJYgC7AYt9VblwTQNDyAAzKMoeo9LdLrbmpbiRN6Y7n7/zKPXTvaLm3umYoYN2G/x1DtY8zyhy9Kh0LOafCX4OUqWNjfRwfmDTrJu2vGYj7bK/b6E9GMuRunNQPlwAAA=",
+    "alt": "Row of laboratory stereo microscopes on a bench"
+   },
+   {
+    "src": "/images/cat-equipment-960.webp",
+    "srcSet": "/images/cat-equipment-400.webp 400w, /images/cat-equipment-640.webp 640w, /images/cat-equipment-960.webp 960w, /images/cat-equipment-1280.webp 1280w",
+    "width": 1400,
+    "height": 933,
+    "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAADwAQCdASoQAAsAA4BaJbACdAEZnlbaXQAA/viMqPSDu+s2K+vDTmrenWRhDR6QYwAtkf5TzdE1Sy5/c47FhApmDujYMSG4jMMIYOlgBBx3qVyzb9gbV1OL45kr6TIAAAA=",
+    "alt": "Modern laboratory instrument under cool blue light"
+   },
+   {
+    "src": "/images/gal-lab-benches-960.webp",
+    "srcSet": "/images/gal-lab-benches-400.webp 400w, /images/gal-lab-benches-640.webp 640w, /images/gal-lab-benches-960.webp 960w, /images/gal-lab-benches-1280.webp 1280w",
+    "width": 1600,
+    "height": 1067,
+    "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADQAQCdASoQAAsAA4BaJZQAAuaxZZy2eAD+7YEE48KGl2tI71VxKqndC8rpen2Eeu+YAOyPPb/R3oFayXNN38DCgYSq/GU5rk+rWKGjJMosbHvFwAA=",
+    "alt": "Laboratory benches fitted with instruments and microscopes"
+   },
+   {
+    "src": "/images/gal-microscope-stage-960.webp",
+    "srcSet": "/images/gal-microscope-stage-400.webp 400w, /images/gal-microscope-stage-640.webp 640w, /images/gal-microscope-stage-960.webp 960w, /images/gal-microscope-stage-1280.webp 1280w",
+    "width": 1600,
+    "height": 2400,
+    "blur": "data:image/webp;base64,UklGRtwAAABXRUJQVlA4INAAAABwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JYwDKAYvWxtUvdAR6O8Wp7GOrkAD+4Vbiu4fNjjPPK/2S9Y0Wg6A/Cizpm/mYiD/ZPlslTDqL3hosUBMR6yUibfmBy4D3RR0qv77OQsYhv/jS+Y8hKrkCDra990DxYbcYZ+Et6ZXVriOqnvSPgZHkqH6C9/9dRhTftH9hxouvS8guwu+qNyDuO1HdPzS2jq9v/s3Grey7kha3MslxBvIED60aPGVXDR2juDMuNRb/L5N/Fbh1lwAA",
+    "alt": "Microscope objectives above the stage"
+   }
+  ]
+ },
+ {
+  "slug": "ivf-laminar-flow-workstation",
+  "name": "IVF Laminar Flow Workstation",
+  "category": "equipment",
+  "unit": "Complete unit",
+  "summary": "Clean air workstation with integrated heated surface and space for a stereo microscope.",
+  "price": null,
+  "inStock": true,
+  "isNew": false,
+  "featured": false,
+  "sku": "LB-EQ-302",
+  "features": [
+   "Vertical laminar airflow over a clean working area",
+   "Heated work surface with space for a stereo microscope",
+   "Quiet operation for long sessions at the bench",
+   "Delivered, installed and validated by our engineers"
+  ],
+  "specs": [
+   [
+    "Configuration",
+    "Workstation with heated surface"
+   ],
+   [
+    "Airflow",
+    "Vertical laminar, filtered"
+   ],
+   [
+    "Power",
+    "220 to 240 V"
+   ],
+   [
+    "Warranty",
+    "Confirmed with each quotation"
+   ]
+  ],
+  "images": [
+   {
+    "src": "/images/prod-workstation-960.webp",
+    "srcSet": "/images/prod-workstation-400.webp 400w, /images/prod-workstation-640.webp 640w, /images/prod-workstation-960.webp 960w, /images/prod-workstation-1280.webp 1280w",
+    "width": 1400,
+    "height": 2100,
+    "blur": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAAAQBACdASoQABgAPu1iqU2ppaQiMAgBMB2JZwARQAIHQmuoSEONTrTqUAD+7qFgLjrkC/VpV5ggGKMSSr2TSuFOMippHZmM7TgQvEOH3ErRGpZ8gN6XFWldsmKviI42v4ggMacQly60Hd6bx7YRsCkTw+dzLvJN6IE3zxKFMUZz6kFbxQGSW6enBi4G8BwA",
+    "alt": "Bright laboratory with shelving and glassware"
+   },
+   {
+    "src": "/images/cat-equipment-960.webp",
+    "srcSet": "/images/cat-equipment-400.webp 400w, /images/cat-equipment-640.webp 640w, /images/cat-equipment-960.webp 960w, /images/cat-equipment-1280.webp 1280w",
+    "width": 1400,
+    "height": 933,
+    "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAADwAQCdASoQAAsAA4BaJbACdAEZnlbaXQAA/viMqPSDu+s2K+vDTmrenWRhDR6QYwAtkf5TzdE1Sy5/c47FhApmDujYMSG4jMMIYOlgBBx3qVyzb9gbV1OL45kr6TIAAAA=",
+    "alt": "Modern laboratory instrument under cool blue light"
+   },
+   {
+    "src": "/images/gal-lab-benches-960.webp",
+    "srcSet": "/images/gal-lab-benches-400.webp 400w, /images/gal-lab-benches-640.webp 640w, /images/gal-lab-benches-960.webp 960w, /images/gal-lab-benches-1280.webp 1280w",
+    "width": 1600,
+    "height": 1067,
+    "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADQAQCdASoQAAsAA4BaJZQAAuaxZZy2eAD+7YEE48KGl2tI71VxKqndC8rpen2Eeu+YAOyPPb/R3oFayXNN38DCgYSq/GU5rk+rWKGjJMosbHvFwAA=",
+    "alt": "Laboratory benches fitted with instruments and microscopes"
+   },
+   {
+    "src": "/images/gal-microscope-stage-960.webp",
+    "srcSet": "/images/gal-microscope-stage-400.webp 400w, /images/gal-microscope-stage-640.webp 640w, /images/gal-microscope-stage-960.webp 960w, /images/gal-microscope-stage-1280.webp 1280w",
+    "width": 1600,
+    "height": 2400,
+    "blur": "data:image/webp;base64,UklGRtwAAABXRUJQVlA4INAAAABwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JYwDKAYvWxtUvdAR6O8Wp7GOrkAD+4Vbiu4fNjjPPK/2S9Y0Wg6A/Cizpm/mYiD/ZPlslTDqL3hosUBMR6yUibfmBy4D3RR0qv77OQsYhv/jS+Y8hKrkCDra990DxYbcYZ+Et6ZXVriOqnvSPgZHkqH6C9/9dRhTftH9hxouvS8guwu+qNyDuO1HdPzS2jq9v/s3Grey7kha3MslxBvIED60aPGVXDR2juDMuNRb/L5N/Fbh1lwAA",
+    "alt": "Microscope objectives above the stage"
+   }
+  ]
+ },
+ {
+  "slug": "icsi-injection-micropipettes",
+  "name": "ICSI Injection Micropipettes",
+  "category": "micromanipulation",
+  "unit": "Box of 10",
+  "summary": "Bevelled, spiked glass pipettes with consistent inner diameter for smooth injection.",
+  "price": 68000,
+  "inStock": true,
+  "isNew": true,
+  "featured": true,
+  "sku": "LB-MM-401",
+  "features": [
+   "Bevelled and spiked tip for clean oolemma penetration",
+   "Consistent inner diameter from pipette to pipette",
+   "Angled for common micromanipulator setups"
+  ],
+  "specs": [
+   [
+    "Pack size",
+    "10 pipettes"
+   ],
+   [
+    "Angle",
+    "30 or 35 degrees"
+   ],
+   [
+    "Sterility",
+    "Sterile, single use"
+   ]
+  ],
+  "images": [
+   {
+    "src": "/images/prod-icsi-pipettes-960.webp",
+    "srcSet": "/images/prod-icsi-pipettes-400.webp 400w, /images/prod-icsi-pipettes-640.webp 640w, /images/prod-icsi-pipettes-960.webp 960w, /images/prod-icsi-pipettes-1280.webp 1280w",
+    "width": 1400,
+    "height": 2100,
+    "blur": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAADQAwCdASoQABgAPu1iqU2ppaOiMAgBMB2JYwAAW+8zdqFPofoIFgAA/olW5bjvXKj0eusweaouooWI2JlXLXGtWjP1lm0l47EeV78JP9ix8JGsnYZFPyykfLK2Jg7fsaAiPCJheE2/AAAA",
+    "alt": "Fine glass pipette tip releasing a single drop"
+   },
+   {
+    "src": "/images/cat-micromanipulation-960.webp",
+    "srcSet": "/images/cat-micromanipulation-400.webp 400w, /images/cat-micromanipulation-640.webp 640w, /images/cat-micromanipulation-960.webp 960w, /images/cat-micromanipulation-1280.webp 1280w",
+    "width": 1400,
+    "height": 2099,
+    "blur": "data:image/webp;base64,UklGRs4AAABXRUJQVlA4IMIAAADwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JYgCdMoAvQTO4xR8sWXjXZEJ/1ljndYgA/shtX1FS76TFl0Yd7NnCnH836GZx4mU9tJe02E2pjXWcVOpA0sXc010PY+RXAndRXQzgTmMvgmB/79zOAwSp/g5R2CRv7O5dwKdEsvMMDUznfLwVxrVQscj3IN0n1DlevZk8sdvwDjokefc/JxlkMHJuT0/+O0mCHnnWo37zuilwthk2lmRgo70EaK4xYXAAAA==",
+    "alt": "Gloved hand placing a dish on a microscope stage"
+   },
+   {
+    "src": "/images/gal-microscope-lens-960.webp",
+    "srcSet": "/images/gal-microscope-lens-400.webp 400w, /images/gal-microscope-lens-640.webp 640w, /images/gal-microscope-lens-960.webp 960w, /images/gal-microscope-lens-1280.webp 1280w",
+    "width": 1600,
+    "height": 1067,
+    "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAAAQAgCdASoQAAsAA4BaJZwAD5CRdh478IboAP7f95yaG9PtcaBvtZRqm361KHvDw2K9Lx+kWoMwT1WKennPzT65+Rma80awjyNfPlbEgAExPi1+nnZjxh6nLF220WMbY7LShAAA",
+    "alt": "Close view of microscope objective lenses"
+   },
+   {
+    "src": "/images/gal-microscope-stage-960.webp",
+    "srcSet": "/images/gal-microscope-stage-400.webp 400w, /images/gal-microscope-stage-640.webp 640w, /images/gal-microscope-stage-960.webp 960w, /images/gal-microscope-stage-1280.webp 1280w",
+    "width": 1600,
+    "height": 2400,
+    "blur": "data:image/webp;base64,UklGRtwAAABXRUJQVlA4INAAAABwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JYwDKAYvWxtUvdAR6O8Wp7GOrkAD+4Vbiu4fNjjPPK/2S9Y0Wg6A/Cizpm/mYiD/ZPlslTDqL3hosUBMR6yUibfmBy4D3RR0qv77OQsYhv/jS+Y8hKrkCDra990DxYbcYZ+Et6ZXVriOqnvSPgZHkqH6C9/9dRhTftH9hxouvS8guwu+qNyDuO1HdPzS2jq9v/s3Grey7kha3MslxBvIED60aPGVXDR2juDMuNRb/L5N/Fbh1lwAA",
+    "alt": "Microscope objectives above the stage"
+   }
+  ]
+ },
+ {
+  "slug": "holding-micropipettes",
+  "name": "Holding Micropipettes",
+  "category": "micromanipulation",
+  "unit": "Box of 10",
+  "summary": "Fire-polished holding pipettes that keep the oocyte steady without damage during ICSI.",
+  "price": 62000,
+  "inStock": true,
+  "isNew": false,
+  "featured": false,
+  "sku": "LB-MM-402",
+  "features": [
+   "Fire-polished opening that holds the oocyte without damage",
+   "Matched to our injection pipettes for stable ICSI",
+   "Angled for common micromanipulator setups"
+  ],
+  "specs": [
+   [
+    "Pack size",
+    "10 pipettes"
+   ],
+   [
+    "Angle",
+    "30 or 35 degrees"
+   ],
+   [
+    "Sterility",
+    "Sterile, single use"
+   ]
+  ],
+  "images": [
+   {
+    "src": "/images/prod-holding-pipettes-960.webp",
+    "srcSet": "/images/prod-holding-pipettes-400.webp 400w, /images/prod-holding-pipettes-640.webp 640w, /images/prod-holding-pipettes-960.webp 960w, /images/prod-holding-pipettes-1280.webp 1280w",
+    "width": 1400,
+    "height": 933,
+    "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAABwAgCdASoQAAsAA4BaJYgCdAYt929a/11O44AAAP5Otx1YCsCCvCmzddkyiBCeOcYkUUMTFd5S5w9VEd3giFwGs8nrO7pKqqZxatFlYDf61JSl+JDOfncF5aETi2JqlN3gAA==",
+    "alt": "Gloved hands using a pipette at a laboratory bench"
+   },
+   {
+    "src": "/images/cat-micromanipulation-960.webp",
+    "srcSet": "/images/cat-micromanipulation-400.webp 400w, /images/cat-micromanipulation-640.webp 640w, /images/cat-micromanipulation-960.webp 960w, /images/cat-micromanipulation-1280.webp 1280w",
+    "width": 1400,
+    "height": 2099,
+    "blur": "data:image/webp;base64,UklGRs4AAABXRUJQVlA4IMIAAADwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JYgCdMoAvQTO4xR8sWXjXZEJ/1ljndYgA/shtX1FS76TFl0Yd7NnCnH836GZx4mU9tJe02E2pjXWcVOpA0sXc010PY+RXAndRXQzgTmMvgmB/79zOAwSp/g5R2CRv7O5dwKdEsvMMDUznfLwVxrVQscj3IN0n1DlevZk8sdvwDjokefc/JxlkMHJuT0/+O0mCHnnWo37zuilwthk2lmRgo70EaK4xYXAAAA==",
+    "alt": "Gloved hand placing a dish on a microscope stage"
+   },
+   {
+    "src": "/images/gal-microscope-lens-960.webp",
+    "srcSet": "/images/gal-microscope-lens-400.webp 400w, /images/gal-microscope-lens-640.webp 640w, /images/gal-microscope-lens-960.webp 960w, /images/gal-microscope-lens-1280.webp 1280w",
+    "width": 1600,
+    "height": 1067,
+    "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAAAQAgCdASoQAAsAA4BaJZwAD5CRdh478IboAP7f95yaG9PtcaBvtZRqm361KHvDw2K9Lx+kWoMwT1WKennPzT65+Rma80awjyNfPlbEgAExPi1+nnZjxh6nLF220WMbY7LShAAA",
+    "alt": "Close view of microscope objective lenses"
+   },
+   {
+    "src": "/images/gal-microscope-stage-960.webp",
+    "srcSet": "/images/gal-microscope-stage-400.webp 400w, /images/gal-microscope-stage-640.webp 640w, /images/gal-microscope-stage-960.webp 960w, /images/gal-microscope-stage-1280.webp 1280w",
+    "width": 1600,
+    "height": 2400,
+    "blur": "data:image/webp;base64,UklGRtwAAABXRUJQVlA4INAAAABwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JYwDKAYvWxtUvdAR6O8Wp7GOrkAD+4Vbiu4fNjjPPK/2S9Y0Wg6A/Cizpm/mYiD/ZPlslTDqL3hosUBMR6yUibfmBy4D3RR0qv77OQsYhv/jS+Y8hKrkCDra990DxYbcYZ+Et6ZXVriOqnvSPgZHkqH6C9/9dRhTftH9hxouvS8guwu+qNyDuO1HdPzS2jq9v/s3Grey7kha3MslxBvIED60aPGVXDR2juDMuNRb/L5N/Fbh1lwAA",
+    "alt": "Microscope objectives above the stage"
+   }
+  ]
+ },
+ {
+  "slug": "inverted-icsi-microscope-system",
+  "name": "Inverted ICSI Microscope System",
+  "category": "micromanipulation",
+  "unit": "Complete system",
+  "summary": "Inverted microscope with micromanipulators and heated stage, configured for ICSI.",
+  "price": null,
+  "inStock": false,
+  "isNew": false,
+  "featured": false,
+  "sku": "LB-MM-403",
+  "features": [
+   "Inverted microscope with Hoffman style contrast for ICSI",
+   "Paired micromanipulators and injectors",
+   "Heated stage and anti-vibration setup",
+   "Installation, calibration and training included"
+  ],
+  "specs": [
+   [
+    "Configuration",
+    "Microscope, manipulators and injectors"
+   ],
+   [
+    "Stage",
+    "Heated, 37°C"
+   ],
+   [
+    "Power",
+    "220 to 240 V"
+   ],
+   [
+    "Warranty",
+    "Confirmed with each quotation"
+   ]
+  ],
+  "images": [
+   {
+    "src": "/images/prod-icsi-microscope-960.webp",
+    "srcSet": "/images/prod-icsi-microscope-400.webp 400w, /images/prod-icsi-microscope-640.webp 640w, /images/prod-icsi-microscope-960.webp 960w, /images/prod-icsi-microscope-1280.webp 1280w",
+    "width": 1400,
+    "height": 933,
+    "blur": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAAAwAgCdASoQAAsAA4BaJQBOgMWHlEftDjFIAAD70GYWGKyEut/L9sXyBJsx11epZ2B+K1sAfFGeu3qAhg9f89gVx9bjwmpC13Kn7aezWsqM1IPGx4Xlr4oBgmGR0QTGcfLOxgHmh7mgKMIAAAA=",
+    "alt": "Close view of a microscope objective lens"
+   },
+   {
+    "src": "/images/cat-micromanipulation-960.webp",
+    "srcSet": "/images/cat-micromanipulation-400.webp 400w, /images/cat-micromanipulation-640.webp 640w, /images/cat-micromanipulation-960.webp 960w, /images/cat-micromanipulation-1280.webp 1280w",
+    "width": 1400,
+    "height": 2099,
+    "blur": "data:image/webp;base64,UklGRs4AAABXRUJQVlA4IMIAAADwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JYgCdMoAvQTO4xR8sWXjXZEJ/1ljndYgA/shtX1FS76TFl0Yd7NnCnH836GZx4mU9tJe02E2pjXWcVOpA0sXc010PY+RXAndRXQzgTmMvgmB/79zOAwSp/g5R2CRv7O5dwKdEsvMMDUznfLwVxrVQscj3IN0n1DlevZk8sdvwDjokefc/JxlkMHJuT0/+O0mCHnnWo37zuilwthk2lmRgo70EaK4xYXAAAA==",
+    "alt": "Gloved hand placing a dish on a microscope stage"
+   },
+   {
+    "src": "/images/gal-microscope-lens-960.webp",
+    "srcSet": "/images/gal-microscope-lens-400.webp 400w, /images/gal-microscope-lens-640.webp 640w, /images/gal-microscope-lens-960.webp 960w, /images/gal-microscope-lens-1280.webp 1280w",
+    "width": 1600,
+    "height": 1067,
+    "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAAAQAgCdASoQAAsAA4BaJZwAD5CRdh478IboAP7f95yaG9PtcaBvtZRqm361KHvDw2K9Lx+kWoMwT1WKennPzT65+Rma80awjyNfPlbEgAExPi1+nnZjxh6nLF220WMbY7LShAAA",
+    "alt": "Close view of microscope objective lenses"
+   },
+   {
+    "src": "/images/gal-microscope-stage-960.webp",
+    "srcSet": "/images/gal-microscope-stage-400.webp 400w, /images/gal-microscope-stage-640.webp 640w, /images/gal-microscope-stage-960.webp 960w, /images/gal-microscope-stage-1280.webp 1280w",
+    "width": 1600,
+    "height": 2400,
+    "blur": "data:image/webp;base64,UklGRtwAAABXRUJQVlA4INAAAABwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JYwDKAYvWxtUvdAR6O8Wp7GOrkAD+4Vbiu4fNjjPPK/2S9Y0Wg6A/Cizpm/mYiD/ZPlslTDqL3hosUBMR6yUibfmBy4D3RR0qv77OQsYhv/jS+Y8hKrkCDra990DxYbcYZ+Et6ZXVriOqnvSPgZHkqH6C9/9dRhTftH9hxouvS8guwu+qNyDuO1HdPzS2jq9v/s3Grey7kha3MslxBvIED60aPGVXDR2juDMuNRb/L5N/Fbh1lwAA",
+    "alt": "Microscope objectives above the stage"
+   }
+  ]
+ },
+ {
+  "slug": "vitrification-kit",
+  "name": "Oocyte and Embryo Vitrification Kit",
+  "category": "cryopreservation",
+  "unit": "Kit, 4 vials",
+  "summary": "Equilibration and vitrification solutions for fast, reliable cryopreservation.",
+  "price": 142000,
+  "inStock": true,
+  "isNew": true,
+  "featured": true,
+  "sku": "LB-CR-501",
+  "features": [
+   "Equilibration and vitrification solutions in one kit",
+   "Suited to oocytes and embryos at all stages",
+   "Clear step timings printed on the protocol card"
+  ],
+  "specs": [
+   [
+    "Contents",
+    "4 vials"
+   ],
+   [
+    "Storage",
+    "2°C to 8°C"
+   ],
+   [
+    "Use",
+    "With open or closed cryo devices"
+   ]
+  ],
+  "images": [
+   {
+    "src": "/images/prod-vitrification-kit-960.webp",
+    "srcSet": "/images/prod-vitrification-kit-400.webp 400w, /images/prod-vitrification-kit-640.webp 640w, /images/prod-vitrification-kit-960.webp 960w, /images/prod-vitrification-kit-1280.webp 1280w",
+    "width": 1400,
+    "height": 933,
+    "blur": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAAAQAgCdASoQAAsAA4BaJZQAD4rsAWkmM8bAAP7w1NgC61U+j1zcdv/pZQlUByhH1hX/9FQ9Ak8Jclqh+xu5RXoiWRrq3Y0dSpmOkx++dGp9kzTrbIOe2Rvt8ZDUO1gbolIWP1+si2IAAA==",
+    "alt": "Dropper adding blue solution to a small glass vial"
+   },
+   {
+    "src": "/images/cat-cryopreservation-960.webp",
+    "srcSet": "/images/cat-cryopreservation-400.webp 400w, /images/cat-cryopreservation-640.webp 640w, /images/cat-cryopreservation-960.webp 960w, /images/cat-cryopreservation-1280.webp 1280w",
+    "width": 1400,
+    "height": 933,
+    "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQAgCdASoQAAsAA4BaJYwCdADhhCI3H3SwAP7QJMxUn344hl/sCdUpH4R3wAWGDsF2QVEQphqQwfxHgMb9aEHXVGpVtMukyPFlU/lR2Habqf6uhdQS1QAA",
+    "alt": "Frosted liquid nitrogen dewar in a laboratory"
+   },
+   {
+    "src": "/images/prod-cryo-devices-960.webp",
+    "srcSet": "/images/prod-cryo-devices-400.webp 400w, /images/prod-cryo-devices-640.webp 640w, /images/prod-cryo-devices-960.webp 960w, /images/prod-cryo-devices-1280.webp 1280w",
+    "width": 1400,
+    "height": 933,
+    "blur": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAAAQAgCdASoQAAsAA4BaJZAC7AYtVCdlSOogAP6KWOM7ZiUfs+6wqMaLdKplAnhqIxvcMrwcL4ao9HRRCYUfJ9cEayFYX8Zbmpj9F3oMe9AxiR6taKVCRf0+SGBSXG/5Q+UC2ttOfkBbcXKe5UYfe7ZGAAA=",
+    "alt": "Gloved hands sorting colour-coded vials in a cold container"
+   },
+   {
+    "src": "/images/gal-gloved-rack-960.webp",
+    "srcSet": "/images/gal-gloved-rack-400.webp 400w, /images/gal-gloved-rack-640.webp 640w, /images/gal-gloved-rack-960.webp 960w, /images/gal-gloved-rack-1280.webp 1280w",
+    "width": 1600,
+    "height": 1200,
+    "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQAgCdASoQAAwAA4BaJbACw7DjYuP9cX4AAM4dixQdlumq+fq4Pp38R9fa2ZSh6a2ecWAqSWse8buHt/3ZpJiX/+V3GIRFx5YshbKAhbQCxKL4l2h0KAAA",
+    "alt": "Gloved hands preparing tubes in a rack"
+   }
+  ]
+ },
+ {
+  "slug": "cryo-storage-devices",
+  "name": "Cryo Storage Devices",
+  "category": "cryopreservation",
+  "unit": "Pack of 50",
+  "summary": "Colour-coded open and closed carrier devices for storing vitrified oocytes and embryos.",
+  "price": 88000,
+  "inStock": true,
+  "isNew": false,
+  "featured": false,
+  "sku": "LB-CR-502",
+  "features": [
+   "Colour-coded carriers for quick identification in the dewar",
+   "Open and closed device options",
+   "Writable labels for patient and date details"
+  ],
+  "specs": [
+   [
+    "Pack size",
+    "50 devices"
+   ],
+   [
+    "Colours",
+    "Assorted"
+   ],
+   [
+    "Storage",
+    "Liquid nitrogen"
+   ]
+  ],
+  "images": [
+   {
+    "src": "/images/prod-cryo-devices-960.webp",
+    "srcSet": "/images/prod-cryo-devices-400.webp 400w, /images/prod-cryo-devices-640.webp 640w, /images/prod-cryo-devices-960.webp 960w, /images/prod-cryo-devices-1280.webp 1280w",
+    "width": 1400,
+    "height": 933,
+    "blur": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAAAQAgCdASoQAAsAA4BaJZAC7AYtVCdlSOogAP6KWOM7ZiUfs+6wqMaLdKplAnhqIxvcMrwcL4ao9HRRCYUfJ9cEayFYX8Zbmpj9F3oMe9AxiR6taKVCRf0+SGBSXG/5Q+UC2ttOfkBbcXKe5UYfe7ZGAAA=",
+    "alt": "Gloved hands sorting colour-coded vials in a cold container"
+   },
+   {
+    "src": "/images/cat-cryopreservation-960.webp",
+    "srcSet": "/images/cat-cryopreservation-400.webp 400w, /images/cat-cryopreservation-640.webp 640w, /images/cat-cryopreservation-960.webp 960w, /images/cat-cryopreservation-1280.webp 1280w",
+    "width": 1400,
+    "height": 933,
+    "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQAgCdASoQAAsAA4BaJYwCdADhhCI3H3SwAP7QJMxUn344hl/sCdUpH4R3wAWGDsF2QVEQphqQwfxHgMb9aEHXVGpVtMukyPFlU/lR2Habqf6uhdQS1QAA",
+    "alt": "Frosted liquid nitrogen dewar in a laboratory"
+   },
+   {
+    "src": "/images/prod-vitrification-kit-960.webp",
+    "srcSet": "/images/prod-vitrification-kit-400.webp 400w, /images/prod-vitrification-kit-640.webp 640w, /images/prod-vitrification-kit-960.webp 960w, /images/prod-vitrification-kit-1280.webp 1280w",
+    "width": 1400,
+    "height": 933,
+    "blur": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAAAQAgCdASoQAAsAA4BaJZQAD4rsAWkmM8bAAP7w1NgC61U+j1zcdv/pZQlUByhH1hX/9FQ9Ak8Jclqh+xu5RXoiWRrq3Y0dSpmOkx++dGp9kzTrbIOe2Rvt8ZDUO1gbolIWP1+si2IAAA==",
+    "alt": "Dropper adding solution to a small glass vial"
+   },
+   {
+    "src": "/images/gal-gloved-rack-960.webp",
+    "srcSet": "/images/gal-gloved-rack-400.webp 400w, /images/gal-gloved-rack-640.webp 640w, /images/gal-gloved-rack-960.webp 960w, /images/gal-gloved-rack-1280.webp 1280w",
+    "width": 1600,
+    "height": 1200,
+    "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQAgCdASoQAAwAA4BaJbACw7DjYuP9cX4AAM4dixQdlumq+fq4Pp38R9fa2ZSh6a2ecWAqSWse8buHt/3ZpJiX/+V3GIRFx5YshbKAhbQCxKL4l2h0KAAA",
+    "alt": "Gloved hands preparing tubes in a rack"
+   }
+  ]
+ },
+ {
+  "slug": "sperm-density-gradient-kit",
+  "name": "Sperm Density Gradient Kit",
+  "category": "andrology",
+  "unit": "Kit, 2 x 100 mL",
+  "summary": "Two-layer gradient for separating motile sperm before IUI, IVF or ICSI.",
+  "price": 71000,
+  "inStock": true,
+  "isNew": false,
+  "featured": false,
+  "sku": "LB-AN-601",
+  "features": [
+   "Two-layer gradient to select motile sperm",
+   "Suitable for IUI, IVF and ICSI preparation",
+   "Ready to use with clear layering guide"
+  ],
+  "specs": [
+   [
+    "Contents",
+    "2 x 100 mL"
+   ],
+   [
+    "Storage",
+    "2°C to 8°C"
+   ],
+   [
+    "Use",
+    "Centrifugation at room temperature"
+   ]
+  ],
+  "images": [
+   {
+    "src": "/images/prod-sperm-gradient-960.webp",
+    "srcSet": "/images/prod-sperm-gradient-400.webp 400w, /images/prod-sperm-gradient-640.webp 640w, /images/prod-sperm-gradient-960.webp 960w, /images/prod-sperm-gradient-1280.webp 1280w",
+    "width": 1400,
+    "height": 933,
+    "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADQAQCdASoQAAsAA4BaJbAAAuMnZLggmAD94Oer4dTBmPgs3qGmaDh59gd09RYFTs/Nl135iJy3ciX9FzNMfi5MAhTelEAcMvOAAA==",
+    "alt": "Rack of small sample tubes in a laboratory"
+   },
+   {
+    "src": "/images/cat-andrology-960.webp",
+    "srcSet": "/images/cat-andrology-400.webp 400w, /images/cat-andrology-640.webp 640w, /images/cat-andrology-960.webp 960w, /images/cat-andrology-1280.webp 1280w",
+    "width": 1400,
+    "height": 933,
+    "blur": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADwAQCdASoQAAsAA4BaJZQC7AEPC21uMAAA/u1JpGOltJjv8Q3RZKNnTnJk5XgPTBgAAA==",
+    "alt": "Pomegranate with small sperm-shaped figures on a light background"
+   },
+   {
+    "src": "/images/prod-collection-containers-960.webp",
+    "srcSet": "/images/prod-collection-containers-400.webp 400w, /images/prod-collection-containers-640.webp 640w, /images/prod-collection-containers-960.webp 960w, /images/prod-collection-containers-1280.webp 1280w",
+    "width": 1400,
+    "height": 933,
+    "blur": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAAAwAgCdASoQAAsAA4BaJbACdLoAArmbIqEEQADN8+GiAWA/EOfFDwthl87tBK67oDf5IvIvrWJ9KJLT6DtHXU6xadrSQTgKv/J4XOnQcy10HyNZdL+D3pM5/zITUoz/sGgDo08diYtOur5t3bx/gAAA",
+    "alt": "Blue sample rack with small tubes"
+   },
+   {
+    "src": "/images/gal-well-plate-960.webp",
+    "srcSet": "/images/gal-well-plate-400.webp 400w, /images/gal-well-plate-640.webp 640w, /images/gal-well-plate-960.webp 960w, /images/gal-well-plate-1280.webp 1280w",
+    "width": 1600,
+    "height": 1067,
+    "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQAgCdASoQAAsAA4BaJYwC7AEeg9ZIBCoAAM3s0+O5LqdkBX60/J1Os7GALScH34i28QwhFr2jvtbkrUf1re+kD7OKTrRzxUI2XUD/WSR82xbtP9fgzFQssLrMYAAA",
+    "alt": "Pipette dispensing medium into a multi-well plate"
+   }
+  ]
+ },
+ {
+  "slug": "semen-collection-containers",
+  "name": "Sterile Semen Collection Containers",
+  "category": "andrology",
+  "unit": "Pack of 100",
+  "summary": "Non-toxic, individually wrapped containers tested for sperm compatibility.",
+  "price": 32000,
+  "inStock": true,
+  "isNew": false,
+  "featured": false,
+  "sku": "LB-AN-602",
+  "features": [
+   "Tested for sperm compatibility",
+   "Wide opening with a secure screw cap",
+   "Individually wrapped and sterile"
+  ],
+  "specs": [
+   [
+    "Pack size",
+    "100 containers"
+   ],
+   [
+    "Volume",
+    "Up to 100 mL"
+   ],
+   [
+    "Sterility",
+    "Sterile, single use"
+   ]
+  ],
+  "images": [
+   {
+    "src": "/images/prod-collection-containers-960.webp",
+    "srcSet": "/images/prod-collection-containers-400.webp 400w, /images/prod-collection-containers-640.webp 640w, /images/prod-collection-containers-960.webp 960w, /images/prod-collection-containers-1280.webp 1280w",
+    "width": 1400,
+    "height": 933,
+    "blur": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAAAwAgCdASoQAAsAA4BaJbACdLoAArmbIqEEQADN8+GiAWA/EOfFDwthl87tBK67oDf5IvIvrWJ9KJLT6DtHXU6xadrSQTgKv/J4XOnQcy10HyNZdL+D3pM5/zITUoz/sGgDo08diYtOur5t3bx/gAAA",
+    "alt": "Blue sample rack with small tubes"
+   },
+   {
+    "src": "/images/cat-andrology-960.webp",
+    "srcSet": "/images/cat-andrology-400.webp 400w, /images/cat-andrology-640.webp 640w, /images/cat-andrology-960.webp 960w, /images/cat-andrology-1280.webp 1280w",
+    "width": 1400,
+    "height": 933,
+    "blur": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADwAQCdASoQAAsAA4BaJZQC7AEPC21uMAAA/u1JpGOltJjv8Q3RZKNnTnJk5XgPTBgAAA==",
+    "alt": "Pomegranate with small sperm-shaped figures on a light background"
+   },
+   {
+    "src": "/images/prod-sperm-gradient-960.webp",
+    "srcSet": "/images/prod-sperm-gradient-400.webp 400w, /images/prod-sperm-gradient-640.webp 640w, /images/prod-sperm-gradient-960.webp 960w, /images/prod-sperm-gradient-1280.webp 1280w",
+    "width": 1400,
+    "height": 933,
+    "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADQAQCdASoQAAsAA4BaJbAAAuMnZLggmAD94Oer4dTBmPgs3qGmaDh59gd09RYFTs/Nl135iJy3ciX9FzNMfi5MAhTelEAcMvOAAA==",
+    "alt": "Rack of small sample tubes in a laboratory"
+   },
+   {
+    "src": "/images/gal-well-plate-960.webp",
+    "srcSet": "/images/gal-well-plate-400.webp 400w, /images/gal-well-plate-640.webp 640w, /images/gal-well-plate-960.webp 960w, /images/gal-well-plate-1280.webp 1280w",
+    "width": 1600,
+    "height": 1067,
+    "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQAgCdASoQAAsAA4BaJYwC7AEeg9ZIBCoAAM3s0+O5LqdkBX60/J1Os7GALScH34i28QwhFr2jvtbkrUf1re+kD7OKTrRzxUI2XUD/WSR82xbtP9fgzFQssLrMYAAA",
+    "alt": "Pipette dispensing medium into a multi-well plate"
+   }
+  ]
+ }
+]

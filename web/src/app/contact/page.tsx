@@ -6,7 +6,6 @@ import { IconCart, IconJobTechnician, IconLocation, IconMail, IconPhone, type Ic
 import { ContactForm } from "@/components/contact/ContactForm";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { siteConfig } from "@/config/site";
-import { products } from "@/content/products";
 
 export const metadata: Metadata = {
   title: "Contact Us",
@@ -15,7 +14,6 @@ export const metadata: Metadata = {
   alternates: { canonical: "/contact/" },
 };
 
-const productNames = Object.fromEntries(products.map((p) => [p.slug, p.name]));
 const isDev = process.env.NODE_ENV === "development";
 
 function WhatsAppIcon({ className = "" }: { className?: string }) {
@@ -110,7 +108,7 @@ export default function ContactPage() {
           </div>
 
           <Suspense fallback={<div className="h-[620px] animate-pulse rounded-[24px] bg-mist-100" />}>
-            <ContactForm productNames={productNames} />
+            <ContactForm />
           </Suspense>
         </div>
 

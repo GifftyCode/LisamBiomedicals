@@ -12,6 +12,7 @@ import {
   type IconProps,
 } from "@/components/icons";
 import { Field, FormAlert, Honeypot, inputClass, textareaClass } from "@/components/ui/form";
+import { useCatalog } from "@/lib/catalogStore";
 import { useHydrated } from "@/lib/cart";
 import { isEmail, isPhone, submitForm } from "@/lib/forms";
 
@@ -52,13 +53,14 @@ const iso = (d: Date) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart
 const longDate = (s: string) =>
   new Date(`${s}T00:00:00`).toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
 
-export function BookingForm({ productNames }: { productNames: Record<string, string> }) {
+export function BookingForm() {
   const params = useSearchParams();
   const hydrated = useHydrated();
   const top = useRef<HTMLDivElement>(null);
 
   const initialType = params.get("product") ? "quote" : (types.find((t) => t.id === params.get("type"))?.id ?? "");
-  const product = productNames[params.get("product") ?? ""] ?? "";
+  const { products } = useCatalog();
+  const product = products.find((p) => p.slug === params.get("product"))?.name ?? "";
   const course = params.get("course") ?? "";
 
   const [step, setStep] = useState(0);

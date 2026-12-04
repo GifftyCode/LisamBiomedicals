@@ -3,7 +3,8 @@
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
 import { IconSearch } from "@/components/icons";
-import { products, type Product } from "@/content/products";
+import type { Product } from "@/content/products";
+import { useCatalog } from "@/lib/catalogStore";
 import { ProductCard } from "./ProductCard";
 import { ShopFilters, type BuyOption } from "./ShopFilters";
 
@@ -35,6 +36,7 @@ export function ShopView({ category }: { category?: string }) {
   const router = useRouter();
   const pathname = usePathname();
   const params = useSearchParams();
+  const { products } = useCatalog();
 
   const query = params.get("q") ?? "";
   const sort = (params.get("sort") as Sort) in sortLabels ? (params.get("sort") as Sort) : "featured";
@@ -84,7 +86,7 @@ export function ShopView({ category }: { category?: string }) {
         (!q || `${p.name} ${p.summary} ${p.unit}`.toLowerCase().includes(q)),
     );
     return sortProducts(filtered, sort);
-  }, [category, query, inStockOnly, buy, sort]);
+  }, [products, category, query, inStockOnly, buy, sort]);
 
   const filterProps = {
     activeCategory: category,

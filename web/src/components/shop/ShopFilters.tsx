@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useId } from "react";
 import { categories } from "@/config/categories";
-import { products } from "@/content/products";
+import { useCatalog } from "@/lib/catalogStore";
 
 export type BuyOption = "all" | "online" | "quote";
 
@@ -17,8 +17,6 @@ type Props = {
   onReset: () => void;
 };
 
-const counts = Object.fromEntries(categories.map((c) => [c.slug, products.filter((p) => p.category === c.slug).length]));
-
 function GroupHeader({ children }: { children: React.ReactNode }) {
   // Band style from the Figma sidebar group headers
   return <p className="bg-navy-700 px-5 py-2.5 text-[12px] font-bold uppercase tracking-[0.2em] text-white/80">{children}</p>;
@@ -27,8 +25,9 @@ function GroupHeader({ children }: { children: React.ReactNode }) {
 export function ShopFilters({ activeCategory, query, inStockOnly, buy, onStockChange, onBuyChange, onReset }: Props) {
   // Unique radio group name: the sidebar and the mobile drawer render this panel at the same time.
   const groupName = `buy-${useId()}`;
+  const { products } = useCatalog();
   const qs = query ? `?q=${encodeURIComponent(query)}` : "";
-  const catLinks = [{ name: "All products", slug: "", count: products.length }, ...categories.map((c) => ({ name: c.name, slug: c.slug, count: counts[c.slug] }))];
+  const catLinks = [{ name: "All products", slug: "", count: products.length }, ...categories.map((c) => ({ name: c.name, slug: c.slug, count: products.filter((p) => p.category === c.slug).length }))];
   const dirty = inStockOnly || buy !== "all" || !!query;
 
   return (

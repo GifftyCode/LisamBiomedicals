@@ -1,7 +1,6 @@
 import Link from "next/link";
-import { ProductCard } from "@/components/shop/ProductCard";
+import { FeaturedList } from "@/components/shop/FeaturedList";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { featuredProducts } from "@/content/products";
 
 export function FeaturedProducts() {
   return (
@@ -23,13 +22,10 @@ export function FeaturedProducts() {
         </div>
 
         {/* Swipeable row on phones, grid from tablet up */}
-        <ul className="-mx-4 mt-12 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-4 [scrollbar-width:none] sm:mx-0 sm:grid sm:grid-cols-2 sm:gap-6 sm:overflow-visible sm:px-0 sm:pb-0 lg:mt-14 lg:grid-cols-4">
-          {featuredProducts.map((p) => (
-            <li key={p.slug} className="w-[80%] shrink-0 snap-start sm:w-auto">
-              <ProductCard product={p} />
-            </li>
-          ))}
-        </ul>
+        <FeaturedList
+          className="-mx-4 mt-12 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-4 [scrollbar-width:none] sm:mx-0 sm:grid sm:grid-cols-2 sm:gap-6 sm:overflow-visible sm:px-0 sm:pb-0 lg:mt-14 lg:grid-cols-4"
+          itemClassName="w-[80%] shrink-0 snap-start sm:w-auto"
+        />
       </div>
     </section>
   );
