@@ -59,11 +59,11 @@ const organisationJsonLd = {
   telephone: siteConfig.contact.phone,
   address: {
     "@type": "PostalAddress",
-    streetAddress: "Plot 117, Hillside Extension, Dawaki",
+    streetAddress: siteConfig.contact.address,
     addressLocality: "Abuja",
     addressCountry: "NG",
   },
-  sameAs: Object.values(siteConfig.social).filter(Boolean),
+  sameAs: [siteConfig.contact.facebook, siteConfig.contact.instagram, siteConfig.contact.twitter, siteConfig.contact.linkedin].filter(Boolean),
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

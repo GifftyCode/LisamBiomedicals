@@ -1,9 +1,9 @@
 import Link from "next/link";
 import { IconJobEngineer, IconJobQuality, IconJobTechnician, IconJobWorkers, type IconProps } from "@/components/icons";
+import { OpeningHours } from "@/components/ui/OpeningHours";
 import { Picture } from "@/components/ui/Picture";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { bookingCta } from "@/config/navigation";
-import { siteConfig } from "@/config/site";
 
 const appointmentTypes: { label: string; type: string; Icon: (p: IconProps) => React.ReactElement }[] = [
   { label: "Lab setup consultation", type: "lab-setup", Icon: IconJobTechnician },
@@ -74,7 +74,9 @@ export function BookingBanner() {
                 <span className="h-1.5 w-1.5 rounded-full bg-brand" />
                 Opening hours
               </p>
-              <p className="mt-2 text-[16px] font-light">{siteConfig.contact.hours}</p>
+              <p className="mt-2 text-[16px] font-light">
+                <OpeningHours />
+              </p>
             </div>
           </div>
         </div>

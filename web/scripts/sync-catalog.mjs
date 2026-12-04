@@ -1,4 +1,4 @@
-// Copies the current products, testimonials and brands from the API into the website, so a new build
+// Copies the current products, testimonials, brands and contact details from the API into the website, so a new build
 // is up to date for search engines. If the API cannot be reached the existing copies are kept.
 import { writeFileSync } from "node:fs";
 
@@ -25,3 +25,4 @@ await copy("content", "content.json", (body) => ({
   testimonials: body.testimonials.filter((t) => t.approved && t.headline && t.quote),
   brands: body.brands.filter((b) => b.confirmed),
 }));
+await copy("settings", "settings.json", (body) => ({ contact: body.contact }));

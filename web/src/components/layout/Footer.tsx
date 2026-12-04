@@ -1,3 +1,5 @@
+"use client";
+
 import Image from "next/image";
 import Link from "next/link";
 import {
@@ -12,6 +14,7 @@ import {
 import { categories } from "@/config/categories";
 import { footerCompanyNav, footerSupportNav, legalNav, type NavItem } from "@/config/navigation";
 import { siteConfig } from "@/config/site";
+import { telHref, useContact } from "@/lib/contactStore";
 
 const socials = [
   { key: "facebook", label: "Facebook", Icon: IconFacebook },
@@ -44,10 +47,10 @@ function Column({ title, items }: { title: string; items: NavItem[] }) {
 }
 
 export function Footer() {
-  const { contact, social } = siteConfig;
+  const contact = useContact();
 
   const contactRows = [
-    { label: "Call us", Icon: IconPhone, value: contact.phone, href: `tel:${contact.phone.replace(/\s+/g, "")}`, iconClass: "h-5 w-5" },
+    { label: "Call us", Icon: IconPhone, value: contact.phone, href: telHref(contact.phone), iconClass: "h-5 w-5" },
     { label: "Email us", Icon: IconMail, value: contact.email, href: `mailto:${contact.email}`, iconClass: "h-4 w-6" },
     {
       label: "Visit us",
@@ -70,11 +73,11 @@ export function Footer() {
             <p className="mt-6 max-w-[320px] text-[15px] font-light leading-[1.8] text-white/70">{siteConfig.tagline}</p>
             <ul className="mt-7 flex gap-3">
               {socials
-                .filter((s) => social[s.key])
+                .filter((s) => contact[s.key])
                 .map(({ key, label, Icon }) => (
                   <li key={key}>
                     <a
-                      href={social[key]}
+                      href={contact[key]}
                       target="_blank"
                       rel="noopener noreferrer"
                       aria-label={`${siteConfig.name} on ${label}`}
