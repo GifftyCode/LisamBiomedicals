@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Lisam\Controllers;
 
 use Lisam\Auth;
+use Lisam\Categories;
 use Lisam\Db;
 use Lisam\Http;
 use Lisam\Products;
@@ -16,7 +17,7 @@ final class ProductController
     public static function catalog(): never
     {
         $rows = Db::run('SELECT * FROM products WHERE published = 1 ORDER BY id')->fetchAll();
-        Http::json(['ok' => true, 'products' => array_map(fn ($row) => Products::shape($row), $rows)]);
+        Http::json(['ok' => true, 'products' => array_map(fn ($row) => Products::shape($row), $rows), 'categories' => Categories::all()]);
     }
 
     public static function index(): never

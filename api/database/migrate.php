@@ -5,6 +5,7 @@ declare(strict_types=1);
 // Creates or updates the database tables. Safe to run more than once.
 // Local: php database/migrate.php   Production: run once from cPanel Terminal, or import schema.mysql.sql in phpMyAdmin.
 
+use Lisam\Categories;
 use Lisam\Config;
 use Lisam\Db;
 use Lisam\Products;
@@ -156,9 +157,17 @@ $tables['settings'] = "
         name VARCHAR(40) NOT NULL PRIMARY KEY,
         content TEXT NOT NULL";
 
+$tables['categories'] = "
+        id $id,
+        slug VARCHAR(40) NOT NULL UNIQUE,
+        name VARCHAR(60) NOT NULL,
+        summary VARCHAR(200) NOT NULL,
+        image TEXT NOT NULL,
+        position INT NOT NULL DEFAULT 0";
+
 // Starting entries are imported once, when a table is first made, so deleted ones stay deleted
 $isNew = [];
-foreach (['products', 'testimonials', 'brands'] as $table) {
+foreach (['products', 'testimonials', 'brands', 'categories'] as $table) {
     try {
         Db::pdo()->query("SELECT 1 FROM $table LIMIT 1");
         $isNew[$table] = false;
@@ -185,6 +194,9 @@ foreach ($columns as [$table, $column, $type]) {
     }
 }
 $seed = fn (string $file) => json_decode((string) file_get_contents(Config::path("data/$file")), true, 512, JSON_THROW_ON_ERROR);
+if ($isNew['categories']) {
+    echo 'Starting categories imported: ' . Categories::import($seed('seed-categories.json')) . "\n";
+}
 if ($isNew['products']) {
     echo 'Starting catalogue imported: ' . Products::import($seed('seed-products.json')) . " products\n";
 }

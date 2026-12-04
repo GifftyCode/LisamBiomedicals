@@ -8,6 +8,7 @@ declare(strict_types=1);
 use Lisam\Controllers\AdminController;
 use Lisam\Controllers\AuthController;
 use Lisam\Controllers\BookingController;
+use Lisam\Controllers\CategoryController;
 use Lisam\Controllers\OrderController;
 use Lisam\Controllers\PaymentController;
 use Lisam\Controllers\ProductController;
@@ -78,6 +79,10 @@ $routes = [
     'GET /admin/settings' => [SettingsController::class, 'index'],
     'POST /admin/settings/contact' => [SettingsController::class, 'contact'],
     'POST /admin/settings/delivery' => [SettingsController::class, 'delivery'],
+    'GET /admin/categories' => [CategoryController::class, 'index'],
+    'POST /admin/categories/save' => [CategoryController::class, 'save'],
+    'POST /admin/categories/delete' => [CategoryController::class, 'delete'],
+    'POST /admin/categories/move' => [CategoryController::class, 'move'],
     'POST /paystack/webhook' => [PaymentController::class, 'webhook'],
 ];
 

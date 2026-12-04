@@ -1,0 +1,80 @@
+[
+ {
+  "slug": "culture-media",
+  "name": "Culture Media",
+  "summary": "Sequential and single-step media, oil overlays, handling and wash solutions.",
+  "image": {
+   "src": "/images/cat-culture-media-960.webp",
+   "srcSet": "/images/cat-culture-media-400.webp 400w, /images/cat-culture-media-640.webp 640w, /images/cat-culture-media-960.webp 960w, /images/cat-culture-media-1280.webp 1280w",
+   "width": 1400,
+   "height": 2100,
+   "blur": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAAAQBACdASoQABgAPu1kqU2ppaOiMAgBMB2JZwAARYqit5fAwSW98/GFeADKvGSGz2SMGwYCTQcgkSwGgAfKYCHdWWpbkYg5qKjtJLkVhMJXc3X+SWugt7gNfky1WrLbqKimVoA9t6N4el+Z9zWO/DqsJSB+C7xCSCzvddT5oAA=",
+   "alt": "Media bottle with a serological pipette in a laboratory"
+  }
+ },
+ {
+  "slug": "consumables",
+  "name": "IVF Consumables",
+  "summary": "Culture dishes, OPU needles, stripper tips, pipettes and transfer catheters.",
+  "image": {
+   "src": "/images/cat-consumables-960.webp",
+   "srcSet": "/images/cat-consumables-400.webp 400w, /images/cat-consumables-640.webp 640w, /images/cat-consumables-960.webp 960w, /images/cat-consumables-1280.webp 1280w",
+   "width": 1400,
+   "height": 931,
+   "blur": "data:image/webp;base64,UklGRi4AAABXRUJQVlA4ICIAAABQAQCdASoQAAsAA4BaJTEkgDkwAP7wrAipBCG1aLazgNwA",
+   "alt": "Clear culture dish and glass pipettes on a white bench"
+  }
+ },
+ {
+  "slug": "equipment",
+  "name": "Lab Equipment",
+  "summary": "Benchtop incubators, IVF workstations, heated stages and laminar flow cabinets.",
+  "image": {
+   "src": "/images/cat-equipment-960.webp",
+   "srcSet": "/images/cat-equipment-400.webp 400w, /images/cat-equipment-640.webp 640w, /images/cat-equipment-960.webp 960w, /images/cat-equipment-1280.webp 1280w",
+   "width": 1400,
+   "height": 933,
+   "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAADwAQCdASoQAAsAA4BaJbACdAEZnlbaXQAA/viMqPSDu+s2K+vDTmrenWRhDR6QYwAtkf5TzdE1Sy5/c47FhApmDujYMSG4jMMIYOlgBBx3qVyzb9gbV1OL45kr6TIAAAA=",
+   "alt": "Modern laboratory instrument under cool blue light"
+  }
+ },
+ {
+  "slug": "micromanipulation",
+  "name": "Micromanipulation",
+  "summary": "ICSI and holding pipettes, micromanipulators and laser systems.",
+  "image": {
+   "src": "/images/cat-micromanipulation-960.webp",
+   "srcSet": "/images/cat-micromanipulation-400.webp 400w, /images/cat-micromanipulation-640.webp 640w, /images/cat-micromanipulation-960.webp 960w, /images/cat-micromanipulation-1280.webp 1280w",
+   "width": 1400,
+   "height": 2099,
+   "blur": "data:image/webp;base64,UklGRs4AAABXRUJQVlA4IMIAAADwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JYgCdMoAvQTO4xR8sWXjXZEJ/1ljndYgA/shtX1FS76TFl0Yd7NnCnH836GZx4mU9tJe02E2pjXWcVOpA0sXc010PY+RXAndRXQzgTmMvgmB/79zOAwSp/g5R2CRv7O5dwKdEsvMMDUznfLwVxrVQscj3IN0n1DlevZk8sdvwDjokefc/JxlkMHJuT0/+O0mCHnnWo37zuilwthk2lmRgo70EaK4xYXAAAA==",
+   "alt": "Gloved hand placing a dish on a microscope stage"
+  }
+ },
+ {
+  "slug": "cryopreservation",
+  "name": "Cryopreservation",
+  "summary": "Vitrification kits, cryo devices, dewars and liquid nitrogen storage.",
+  "image": {
+   "src": "/images/cat-cryopreservation-960.webp",
+   "srcSet": "/images/cat-cryopreservation-400.webp 400w, /images/cat-cryopreservation-640.webp 640w, /images/cat-cryopreservation-960.webp 960w, /images/cat-cryopreservation-1280.webp 1280w",
+   "width": 1400,
+   "height": 933,
+   "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQAgCdASoQAAsAA4BaJYwCdADhhCI3H3SwAP7QJMxUn344hl/sCdUpH4R3wAWGDsF2QVEQphqQwfxHgMb9aEHXVGpVtMukyPFlU/lR2Habqf6uhdQS1QAA",
+   "alt": "Frosted liquid nitrogen dewar in a laboratory"
+  }
+ },
+ {
+  "slug": "andrology",
+  "name": "Andrology",
+  "summary": "Semen analysis, sperm preparation media and collection supplies.",
+  "image": {
+   "src": "/images/cat-andrology-960.webp",
+   "srcSet": "/images/cat-andrology-400.webp 400w, /images/cat-andrology-640.webp 640w, /images/cat-andrology-960.webp 960w, /images/cat-andrology-1280.webp 1280w",
+   "width": 1400,
+   "height": 933,
+   "blur": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADwAQCdASoQAAsAA4BaJZQC7AEPC21uMAAA/u1JpGOltJjv8Q3RZKNnTnJk5XgPTBgAAA==",
+   "alt": "Pomegranate with small sperm-shaped figures on a light background"
+  }
+ }
+]

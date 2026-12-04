@@ -76,6 +76,7 @@ The staff panel is at `/admin/` on the website. It manages products, orders, boo
 * Uploaded photos are saved in `public_html/api/uploads/`. Keep that folder when you update the API, and include it in backups. PHP needs the GD extension with WebP support.
 * Testimonials and brands are managed at `/admin/testimonials/` and `/admin/brands/`. With `env` set to `production`, only approved and confirmed entries are sent to visitors. Uploaded logos are in `uploads/logos/`.
 * Contact details, social links and delivery fees are managed at `/admin/settings/`. Where order and booking emails are sent is still `mail.notify_email` in the config.
+* Categories are managed at `/admin/categories/`. One with products in it cannot be deleted.
 * Shoppers see changes straight away. Rebuild the website now and then (`npm run build:live`) so new products also get their own page address for search engines.
 
 1. The staff member registers on the website like any customer.

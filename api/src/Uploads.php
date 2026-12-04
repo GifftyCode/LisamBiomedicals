@@ -82,14 +82,16 @@ final class Uploads
         }
     }
 
-    /** Deletes uploaded files once no product shows them. Built-in site images are never touched. */
+    /** Deletes uploaded files once no product or category shows them. Built-in site images are never touched. */
     public static function discardUnused(array $images): void
     {
         foreach ($images as $image) {
             if (!preg_match('#^/uploads/products/([a-f0-9]{20})-\d+\.webp$#', (string) ($image['src'] ?? ''), $m)) {
                 continue;
             }
-            if (Db::run('SELECT 1 FROM products WHERE images LIKE ?', ['%' . $m[1] . '%'])->fetchColumn()) {
+            $like = ['%' . $m[1] . '%'];
+            if (Db::run('SELECT 1 FROM products WHERE images LIKE ?', $like)->fetchColumn()
+                || Db::run('SELECT 1 FROM categories WHERE image LIKE ?', $like)->fetchColumn()) {
                 continue;
             }
             foreach (glob(self::dir() . "/{$m[1]}-*.webp") ?: [] as $file) {

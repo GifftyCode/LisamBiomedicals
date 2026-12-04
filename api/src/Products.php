@@ -7,9 +7,6 @@ namespace Lisam;
 /** The shop catalogue, stored in the database and managed from the staff panel */
 final class Products
 {
-    /** Matches web/src/config/categories.ts */
-    public const CATEGORIES = ['culture-media', 'consumables', 'equipment', 'micromanipulation', 'cryopreservation', 'andrology'];
-
     private const MAX_PRICE = 500_000_000;
     private const MAX_IMAGES = 6;
     private const IMAGE_PATH = '#^/(?:images|uploads/products)/[a-z0-9-]+\.webp$#';
@@ -49,7 +46,7 @@ final class Products
         $sku = strtoupper($v->text('sku', 40, true, 'Product code'));
         $unit = $v->text('unit', 120, true, 'Pack size');
         $summary = $v->text('summary', 600, true, 'Short description');
-        $category = $v->oneOf('category', self::CATEGORIES);
+        $category = $v->oneOf('category', Categories::slugs());
 
         $price = self::price($in['price'] ?? null);
         $v->check($price !== false, 'price', 'Enter a whole amount in naira, or leave it empty to sell by quotation.');
@@ -189,7 +186,7 @@ final class Products
     }
 
     /** Only photos that live on this website are accepted */
-    private static function image(mixed $image, string $name): ?array
+    public static function image(mixed $image, string $name): ?array
     {
         if (!is_array($image) || !is_string($image['src'] ?? null) || !preg_match(self::IMAGE_PATH, $image['src'])) {
             return null;
