@@ -12,6 +12,7 @@ use Lisam\Controllers\OrderController;
 use Lisam\Controllers\PaymentController;
 use Lisam\Controllers\ProductController;
 use Lisam\Controllers\ContactController;
+use Lisam\Controllers\ContentController;
 use Lisam\Http;
 
 // The local PHP server hands every request to this file, so let it serve uploaded photos itself
@@ -66,6 +67,12 @@ $routes = [
     'POST /admin/products/quick' => [ProductController::class, 'quick'],
     'POST /admin/products/delete' => [ProductController::class, 'delete'],
     'POST /admin/uploads' => [ProductController::class, 'upload'],
+    'GET /content' => [ContentController::class, 'published'],
+    'GET /admin/content' => [ContentController::class, 'index'],
+    'POST /admin/content/save' => [ContentController::class, 'save'],
+    'POST /admin/content/delete' => [ContentController::class, 'delete'],
+    'POST /admin/content/move' => [ContentController::class, 'move'],
+    'POST /admin/uploads/logo' => [ContentController::class, 'logo'],
     'POST /paystack/webhook' => [PaymentController::class, 'webhook'],
 ];
 
@@ -75,6 +82,6 @@ if ($handler === null) {
 }
 // Paystack signs its webhook, so it is checked by signature instead of origin
 if ($method === 'POST' && $path !== '/paystack/webhook') {
-    $path === '/admin/uploads' ? Http::guardWrite('#^image/(jpeg|png|webp)$#') : Http::guardWrite();
+    str_starts_with($path, '/admin/uploads') ? Http::guardWrite('#^image/(jpeg|png|webp)$#') : Http::guardWrite();
 }
 $handler();

@@ -1,0 +1,109 @@
+{
+ "testimonials": [
+  {
+   "organisation": "Charitos BO Hospital, Abuja",
+   "name": "Dr Benprosper Onoja",
+   "role": "President/CEO",
+   "logo": "/testimonials/charitos.webp",
+   "headline": "A Trusted Partner in IVF and Fertility Care",
+   "quote": "LISAM Biomedicals has been a valuable partner in supporting our IVF and fertility services. We appreciate their commitment to quality, reliable service and understanding of the specialised needs of fertility practice. Their professionalism and support have contributed positively to our work, and we look forward to a continued relationship.",
+   "approved": true
+  },
+  {
+   "organisation": "Alliance Hospital, Abuja",
+   "name": "Dr. Christopher Otabor",
+   "role": "Chief Executive Officer",
+   "logo": "/testimonials/alliance.webp",
+   "headline": "Supporting Excellence in Fertility Care",
+   "quote": "We appreciate our relationship with LISAM Biomedicals and their commitment to supporting healthcare providers with quality medical and fertility solutions. Their professionalism, responsiveness and understanding of the needs of specialised medical services make them a valuable partner. We look forward to continuing this relationship.",
+   "approved": true
+  },
+  {
+   "organisation": "Zankli Medical, Abuja",
+   "name": "Dr. Kayode Adesina",
+   "role": "Managing Director",
+   "logo": "/testimonials/zankli.png",
+   "headline": "A Reliable Partner in Healthcare",
+   "quote": "Working with LISAM Biomedicals has been a positive experience. We appreciate their commitment to providing quality medical solutions and their understanding of the needs of healthcare facilities. Their professionalism and responsiveness make them a valuable partner, and we look forward to maintaining a strong working relationship.",
+   "approved": true
+  },
+  {
+   "organisation": "Zenith-Life Specialist Hospital, Jos",
+   "name": "Dr Sule Ibrahim Jibrin",
+   "role": "MD/CEO",
+   "logo": "/testimonials/zenith.png",
+   "headline": "A Valuable Partner in Fertility Care",
+   "quote": "Our relationship with LISAM Biomedicals has been a positive one. We appreciate their commitment to providing quality IVF and fertility-related solutions that support the work we do. Their professionalism, responsiveness and understanding of the needs of fertility centres make them a valued partner. We look forward to continuing this relationship.",
+   "approved": true
+  },
+  {
+   "organisation": "Excel Specialist Hospital and Fertility Centre, Abuja",
+   "name": "Dr Olubunmi Alabi",
+   "role": "Chief Executive Officer",
+   "logo": "/testimonials/excel.png",
+   "headline": "A Trusted Partner in Fertility Solutions",
+   "quote": "We appreciate our relationship with LISAM Biomedicals and their commitment to supporting fertility centres with quality IVF and laboratory solutions. Their understanding of the needs of assisted reproductive services and dedication to reliable service make them a valuable partner. We look forward to continuing this relationship.",
+   "approved": true
+  },
+  {
+   "organisation": "Hillshore Clinic, Abuja",
+   "name": "",
+   "role": "Chief Executive Officer",
+   "logo": "/testimonials/hillshore.png",
+   "headline": "A Dependable Partner in Fertility Care",
+   "quote": "We appreciate our relationship with LISAM Biomedicals and their commitment to supporting fertility care with quality medical and IVF solutions. Their understanding of the needs of specialised healthcare services and dedication to customer support make them a valued partner. We look forward to continuing this relationship.",
+   "approved": true
+  }
+ ],
+ "brands": [
+  {
+   "name": "Vitrolife",
+   "logo": "/brands/vitrolife.svg",
+   "url": "",
+   "width": 158,
+   "confirmed": false
+  },
+  {
+   "name": "Kitazato",
+   "logo": "/brands/kitazato.svg",
+   "url": "",
+   "width": 160,
+   "confirmed": false
+  },
+  {
+   "name": "FUJIFILM Biosciences",
+   "logo": "/brands/fujifilm-biosciences.png",
+   "url": "",
+   "width": 150,
+   "confirmed": false
+  },
+  {
+   "name": "Esco Medical",
+   "logo": "/brands/esco-medical.svg",
+   "url": "",
+   "width": 100,
+   "confirmed": false
+  },
+  {
+   "name": "Eppendorf",
+   "logo": "/brands/eppendorf.svg",
+   "url": "",
+   "width": 140,
+   "confirmed": false
+  },
+  {
+   "name": "Nikon",
+   "logo": "/brands/nikon.svg",
+   "url": "",
+   "width": 50,
+   "confirmed": false
+  },
+  {
+   "name": "Thermo Fisher Scientific",
+   "logo": "/brands/thermo-fisher.svg",
+   "url": "",
+   "width": 150,
+   "confirmed": false
+  }
+ ]
+}

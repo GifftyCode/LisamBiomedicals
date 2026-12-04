@@ -74,6 +74,7 @@ The staff panel is at `/admin/` on the website. It manages products, orders, boo
 
 * The first `php database/migrate.php` imports the starting catalogue from `data/seed-products.json`.
 * Uploaded photos are saved in `public_html/api/uploads/`. Keep that folder when you update the API, and include it in backups. PHP needs the GD extension with WebP support.
+* Testimonials and brands are managed at `/admin/testimonials/` and `/admin/brands/`. With `env` set to `production`, only approved and confirmed entries are sent to visitors. Uploaded logos are in `uploads/logos/`.
 * Shoppers see changes straight away. Rebuild the website now and then (`npm run build:live`) so new products also get their own page address for search engines.
 
 1. The staff member registers on the website like any customer.

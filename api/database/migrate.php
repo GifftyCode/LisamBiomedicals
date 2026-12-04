@@ -8,6 +8,7 @@ declare(strict_types=1);
 use Lisam\Config;
 use Lisam\Db;
 use Lisam\Products;
+use Lisam\SiteContent;
 
 require dirname(__DIR__) . '/src/bootstrap.php';
 
@@ -132,12 +133,34 @@ $tables['products'] = "
         created_at DATETIME NOT NULL,
         updated_at DATETIME NOT NULL";
 
-// The starting catalogue is imported once, when the table is first made, so deleted products stay deleted
-try {
-    Db::pdo()->query('SELECT 1 FROM products LIMIT 1');
-    $newCatalogue = false;
-} catch (PDOException) {
-    $newCatalogue = true;
+$tables['testimonials'] = "
+        id $id,
+        organisation VARCHAR(160) NOT NULL,
+        name VARCHAR(120) NOT NULL DEFAULT '',
+        role VARCHAR(120) NOT NULL,
+        logo VARCHAR(200) NOT NULL DEFAULT '',
+        headline VARCHAR(160) NOT NULL DEFAULT '',
+        quote VARCHAR(1500) NOT NULL DEFAULT '',
+        approved INT NOT NULL DEFAULT 0,
+        position INT NOT NULL DEFAULT 0";
+$tables['brands'] = "
+        id $id,
+        name VARCHAR(100) NOT NULL,
+        logo VARCHAR(200) NOT NULL DEFAULT '',
+        url VARCHAR(200) NOT NULL DEFAULT '',
+        width INT NOT NULL DEFAULT 140,
+        confirmed INT NOT NULL DEFAULT 0,
+        position INT NOT NULL DEFAULT 0";
+
+// Starting entries are imported once, when a table is first made, so deleted ones stay deleted
+$isNew = [];
+foreach (['products', 'testimonials', 'brands'] as $table) {
+    try {
+        Db::pdo()->query("SELECT 1 FROM $table LIMIT 1");
+        $isNew[$table] = false;
+    } catch (PDOException) {
+        $isNew[$table] = true;
+    }
 }
 foreach ($tables as $name => $columns) {
     Db::pdo()->exec("CREATE TABLE IF NOT EXISTS $name ($columns)$suffix");
@@ -157,9 +180,13 @@ foreach ($columns as [$table, $column, $type]) {
         echo "Column added: $table.$column\n";
     }
 }
-if ($newCatalogue) {
-    $seed = Config::path('data/seed-products.json');
-    $count = Products::import(json_decode((string) file_get_contents($seed), true, 512, JSON_THROW_ON_ERROR));
-    echo "Starting catalogue imported: $count products\n";
+$seed = fn (string $file) => json_decode((string) file_get_contents(Config::path("data/$file")), true, 512, JSON_THROW_ON_ERROR);
+if ($isNew['products']) {
+    echo 'Starting catalogue imported: ' . Products::import($seed('seed-products.json')) . " products\n";
+}
+foreach (['testimonials', 'brands'] as $type) {
+    if ($isNew[$type]) {
+        echo "Starting $type imported: " . SiteContent::import($type, $seed('seed-content.json')[$type]) . "\n";
+    }
 }
 echo "Done.\n";
