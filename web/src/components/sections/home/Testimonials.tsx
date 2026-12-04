@@ -1,4 +1,5 @@
 import { TextLink } from "@/components/ui/ArrowLink";
+import { SectionHeading } from "@/components/ui/SectionHeading";
 import { visibleTestimonials } from "@/content/testimonials";
 import { TestimonialSlider } from "./TestimonialSlider";
 
@@ -8,11 +9,8 @@ export function Testimonials() {
     <section aria-labelledby="testimonials-title" className="mb-16 lg:mb-24">
       <div className="container-site">
         <div className="mx-auto max-w-[920px]">
-          <div className="flex flex-wrap items-end justify-between gap-4">
-            <h2 id="testimonials-title" className="text-[38px] font-bold leading-none tracking-[-0.03em] text-navy-900 sm:text-[52px]">
-              <span className="text-brand">/</span>
-              <span className="font-light text-ink-muted">recent</span> clients
-            </h2>
+          <div className="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
+            <SectionHeading id="testimonials-title" eyebrow="Client stories" title="In their" accent="own words" />
             <TextLink href="/contact/">Work with us</TextLink>
           </div>
           <TestimonialSlider items={visibleTestimonials} />

@@ -21,15 +21,20 @@ const initials = (organisation: string) =>
     .join("")
     .toUpperCase();
 
-function Mark({ t, className }: { t: Testimonial; className: string }) {
-  return t.logo ? (
+function Initials({ t }: { t: Testimonial }) {
+  return (
+    <span aria-hidden="true" className="grid h-14 w-14 shrink-0 place-items-center rounded-full bg-navy-800 text-[13px] font-bold text-white">
+      {initials(t.name ?? t.organisation)}
+    </span>
+  );
+}
+
+// Logos are shown exactly as supplied, with no tint or filter
+function Logo({ t, className }: { t: Testimonial; className: string }) {
+  return (
     // Plain img: logos are small static files and need no responsive variants.
     // eslint-disable-next-line @next/next/no-img-element
-    <img src={t.logo} alt="" loading="lazy" className={`shrink-0 object-contain ${className}`} />
-  ) : (
-    <span aria-hidden="true" className={`grid shrink-0 place-items-center rounded-full bg-navy-800 text-[11px] font-bold text-white ${className}`}>
-      {initials(t.organisation)}
-    </span>
+    <img src={t.logo} alt={t.organisation} loading="lazy" className={`object-contain ${className}`} />
   );
 }
 
@@ -103,7 +108,7 @@ export function TestimonialSlider({ items }: { items: Testimonial[] }) {
               }`}
             >
               <figcaption className="flex items-center gap-4">
-                <Mark t={t} className={`h-14 w-14 ${t.logo ? "rounded-full bg-white p-1" : ""}`} />
+                <Initials t={t} />
                 <span>
                   <span className="block text-[16px] font-bold text-navy-900">{t.name ?? t.role}</span>
                   <span className="block text-[14px] text-ink-muted">{t.name ? t.role : t.organisation}</span>
@@ -119,7 +124,9 @@ export function TestimonialSlider({ items }: { items: Testimonial[] }) {
                   <p className="text-[16px] italic leading-[1.8] text-ink-muted">Testimony awaiting approval from {t.organisation}.</p>
                 )}
               </blockquote>
-              <p className="mt-8 text-[14px] font-bold text-navy-900">{t.organisation}</p>
+              <div className="mt-8 flex h-16 items-center">
+                {t.logo ? <Logo t={t} className="h-full w-auto max-w-[220px] object-left" /> : <p className="text-[14px] font-bold text-navy-900">{t.organisation}</p>}
+              </div>
             </figure>
           );
         })}
@@ -131,17 +138,17 @@ export function TestimonialSlider({ items }: { items: Testimonial[] }) {
           {items.map((t, i) => {
             const on = i === active;
             return (
-              <li key={t.organisation} className="min-w-[150px] flex-1">
+              <li key={t.organisation} className="min-w-[132px] flex-1">
                 <button
                   type="button"
                   onClick={() => go(i)}
                   aria-current={on}
-                  className={`relative flex h-full w-full flex-col items-center gap-3 overflow-hidden rounded-2xl px-3 py-4 text-center transition duration-300 ${
-                    on ? "bg-mist-100 opacity-100" : "opacity-55 grayscale hover:opacity-100 hover:grayscale-0"
+                  aria-label={t.organisation}
+                  className={`relative flex h-24 w-full flex-col items-center justify-center overflow-hidden rounded-2xl px-3 text-center ring-1 ring-inset transition duration-300 ${
+                    on ? "bg-white ring-navy-600/40" : "ring-line hover:ring-navy-600/25"
                   }`}
                 >
-                  <Mark t={t} className="h-12 w-12" />
-                  <span className="text-[12px] font-bold leading-snug text-navy-900">{t.organisation}</span>
+                  {t.logo ? <Logo t={t} className="h-[72px] w-full" /> : <span className="text-[12px] font-bold leading-snug text-navy-900">{t.organisation}</span>}
                   {on && playing && (
                     <span key={String(holding)} aria-hidden="true" className="absolute inset-x-0 bottom-0 h-[3px] origin-left animate-progress bg-brand" style={{ animationDuration: `${INTERVAL}ms`, animationPlayState: holding ? "paused" : "running" }} />
                   )}

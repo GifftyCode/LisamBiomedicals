@@ -15,12 +15,13 @@ export type Testimonial = {
 
 const pending = { role: "Chief Executive Officer", logo: "", headline: "", quote: "", approved: false };
 
-// Organisations named by Lisam. Confirm each official name before approving.
+// Organisations named by Lisam. Names follow each logo where one was supplied.
 export const testimonials: Testimonial[] = [
-  { ...pending, organisation: "Charitos BO Hospital, Abuja" },
+  { ...pending, organisation: "Charitos BO Hospital, Abuja", logo: "/testimonials/charitos.webp" },
+  { ...pending, organisation: "Alliance Hospital, Abuja", logo: "/testimonials/alliance.webp" },
+  { ...pending, organisation: "Zankli Medical, Abuja", logo: "/testimonials/zankli.png" },
+  { ...pending, organisation: "Zenith-Life Specialist Hospital, Jos", logo: "/testimonials/zenith.png" },
   { ...pending, organisation: "Excel Specialist Hospital and Fertility Centre, Abuja" },
-  { ...pending, organisation: "Zenith Fertility Center, Jos" },
-  { ...pending, organisation: "Alliance Hospital, Abuja" },
   { ...pending, organisation: "Hillshore Fertility Hospital, Abuja" },
 ];
 
