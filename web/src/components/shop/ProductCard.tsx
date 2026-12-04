@@ -1,11 +1,13 @@
+"use client";
+
 import Link from "next/link";
 import { Photo } from "@/components/ui/Photo";
-import { categories } from "@/config/categories";
 import { formatPrice, productHref, type Product } from "@/content/products";
+import { useCatalog } from "@/lib/catalogStore";
 import { AddToCartButton } from "./AddToCartButton";
 
 export function ProductCard({ product }: { product: Product }) {
-  const category = categories.find((c) => c.slug === product.category);
+  const category = useCatalog().categories.find((c) => c.slug === product.category);
   const href = productHref(product.slug);
 
   return (

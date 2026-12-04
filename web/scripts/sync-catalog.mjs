@@ -1,4 +1,4 @@
-// Copies the current products, testimonials, brands and contact details from the API into the website, so a new build
+// Copies the current products, categories, testimonials, brands and contact details from the API into the website, so a new build
 // is up to date for search engines. If the API cannot be reached the existing copies are kept.
 import { writeFileSync } from "node:fs";
 
@@ -19,6 +19,10 @@ async function copy(path, file, pick) {
 await copy("catalog", "catalog.json", (body) => {
   if (!body.products?.length) throw new Error("no products returned");
   return body.products;
+});
+await copy("catalog", "categories.json", (body) => {
+  if (!body.categories?.length) throw new Error("no categories returned");
+  return body.categories;
 });
 // Only cleared entries are ever written into the website's own files
 await copy("content", "content.json", (body) => ({

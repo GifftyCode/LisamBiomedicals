@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useId } from "react";
-import { categories } from "@/config/categories";
+import { categoryHref } from "@/config/categories";
 import { useCatalog } from "@/lib/catalogStore";
 
 export type BuyOption = "all" | "online" | "quote";
@@ -25,8 +25,8 @@ function GroupHeader({ children }: { children: React.ReactNode }) {
 export function ShopFilters({ activeCategory, query, inStockOnly, buy, onStockChange, onBuyChange, onReset }: Props) {
   // Unique radio group name: the sidebar and the mobile drawer render this panel at the same time.
   const groupName = `buy-${useId()}`;
-  const { products } = useCatalog();
-  const qs = query ? `?q=${encodeURIComponent(query)}` : "";
+  const { products, categories } = useCatalog();
+  const withQuery = (href: string) => (query ? `${href}${href.includes("?") ? "&" : "?"}q=${encodeURIComponent(query)}` : href);
   const catLinks = [{ name: "All products", slug: "", count: products.length }, ...categories.map((c) => ({ name: c.name, slug: c.slug, count: products.filter((p) => p.category === c.slug).length }))];
   const dirty = inStockOnly || buy !== "all" || !!query;
 
@@ -41,7 +41,7 @@ export function ShopFilters({ activeCategory, query, inStockOnly, buy, onStockCh
             return (
               <li key={c.slug || "all"}>
                 <Link
-                  href={`/shop/${c.slug ? `${c.slug}/` : ""}${qs}`}
+                  href={withQuery(c.slug ? categoryHref(c.slug) : "/shop/")}
                   scroll={false}
                   aria-current={active ? "page" : undefined}
                   className={`relative flex items-center justify-between px-5 py-2.5 text-[15px] transition-colors ${

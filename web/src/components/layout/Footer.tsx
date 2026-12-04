@@ -11,9 +11,10 @@ import {
   IconPhone,
   IconTwitter,
 } from "@/components/icons";
-import { categories } from "@/config/categories";
+import { categoryHref } from "@/config/categories";
 import { footerCompanyNav, footerSupportNav, legalNav, type NavItem } from "@/config/navigation";
 import { siteConfig } from "@/config/site";
+import { useCatalog } from "@/lib/catalogStore";
 import { telHref, useContact } from "@/lib/contactStore";
 
 const socials = [
@@ -22,8 +23,6 @@ const socials = [
   { key: "twitter", label: "X (Twitter)", Icon: IconTwitter },
   { key: "linkedin", label: "LinkedIn", Icon: IconLinkedin },
 ] as const;
-
-const productNav: NavItem[] = categories.map((c) => ({ label: c.name, href: `/shop/${c.slug}/` }));
 
 function Column({ title, items }: { title: string; items: NavItem[] }) {
   const id = `footer-${title.toLowerCase()}`;
@@ -48,6 +47,7 @@ function Column({ title, items }: { title: string; items: NavItem[] }) {
 
 export function Footer() {
   const contact = useContact();
+  const productNav: NavItem[] = useCatalog().categories.slice(0, 8).map((c) => ({ label: c.name, href: categoryHref(c.slug) }));
 
   const contactRows = [
     { label: "Call us", Icon: IconPhone, value: contact.phone, href: telHref(contact.phone), iconClass: "h-5 w-5" },

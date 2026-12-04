@@ -1,9 +1,13 @@
+"use client";
+
 import Link from "next/link";
-import { Picture } from "@/components/ui/Picture";
+import { Photo } from "@/components/ui/Photo";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { categories } from "@/config/categories";
+import { categoryHref } from "@/config/categories";
+import { useCatalog } from "@/lib/catalogStore";
 
 export function Categories() {
+  const { categories } = useCatalog();
   return (
     <section aria-labelledby="categories-title" className="py-16 lg:py-24">
       <div className="container-site">
@@ -22,15 +26,15 @@ export function Categories() {
           </Link>
         </div>
 
-        <ul className="mt-12 grid grid-cols-2 gap-x-5 gap-y-12 sm:grid-cols-3 lg:mt-16 lg:grid-cols-6 lg:gap-x-6">
+        {/* Centred rows, so an extra category never sits alone on the left */}
+        <ul className="mt-12 flex flex-wrap justify-center gap-x-5 gap-y-12 lg:mt-16 lg:gap-x-6">
           {categories.map((c, i) => (
-            <li key={c.slug}>
-              <Link href={`/shop/${c.slug}/`} className="group block text-center">
+            <li key={c.slug} className="w-[calc(50%-10px)] sm:w-[calc((100%-40px)/3)] lg:w-[calc((100%-120px)/6)]">
+              <Link href={categoryHref(c.slug)} className="group block text-center">
                 {/* Round image from the Figma category row, with a fine ring that warms to orange on hover */}
                 <span className="relative mx-auto block aspect-square w-full max-w-[190px] rounded-full p-[6px] ring-1 ring-line transition-all duration-500 group-hover:ring-2 group-hover:ring-brand">
-                  <Picture
-                    name={c.image}
-                    alt={c.imageAlt}
+                  <Photo
+                    image={c.image}
                     sizes="190px"
                     className="h-full w-full rounded-full"
                     imgClassName="transition-transform duration-700 ease-out group-hover:scale-[1.08]"

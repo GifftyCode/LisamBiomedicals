@@ -1,12 +1,11 @@
 "use client";
 
 import type { CartCatalogItem } from "@/components/shop/CartView";
-import { categories } from "@/config/categories";
 import { useCatalog } from "@/lib/catalogStore";
 
 /** The current catalogue in the form the cart and checkout need */
 export function useCartCatalog() {
-  const { products, ready } = useCatalog();
+  const { products, categories, ready } = useCatalog();
   const catalog: CartCatalogItem[] = products.map((p) => ({
     slug: p.slug,
     name: p.name,

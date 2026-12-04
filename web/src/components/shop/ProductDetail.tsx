@@ -1,11 +1,14 @@
+"use client";
+
 import { Ornament } from "@/components/ui/Ornament";
 import Link from "next/link";
 import { IconAuthentic, IconPayment, IconShipping } from "@/components/icons";
 import { Brands } from "@/components/sections/home/Brands";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
-import { Picture } from "@/components/ui/Picture";
+import { Photo } from "@/components/ui/Photo";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { categories } from "@/config/categories";
+import { categoryHref } from "@/config/categories";
+import { useCatalog } from "@/lib/catalogStore";
 import { siteConfig } from "@/config/site";
 import { productPolicies } from "@/content/policies";
 import { formatPrice, productHref, type Product } from "@/content/products";
@@ -48,7 +51,8 @@ function productJsonLd(p: Product, categoryName: string) {
 }
 
 export function ProductDetail({ product, products }: { product: Product; products: Product[] }) {
-  const category = categories.find((c) => c.slug === product.category)!;
+  const { categories } = useCatalog();
+  const category = categories.find((c) => c.slug === product.category) ?? categories[0];
   const sameCategory = products.filter((p) => p.category === product.category && p.slug !== product.slug);
   const related = [...sameCategory, ...products.filter((p) => p.category !== product.category && p.featured)].slice(0, 4);
 
@@ -62,7 +66,7 @@ export function ProductDetail({ product, products }: { product: Product; product
           <Breadcrumbs
             items={[
               { label: "Shop", href: "/shop/" },
-              { label: category.name, href: `/shop/${category.slug}/` },
+              { label: category.name, href: categoryHref(category.slug) },
               { label: product.name },
             ]}
           />
@@ -82,7 +86,7 @@ export function ProductDetail({ product, products }: { product: Product; product
               </span>
 
               <Link
-                href={`/shop/${category.slug}/`}
+                href={categoryHref(category.slug)}
                 className="text-[12px] font-bold uppercase tracking-[0.24em] text-navy-600 transition-colors hover:text-brand"
               >
                 {category.name}
@@ -172,9 +176,8 @@ export function ProductDetail({ product, products }: { product: Product; product
                 ))}
               </dl>
             </div>
-            <Picture
-              name={category.image}
-              alt={category.imageAlt}
+            <Photo
+              image={category.image}
               sizes="(min-width: 1024px) 640px, 100vw"
               className="min-h-[300px] lg:min-h-full"
             />
@@ -211,7 +214,7 @@ export function ProductDetail({ product, products }: { product: Product; product
         <div className="container-site">
           <div className="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
             <SectionHeading id="related-title" eyebrow="Related products" title="You may" accent="also need" />
-            <Link href={`/shop/${category.slug}/`} className="text-[13px] font-bold uppercase tracking-[0.14em] text-navy-800 underline-offset-8 hover:text-brand hover:underline">
+            <Link href={categoryHref(category.slug)} className="text-[13px] font-bold uppercase tracking-[0.14em] text-navy-800 underline-offset-8 hover:text-brand hover:underline">
               View all {category.name}
             </Link>
           </div>

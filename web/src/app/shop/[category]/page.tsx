@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { ShopPage } from "@/components/shop/ShopPage";
+import { CategoryView } from "@/components/shop/CategoryView";
 import { categories } from "@/config/categories";
 
 export const dynamicParams = false;
@@ -22,7 +22,6 @@ export async function generateMetadata({ params }: PageProps<"/shop/[category]">
 
 export default async function Page({ params }: PageProps<"/shop/[category]">) {
   const { category } = await params;
-  const c = categories.find((x) => x.slug === category);
-  if (!c) notFound();
-  return <ShopPage category={c} />;
+  if (!categories.some((x) => x.slug === category)) notFound();
+  return <CategoryView slug={category} />;
 }

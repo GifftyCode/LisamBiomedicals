@@ -95,7 +95,8 @@ export function ShopView({ category }: { category?: string }) {
     buy,
     onStockChange: (v: boolean) => update({ stock: v ? "1" : null }),
     onBuyChange: (v: BuyOption) => update({ buy: v === "all" ? null : v }),
-    onReset: () => router.replace(pathname, { scroll: false }),
+    // The shared category page keeps its category in the address
+    onReset: () => router.replace(params.get("slug") ? `${pathname}?slug=${params.get("slug")}` : pathname, { scroll: false }),
   };
 
   return (
