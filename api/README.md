@@ -70,6 +70,8 @@ Production folders also needed in `~/lisam-api/`: `bin/` and `data/`.
 
 The staff panel is at `/admin/` on the website. It manages products, orders, bookings and messages.
 
+After the first member of staff, others are given or removed at `/admin/people/`. It asks for your password and emails both the person and `mail.notify_email`.
+
 ### Products and photos
 
 * The first `php database/migrate.php` imports the starting catalogue from `data/seed-products.json`.

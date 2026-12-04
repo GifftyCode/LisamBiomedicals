@@ -13,6 +13,7 @@ use Lisam\Controllers\OrderController;
 use Lisam\Controllers\PaymentController;
 use Lisam\Controllers\ProductController;
 use Lisam\Controllers\SettingsController;
+use Lisam\Controllers\UserController;
 use Lisam\Controllers\ContactController;
 use Lisam\Controllers\ContentController;
 use Lisam\Http;
@@ -83,6 +84,8 @@ $routes = [
     'POST /admin/categories/save' => [CategoryController::class, 'save'],
     'POST /admin/categories/delete' => [CategoryController::class, 'delete'],
     'POST /admin/categories/move' => [CategoryController::class, 'move'],
+    'GET /admin/users' => [UserController::class, 'index'],
+    'POST /admin/users/staff' => [UserController::class, 'staff'],
     'POST /paystack/webhook' => [PaymentController::class, 'webhook'],
 ];
 

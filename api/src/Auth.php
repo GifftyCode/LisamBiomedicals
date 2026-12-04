@@ -33,7 +33,7 @@ final class Auth
         return self::user() ?? Http::error('Please sign in to continue.', 401);
     }
 
-    /** Staff only. The flag is granted from the server with bin/make-admin.php. */
+    /** Staff only. The first account is given access with bin/make-admin.php, others from the staff panel. */
     public static function requireAdmin(): array
     {
         $user = self::require();
