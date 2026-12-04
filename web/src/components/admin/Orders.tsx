@@ -26,8 +26,10 @@ const statuses: [string, string][] = [
 
 export function AdminOrders() {
   const [status, setStatus] = useState("");
-  const [search, setSearch] = useState("");
-  const [q, setQ] = useState("");
+  // The People page links here with a customer's email already filled in
+  const initial = useSearchParams().get("q") ?? "";
+  const [search, setSearch] = useState(initial);
+  const [q, setQ] = useState(initial);
   const [page, setPage] = useState(1);
   const { result, reload } = useApi<{ orders: Row[]; more: boolean }>(`admin/orders?${new URLSearchParams({ status, q, page: String(page) })}`);
 

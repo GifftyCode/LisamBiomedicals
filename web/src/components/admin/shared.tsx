@@ -16,6 +16,7 @@ const tabs = [
   { href: "/admin/orders/", label: "Orders" },
   { href: "/admin/bookings/", label: "Bookings" },
   { href: "/admin/messages/", label: "Messages" },
+  { href: "/admin/people/", label: "People" },
   { href: "/admin/settings/", label: "Settings" },
 ];
 
