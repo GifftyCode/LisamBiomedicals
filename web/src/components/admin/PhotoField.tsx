@@ -9,7 +9,7 @@ import { mediaUrl } from "@/lib/media";
 const MAX = 6;
 
 /** Shrinks large camera photos in the browser so uploads stay quick on a slow connection */
-async function shrink(file: File): Promise<Blob> {
+export async function shrink(file: File): Promise<Blob> {
   const bitmap = await createImageBitmap(file);
   const scale = Math.min(1, 1800 / Math.max(bitmap.width, bitmap.height));
   const canvas = document.createElement("canvas");

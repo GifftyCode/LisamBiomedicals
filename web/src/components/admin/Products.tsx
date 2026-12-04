@@ -7,10 +7,9 @@ import { Loading } from "@/components/account/RequireAuth";
 import { useApi } from "@/components/account/useApi";
 import { primaryButton, secondaryButton } from "@/components/ui/button";
 import { FormAlert, inputClass, selectClass } from "@/components/ui/form";
-import { categories } from "@/config/categories";
 import { productHref } from "@/content/products";
 import { api } from "@/lib/api";
-import { invalidateCatalog } from "@/lib/catalogStore";
+import { invalidateCatalog, useCatalog } from "@/lib/catalogStore";
 import { mediaUrl } from "@/lib/media";
 import { PRICE_ERROR, readPrice, type AdminProduct } from "./productData";
 import { Empty, LoadError } from "./shared";
@@ -24,6 +23,7 @@ function Row({ product, onDeleted }: { product: AdminProduct; onDeleted: (name: 
   const [busy, setBusy] = useState(false);
   const [alert, setAlert] = useState("");
   const [confirming, setConfirming] = useState(false);
+  const { categories } = useCatalog();
   const parsed = readPrice(price);
   const priceChanged = parsed !== saved.price;
 
@@ -102,6 +102,7 @@ function Row({ product, onDeleted }: { product: AdminProduct; onDeleted: (name: 
 
 export function AdminProducts() {
   const savedName = useSearchParams().get("saved");
+  const { categories } = useCatalog();
   const { result, reload } = useApi<{ products: AdminProduct[] }>("admin/products");
   const [query, setQuery] = useState("");
   const [category, setCategory] = useState("");

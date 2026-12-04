@@ -7,9 +7,8 @@ import { Loading } from "@/components/account/RequireAuth";
 import { useApi } from "@/components/account/useApi";
 import { primaryButton, secondaryButton } from "@/components/ui/button";
 import { Field, FormAlert, inputClass, selectClass, textareaClass } from "@/components/ui/form";
-import { categories } from "@/config/categories";
 import { api } from "@/lib/api";
-import { invalidateCatalog } from "@/lib/catalogStore";
+import { invalidateCatalog, useCatalog } from "@/lib/catalogStore";
 import { PhotoField } from "./PhotoField";
 import { PRICE_ERROR, readPrice, type AdminProduct } from "./productData";
 import { LoadError } from "./shared";
@@ -23,6 +22,7 @@ const switches = [
 
 function Form({ product }: { product?: AdminProduct }) {
   const router = useRouter();
+  const { categories } = useCatalog();
   const [values, setValues] = useState({
     name: product?.name ?? "",
     sku: product?.sku ?? "",
