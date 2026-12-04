@@ -58,7 +58,7 @@ Customers sign in with an HttpOnly cookie session. Checkout, orders, tracking an
 | GET | /appointments | Bookings made while signed in |
 
 * Products and prices are stored in the database and managed at `/admin/products/`. Checkout reads them from there.
-* Delivery fees are placeholders in `src/Shipping.php`.
+* Delivery fees and times are set at `/admin/settings/`. The starting values in `src/Shipping.php` are placeholders.
 * On the live site set the Paystack webhook URL to `https://lisambiomedicals.com/api/paystack/webhook`, and set `env` to `production` and `site_url` to the live address in the config.
 * Run `php database/migrate.php` after updating the API.
 * Local test account: `php database/seed.php` (sign-in details are in that file).
@@ -75,6 +75,7 @@ The staff panel is at `/admin/` on the website. It manages products, orders, boo
 * The first `php database/migrate.php` imports the starting catalogue from `data/seed-products.json`.
 * Uploaded photos are saved in `public_html/api/uploads/`. Keep that folder when you update the API, and include it in backups. PHP needs the GD extension with WebP support.
 * Testimonials and brands are managed at `/admin/testimonials/` and `/admin/brands/`. With `env` set to `production`, only approved and confirmed entries are sent to visitors. Uploaded logos are in `uploads/logos/`.
+* Contact details, social links and delivery fees are managed at `/admin/settings/`. Where order and booking emails are sent is still `mail.notify_email` in the config.
 * Shoppers see changes straight away. Rebuild the website now and then (`npm run build:live`) so new products also get their own page address for search engines.
 
 1. The staff member registers on the website like any customer.

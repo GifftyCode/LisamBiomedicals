@@ -20,7 +20,7 @@ final class OrderController
     public static function shipping(): never
     {
         $zones = [];
-        foreach (Shipping::ZONES as $id => $zone) {
+        foreach (Shipping::zones() as $id => $zone) {
             $zones[] = ['id' => $id] + $zone;
         }
         Http::json(['ok' => true, 'zones' => $zones, 'states' => Shipping::STATES]);
@@ -72,7 +72,7 @@ final class OrderController
             $subtotal += (int) $p['price'] * $qty;
         }
 
-        $fee = Shipping::ZONES[$delivery['zone']]['fee'];
+        $fee = (int) Shipping::zones()[$delivery['zone']]['fee'];
         // The total the customer saw must match, so a price change never charges them by surprise
         if (isset($in['expected_total']) && (int) $in['expected_total'] !== $subtotal + $fee) {
             Http::error('Prices have changed since this page loaded. Please refresh and check your total.', 409);
@@ -134,7 +134,7 @@ final class OrderController
         unset($order['id'], $order['user_id']);
         $order['status_label'] = Orders::STATUSES[$order['status']] ?? $order['status'];
         $order['zone_label'] = Shipping::ZONES[$order['zone']]['label'] ?? $order['zone'];
-        $order['eta'] = Shipping::ZONES[$order['zone']]['eta'] ?? '';
+        $order['eta'] = Shipping::zones()[$order['zone']]['eta'] ?? '';
         Http::json(['ok' => true, 'order' => $order, 'items' => Orders::items($id), 'events' => $events]);
     }
 

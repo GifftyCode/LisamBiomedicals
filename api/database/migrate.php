@@ -152,6 +152,10 @@ $tables['brands'] = "
         confirmed INT NOT NULL DEFAULT 0,
         position INT NOT NULL DEFAULT 0";
 
+$tables['settings'] = "
+        name VARCHAR(40) NOT NULL PRIMARY KEY,
+        content TEXT NOT NULL";
+
 // Starting entries are imported once, when a table is first made, so deleted ones stay deleted
 $isNew = [];
 foreach (['products', 'testimonials', 'brands'] as $table) {

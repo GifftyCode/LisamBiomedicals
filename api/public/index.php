@@ -11,6 +11,7 @@ use Lisam\Controllers\BookingController;
 use Lisam\Controllers\OrderController;
 use Lisam\Controllers\PaymentController;
 use Lisam\Controllers\ProductController;
+use Lisam\Controllers\SettingsController;
 use Lisam\Controllers\ContactController;
 use Lisam\Controllers\ContentController;
 use Lisam\Http;
@@ -73,6 +74,10 @@ $routes = [
     'POST /admin/content/delete' => [ContentController::class, 'delete'],
     'POST /admin/content/move' => [ContentController::class, 'move'],
     'POST /admin/uploads/logo' => [ContentController::class, 'logo'],
+    'GET /settings' => [SettingsController::class, 'published'],
+    'GET /admin/settings' => [SettingsController::class, 'index'],
+    'POST /admin/settings/contact' => [SettingsController::class, 'contact'],
+    'POST /admin/settings/delivery' => [SettingsController::class, 'delivery'],
     'POST /paystack/webhook' => [PaymentController::class, 'webhook'],
 ];
 
