@@ -13,8 +13,10 @@ function subscribeMotion(onChange: () => void) {
   return () => query.removeEventListener("change", onChange);
 }
 
-const initials = (organisation: string) =>
-  organisation
+// Titles such as "Dr" are left out, so initials come from the name itself
+const initials = (text: string) =>
+  text
+    .replace(/^(dr|prof|mr|mrs|ms)\.?\s+/i, "")
     .split(/\s+/)
     .slice(0, 2)
     .map((word) => word[0])
@@ -114,6 +116,10 @@ export function TestimonialSlider({ items }: { items: Testimonial[] }) {
                   <span className="block text-[14px] text-ink-muted">{t.name ? t.role : t.organisation}</span>
                 </span>
               </figcaption>
+              {/* Only ever seen in the local preview: the live site receives approved testimonies alone */}
+              {!t.approved && (
+                <p className="mt-6 w-fit rounded-full bg-brand px-4 py-1.5 text-[11px] font-bold uppercase tracking-[0.16em] text-white">Not yet approved, hidden on live site</p>
+              )}
               <blockquote className="mt-7 flex-1">
                 {t.quote ? (
                   <>
