@@ -9,6 +9,7 @@ import { signOut } from "@/lib/auth";
 
 const tabs = [
   { href: "/admin/", label: "Overview" },
+  { href: "/admin/products/", label: "Products" },
   { href: "/admin/orders/", label: "Orders" },
   { href: "/admin/bookings/", label: "Bookings" },
   { href: "/admin/messages/", label: "Messages" },
