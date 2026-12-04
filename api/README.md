@@ -57,7 +57,7 @@ Customers sign in with an HttpOnly cookie session. Checkout, orders, tracking an
 | POST | /paystack/webhook | Signed notification from Paystack |
 | GET | /appointments | Bookings made while signed in |
 
-* Prices come from `data/catalog.json`. After changing the website catalogue run `npm run catalog` in `web/` (a build does this automatically) and upload the file with the API.
+* Products and prices are stored in the database and managed at `/admin/products/`. Checkout reads them from there.
 * Delivery fees are placeholders in `src/Shipping.php`.
 * On the live site set the Paystack webhook URL to `https://lisambiomedicals.com/api/paystack/webhook`, and set `env` to `production` and `site_url` to the live address in the config.
 * Run `php database/migrate.php` after updating the API.
@@ -68,7 +68,13 @@ Production folders also needed in `~/lisam-api/`: `bin/` and `data/`.
 
 ## Admin panel
 
-The staff panel is at `/admin/` on the website. It manages orders, bookings and messages.
+The staff panel is at `/admin/` on the website. It manages products, orders, bookings and messages.
+
+### Products and photos
+
+* The first `php database/migrate.php` imports the starting catalogue from `data/seed-products.json`.
+* Uploaded photos are saved in `public_html/api/uploads/`. Keep that folder when you update the API, and include it in backups. PHP needs the GD extension with WebP support.
+* Shoppers see changes straight away. Rebuild the website now and then (`npm run build:live`) so new products also get their own page address for search engines.
 
 1. The staff member registers on the website like any customer.
 2. Give access from the server: `php bin/make-admin.php person@example.com` (add `--remove` to take it away).

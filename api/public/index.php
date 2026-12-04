@@ -10,8 +10,18 @@ use Lisam\Controllers\AuthController;
 use Lisam\Controllers\BookingController;
 use Lisam\Controllers\OrderController;
 use Lisam\Controllers\PaymentController;
+use Lisam\Controllers\ProductController;
 use Lisam\Controllers\ContactController;
 use Lisam\Http;
+
+// The local PHP server hands every request to this file, so let it serve uploaded photos itself
+if (PHP_SAPI === 'cli-server') {
+    $asset = (string) parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH);
+    if (str_starts_with($asset, '/uploads/') && !str_contains($asset, '..') && is_file(__DIR__ . $asset)) {
+        return false;
+    }
+}
+define('LISAM_PUBLIC', __DIR__);
 
 $base = is_file(__DIR__ . '/../src/bootstrap.php') ? dirname(__DIR__) : dirname(__DIR__, 2) . '/lisam-api';
 require $base . '/src/bootstrap.php';
@@ -49,6 +59,13 @@ $routes = [
     'POST /admin/bookings/status' => [AdminController::class, 'bookingStatus'],
     'GET /admin/messages' => [AdminController::class, 'messages'],
     'POST /admin/messages/handled' => [AdminController::class, 'messageHandled'],
+    'GET /catalog' => [ProductController::class, 'catalog'],
+    'GET /admin/products' => [ProductController::class, 'index'],
+    'GET /admin/product' => [ProductController::class, 'show'],
+    'POST /admin/products/save' => [ProductController::class, 'save'],
+    'POST /admin/products/quick' => [ProductController::class, 'quick'],
+    'POST /admin/products/delete' => [ProductController::class, 'delete'],
+    'POST /admin/uploads' => [ProductController::class, 'upload'],
     'POST /paystack/webhook' => [PaymentController::class, 'webhook'],
 ];
 
@@ -58,6 +75,6 @@ if ($handler === null) {
 }
 // Paystack signs its webhook, so it is checked by signature instead of origin
 if ($method === 'POST' && $path !== '/paystack/webhook') {
-    Http::guardWrite();
+    $path === '/admin/uploads' ? Http::guardWrite('#^image/(jpeg|png|webp)$#') : Http::guardWrite();
 }
 $handler();

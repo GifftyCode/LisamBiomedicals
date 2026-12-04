@@ -5,7 +5,9 @@ declare(strict_types=1);
 // Creates or updates the database tables. Safe to run more than once.
 // Local: php database/migrate.php   Production: run once from cPanel Terminal, or import schema.mysql.sql in phpMyAdmin.
 
+use Lisam\Config;
 use Lisam\Db;
+use Lisam\Products;
 
 require dirname(__DIR__) . '/src/bootstrap.php';
 
@@ -111,6 +113,32 @@ $tables = [
         hits INT NOT NULL DEFAULT 0",
 ];
 
+$tables['products'] = "
+        id $id,
+        slug VARCHAR(100) NOT NULL UNIQUE,
+        sku VARCHAR(40) NOT NULL UNIQUE,
+        name VARCHAR(200) NOT NULL,
+        category VARCHAR(40) NOT NULL,
+        unit VARCHAR(120) NOT NULL,
+        summary VARCHAR(600) NOT NULL,
+        price INT NULL,
+        in_stock INT NOT NULL DEFAULT 1,
+        is_new INT NOT NULL DEFAULT 0,
+        featured INT NOT NULL DEFAULT 0,
+        published INT NOT NULL DEFAULT 1,
+        images TEXT NOT NULL,
+        features TEXT NOT NULL,
+        specs TEXT NOT NULL,
+        created_at DATETIME NOT NULL,
+        updated_at DATETIME NOT NULL";
+
+// The starting catalogue is imported once, when the table is first made, so deleted products stay deleted
+try {
+    Db::pdo()->query('SELECT 1 FROM products LIMIT 1');
+    $newCatalogue = false;
+} catch (PDOException) {
+    $newCatalogue = true;
+}
 foreach ($tables as $name => $columns) {
     Db::pdo()->exec("CREATE TABLE IF NOT EXISTS $name ($columns)$suffix");
     echo "Table ready: $name\n";
@@ -128,5 +156,10 @@ foreach ($columns as [$table, $column, $type]) {
         Db::pdo()->exec("ALTER TABLE $table ADD COLUMN $column $type");
         echo "Column added: $table.$column\n";
     }
+}
+if ($newCatalogue) {
+    $seed = Config::path('data/seed-products.json');
+    $count = Products::import(json_decode((string) file_get_contents($seed), true, 512, JSON_THROW_ON_ERROR));
+    echo "Starting catalogue imported: $count products\n";
 }
 echo "Done.\n";

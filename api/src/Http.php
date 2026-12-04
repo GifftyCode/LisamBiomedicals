@@ -41,14 +41,17 @@ final class Http
         }
     }
 
-    /** Block cross-site form posts: state-changing calls must be JSON from an allowed origin */
-    public static function guardWrite(): void
+    /**
+     * Block cross-site form posts: state-changing calls must come from an allowed origin with a content
+     * type that an ordinary web form cannot send. JSON by default, photos for the upload route.
+     */
+    public static function guardWrite(string $type = '#^application/json#'): void
     {
         $origin = $_SERVER['HTTP_ORIGIN'] ?? '';
         if ($origin !== '' && !in_array($origin, (array) Config::get('allowed_origins', []), true)) {
             self::error('This request is not allowed.', 403);
         }
-        if (!str_starts_with(strtolower((string) ($_SERVER['CONTENT_TYPE'] ?? '')), 'application/json')) {
+        if (!preg_match($type, strtolower((string) ($_SERVER['CONTENT_TYPE'] ?? '')))) {
             self::error('This request is not allowed.', 415);
         }
     }
@@ -56,6 +59,13 @@ final class Http
     public static function raw(): string
     {
         return file_get_contents('php://input', false, null, 0, 65536) ?: '';
+    }
+
+    /** An uploaded file sent as the whole request body */
+    public static function file(int $max): string
+    {
+        $bytes = file_get_contents('php://input', false, null, 0, $max + 1) ?: '';
+        return strlen($bytes) > $max ? self::error('This photo is too large. Please use a smaller version.', 413) : $bytes;
     }
 
     /** Decoded JSON request body (max 64 KB) */

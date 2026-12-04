@@ -5,3 +5,4 @@
 /storage/mail/*
 !/storage/logs/.gitkeep
 !/storage/mail/.gitkeep
+/public/uploads/
