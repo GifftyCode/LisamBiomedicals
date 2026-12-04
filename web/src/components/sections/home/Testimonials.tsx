@@ -1,10 +1,13 @@
+"use client";
+
 import { TextLink } from "@/components/ui/ArrowLink";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { visibleTestimonials } from "@/content/testimonials";
+import { useTestimonials } from "@/lib/contentStore";
 import { TestimonialSlider } from "./TestimonialSlider";
 
 export function Testimonials() {
-  if (!visibleTestimonials.length) return null;
+  const testimonials = useTestimonials();
+  if (!testimonials.length) return null;
   return (
     <section aria-labelledby="testimonials-title" className="mb-16 lg:mb-24">
       <div className="container-site">
@@ -13,7 +16,7 @@ export function Testimonials() {
             <SectionHeading id="testimonials-title" eyebrow="Client stories" title="In their" accent="own words" />
             <TextLink href="/contact/">Work with us</TextLink>
           </div>
-          <TestimonialSlider items={visibleTestimonials} />
+          <TestimonialSlider items={testimonials} />
         </div>
       </div>
     </section>

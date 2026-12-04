@@ -1,5 +1,8 @@
+"use client";
+
 import { Ornament } from "@/components/ui/Ornament";
-import { visibleBrands, type Brand } from "@/content/brands";
+import type { Brand } from "@/content/brands";
+import { useBrands } from "@/lib/contentStore";
 
 function Logo({ brand }: { brand: Brand }) {
   const mark = brand.logo ? (
@@ -19,15 +22,15 @@ function Logo({ brand }: { brand: Brand }) {
   );
 }
 
-function Row({ copy = false }: { copy?: boolean }) {
+function Row({ brands, copy = false }: { brands: Brand[]; copy?: boolean }) {
   return (
     <ul
       aria-hidden={copy || undefined}
       inert={copy}
       className={`flex shrink-0 items-center gap-14 pr-14 lg:gap-24 lg:pr-24 ${copy ? "hidden motion-safe:lg:flex" : ""}`}
     >
-      {visibleBrands.map((b) => (
-        <li key={b.name} className="shrink-0">
+      {brands.map((b) => (
+        <li key={b.id ?? b.name} className="shrink-0">
           <Logo brand={b} />
         </li>
       ))}
@@ -37,7 +40,8 @@ function Row({ copy = false }: { copy?: boolean }) {
 
 // A quiet white strip. It glides on large screens and can be swiped on phones or when motion is turned off.
 export function Brands() {
-  if (!visibleBrands.length) return null;
+  const brands = useBrands();
+  if (!brands.length) return null;
   return (
     <section aria-labelledby="brands-title" className="my-16 border-y border-line bg-white py-14 lg:my-24 lg:py-20">
       <h2 id="brands-title" className="flex items-center justify-center gap-4 text-[12px] font-bold uppercase tracking-[0.32em] text-navy-600">
@@ -47,8 +51,8 @@ export function Brands() {
       </h2>
       <div className="mt-10 overflow-x-auto px-6 [scrollbar-width:none] motion-safe:lg:overflow-hidden motion-safe:lg:px-0 motion-safe:lg:[mask-image:linear-gradient(90deg,transparent,#000_12%,#000_88%,transparent)] [&::-webkit-scrollbar]:hidden">
         <div className="flex w-max motion-safe:lg:animate-marquee motion-safe:lg:focus-within:[animation-play-state:paused] motion-safe:lg:hover:[animation-play-state:paused]">
-          <Row />
-          <Row copy />
+          <Row brands={brands} />
+          <Row brands={brands} copy />
         </div>
       </div>
     </section>

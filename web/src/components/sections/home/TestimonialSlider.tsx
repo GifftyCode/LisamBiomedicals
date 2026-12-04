@@ -41,7 +41,9 @@ function Logo({ t, className }: { t: Testimonial; className: string }) {
 }
 
 export function TestimonialSlider({ items }: { items: Testimonial[] }) {
-  const [active, setActive] = useState(0);
+  const [chosen, setActive] = useState(0);
+  // The list can shrink when the latest entries arrive
+  const active = Math.min(chosen, items.length - 1);
   const [stopped, setStopped] = useState(false);
   const [holding, setHolding] = useState(false);
   const reduced = useSyncExternalStore(subscribeMotion, () => window.matchMedia(MOTION).matches, () => false);
@@ -53,7 +55,7 @@ export function TestimonialSlider({ items }: { items: Testimonial[] }) {
 
   useEffect(() => {
     if (!playing || holding) return;
-    const timer = setTimeout(() => setActive((i) => (i + 1) % items.length), INTERVAL);
+    const timer = setTimeout(() => setActive((active + 1) % items.length), INTERVAL);
     return () => clearTimeout(timer);
   }, [active, playing, holding, items.length]);
 
@@ -103,7 +105,7 @@ export function TestimonialSlider({ items }: { items: Testimonial[] }) {
           const on = i === active;
           return (
             <figure
-              key={t.organisation}
+              key={t.id ?? t.organisation}
               inert={!on}
               className={`col-start-1 row-start-1 flex flex-col rounded-[22px] bg-mist-100 p-6 transition duration-700 ease-out sm:p-10 ${
                 on ? "visible translate-x-0 opacity-100" : "invisible translate-x-6 opacity-0"
@@ -144,7 +146,7 @@ export function TestimonialSlider({ items }: { items: Testimonial[] }) {
           {items.map((t, i) => {
             const on = i === active;
             return (
-              <li key={t.organisation} className="min-w-[132px] flex-1">
+              <li key={t.id ?? t.organisation} className="min-w-[132px] flex-1">
                 <button
                   type="button"
                   onClick={() => go(i)}
