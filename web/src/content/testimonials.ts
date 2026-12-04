@@ -13,16 +13,73 @@ export type Testimonial = {
   approved: boolean;
 };
 
-const pending = { role: "Chief Executive Officer", logo: "", headline: "", quote: "", approved: false };
-
-// Organisations named by Lisam. Names follow each logo where one was supplied.
+// HOW TO PUBLISH A TESTIMONY
+// 1. Find the hospital below.
+// 2. Fill in name (the CEO), headline (one short sentence) and quote (the rest), exactly as they gave it.
+//    Write the text between the quotation marks. For a quotation mark inside the text, type \"
+// 3. Change approved: false to approved: true.
+// The live site shows the section once at least three are approved.
 export const testimonials: Testimonial[] = [
-  { ...pending, organisation: "Charitos BO Hospital, Abuja", logo: "/testimonials/charitos.webp" },
-  { ...pending, organisation: "Alliance Hospital, Abuja", logo: "/testimonials/alliance.webp" },
-  { ...pending, organisation: "Zankli Medical, Abuja", logo: "/testimonials/zankli.png" },
-  { ...pending, organisation: "Zenith-Life Specialist Hospital, Jos", logo: "/testimonials/zenith.png" },
-  { ...pending, organisation: "Excel Specialist Hospital and Fertility Centre, Abuja" },
-  { ...pending, organisation: "Hillshore Fertility Hospital, Abuja" },
+  // 1. Charitos BO Hospital, Abuja
+  {
+    organisation: "Charitos BO Hospital, Abuja",
+    logo: "/testimonials/charitos.webp",
+    name: "",
+    role: "Chief Executive Officer",
+    headline: "",
+    quote: "",
+    approved: false,
+  },
+  // 2. Alliance Hospital, Abuja
+  {
+    organisation: "Alliance Hospital, Abuja",
+    logo: "/testimonials/alliance.webp",
+    name: "",
+    role: "Chief Executive Officer",
+    headline: "",
+    quote: "",
+    approved: false,
+  },
+  // 3. Zankli Medical, Abuja
+  {
+    organisation: "Zankli Medical, Abuja",
+    logo: "/testimonials/zankli.png",
+    name: "",
+    role: "Chief Executive Officer",
+    headline: "",
+    quote: "",
+    approved: false,
+  },
+  // 4. Zenith-Life Specialist Hospital, Jos
+  {
+    organisation: "Zenith-Life Specialist Hospital, Jos",
+    logo: "/testimonials/zenith.png",
+    name: "",
+    role: "Chief Executive Officer",
+    headline: "",
+    quote: "",
+    approved: false,
+  },
+  // 5. Excel Specialist Hospital and Fertility Centre, Abuja
+  {
+    organisation: "Excel Specialist Hospital and Fertility Centre, Abuja",
+    logo: "/testimonials/excel.png",
+    name: "",
+    role: "Chief Executive Officer",
+    headline: "",
+    quote: "",
+    approved: false,
+  },
+  // 6. Hillshore Clinic, Abuja
+  {
+    organisation: "Hillshore Clinic, Abuja",
+    logo: "/testimonials/hillshore.png",
+    name: "",
+    role: "Chief Executive Officer",
+    headline: "",
+    quote: "",
+    approved: false,
+  },
 ];
 
 const published = testimonials.filter((t) => t.approved && t.headline.trim() && t.quote.trim());

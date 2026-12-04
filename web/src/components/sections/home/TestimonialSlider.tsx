@@ -24,7 +24,7 @@ const initials = (organisation: string) =>
 function Initials({ t }: { t: Testimonial }) {
   return (
     <span aria-hidden="true" className="grid h-14 w-14 shrink-0 place-items-center rounded-full bg-navy-800 text-[13px] font-bold text-white">
-      {initials(t.name ?? t.organisation)}
+      {initials(t.name || t.organisation)}
     </span>
   );
 }
@@ -110,7 +110,7 @@ export function TestimonialSlider({ items }: { items: Testimonial[] }) {
               <figcaption className="flex items-center gap-4">
                 <Initials t={t} />
                 <span>
-                  <span className="block text-[16px] font-bold text-navy-900">{t.name ?? t.role}</span>
+                  <span className="block text-[16px] font-bold text-navy-900">{t.name || t.role}</span>
                   <span className="block text-[14px] text-ink-muted">{t.name ? t.role : t.organisation}</span>
                 </span>
               </figcaption>
