@@ -15,6 +15,7 @@ const tabs = [
   { href: "/admin/orders/", label: "Orders" },
   { href: "/admin/bookings/", label: "Bookings" },
   { href: "/admin/messages/", label: "Messages" },
+  { href: "/admin/settings/", label: "Settings" },
 ];
 
 /** Hides the panel from non-staff. The API enforces the same rule on every request. */
